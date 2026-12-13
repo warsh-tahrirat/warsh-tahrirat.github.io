@@ -1,4 +1,4 @@
-const CACHE = 'warsh-tahrirat-v4';
+const CACHE = 'warsh-tahrirat-v5';
 const ASSETS = [
     './',
     './index.html',
@@ -13,9 +13,10 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
+    // cache: 'reload' so the new copy is fetched from the server, not from the browser's HTTP cache
     event.waitUntil(
         caches.open(CACHE)
-            .then((cache) => cache.addAll(ASSETS))
+            .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
             .then(() => self.skipWaiting())
     );
 });
@@ -25,6 +26,13 @@ self.addEventListener('activate', (event) => {
         caches.keys()
             .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
             .then(() => self.clients.claim())
+            .then(() => self.clients.matchAll({ type: 'window' }))
+            .then((clients) => {
+                for (const client of clients) {
+                    // one automatic reload so an updated build shows without the user clearing anything
+                    client.navigate(client.url).catch(() => {});
+                }
+            })
     );
 });
 
@@ -34,29 +42,16 @@ self.addEventListener('fetch', (event) => {
     const url = new URL(request.url);
     if (url.origin !== self.location.origin) return;
 
-    if (request.mode === 'navigate') {
-        event.respondWith(
-            fetch(request)
-                .then((response) => {
-                    const copy = response.clone();
-                    caches.open(CACHE).then((cache) => cache.put('./index.html', copy));
-                    return response;
-                })
-                .catch(() => caches.match('./index.html').then((cached) => cached || caches.match('./')))
-        );
-        return;
-    }
-
+    // network first: online always gets the current build, offline falls back to the stored copy
     event.respondWith(
-        caches.match(request).then((cached) => {
-            if (cached) return cached;
-            return fetch(request).then((response) => {
+        fetch(request)
+            .then((response) => {
                 if (response && response.status === 200 && response.type === 'basic') {
                     const copy = response.clone();
-                    caches.open(CACHE).then((cache) => cache.put(request, copy));
+                    caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
                 }
                 return response;
-            });
-        })
+            })
+            .catch(() => caches.match(request).then((cached) => cached || (request.mode === 'navigate' ? caches.match('./index.html') : undefined)))
     );
 });
