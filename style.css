@@ -357,3 +357,13 @@ html[data-theme='dark'] .wr-read-barred .wr-read-face { background: rgba(224, 13
     html:not([data-theme]) .wr-read-barred .wr-read-face { background: rgba(224, 139, 116, 0.1); }
     html:not([data-theme]) .wr-face { box-shadow: none; }
 }
+/* قاعدة القراءة خارج طريق الشاطبية */
+.wr-rule { margin: 0 0 12px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--raised); }
+.wr-rule-summary { padding: 12px; font-size: 12.5px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.wr-rule-body { padding: 0 12px 12px; }
+.wr-rule-text { margin: 0 0 6px; padding: 10px 12px; border-inline-start: 3px solid var(--teal); border-radius: 8px; background: var(--card); font-size: 12.5px; line-height: 1.95; color: var(--ink); }
+.wr-rule-src { margin: 0 0 10px; font-size: 11.5px; color: var(--ink-2); }
+.wr-rule-src a { color: var(--teal); text-decoration: none; }
+.wr-read-practice { border-color: rgba(15, 107, 91, 0.32); background: var(--teal-soft); }
+.wr-read-practice .wr-read-label, .wr-read-practice .wr-read-face { color: var(--teal); }
+.wr-read-practice .wr-read-face { background: var(--card); }
