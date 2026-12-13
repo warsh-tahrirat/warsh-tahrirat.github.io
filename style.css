@@ -350,3 +350,10 @@ html[data-theme='dark'] .wr-face { box-shadow: none; }
 html[data-theme='dark'] .wr-read-barred { border-color: rgba(224, 139, 116, 0.4); background: rgba(224, 139, 116, 0.08); }
 html[data-theme='dark'] .wr-read-barred .wr-read-label, html[data-theme='dark'] .wr-read-barred .wr-read-face { color: #e08b74; }
 html[data-theme='dark'] .wr-read-barred .wr-read-face { background: rgba(224, 139, 116, 0.1); }
+
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) .wr-read-barred { border-color: rgba(224, 139, 116, 0.4); background: rgba(224, 139, 116, 0.08); }
+    html:not([data-theme]) .wr-read-barred .wr-read-label, html:not([data-theme]) .wr-read-barred .wr-read-face { color: #e08b74; }
+    html:not([data-theme]) .wr-read-barred .wr-read-face { background: rgba(224, 139, 116, 0.1); }
+    html:not([data-theme]) .wr-face { box-shadow: none; }
+}
