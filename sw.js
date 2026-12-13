@@ -1,4 +1,4 @@
-const CACHE = 'warsh-tahrirat-v8';
+const CACHE = 'warsh-tahrirat-v9';
 const ASSETS = [
     './',
     './index.html',
@@ -7,6 +7,7 @@ const ASSETS = [
     './manifest.webmanifest',
     './naskh.woff',
     './sans.woff',
+    './sans-bold.woff',
     './icon-192.png',
     './icon-512.png',
     './icon-maskable-512.png'

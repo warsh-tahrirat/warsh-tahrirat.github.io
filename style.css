@@ -214,3 +214,30 @@ html[data-theme='dark'] .wr-ask { box-shadow: none; background: var(--raised); }
     .wr-ask, .wr-group, .wr-topic-head, .wr-list { padding-inline: 0; }
     .wr-hero-title { font-size: 30px; }
 }
+
+/* ===== خط أحدث وأكبر قليلًا، ومربعات بشكل معاصر ===== */
+@font-face { font-family: 'WarshSansBold'; font-style: normal; font-weight: 600; font-display: swap; src: url('sans-bold.woff') format('woff'); }
+
+body { font-size: 15px; }
+.wr-ask-note { font-size: 12.5px; }
+.wr-ask-input { font-size: 15px; }
+.wr-ask-go { font-size: 15px; }
+.wr-ask-chip { font-size: 12px; }
+.wr-group-name { font-size: 13px; font-weight: 600; font-family: var(--sans), 'WarshSansBold', sans-serif; }
+.wr-tile-title { font-size: 13.5px; line-height: 1.55; }
+.wr-quote-text { font-size: 17px; }
+.wr-note { font-size: 12px; }
+.wr-row-detail { font-size: 12.5px; }
+.wr-table { font-size: 13px; }
+.wr-table thead th { font-size: 11.5px; }
+.wr-topic-lead { font-size: 14px; }
+.wr-matn-verse { font-size: 20px; }
+
+/* مربعات معاصرة: تدرّج خفيف، ظل ناعم، وحدّة عند اللمس */
+.wr-tile { position: relative; border-radius: 20px; border: 1px solid var(--hairline); background: linear-gradient(180deg, var(--card) 0%, var(--raised) 100%); box-shadow: 0 2px 6px rgba(33, 31, 28, 0.06), 0 1px 1px rgba(33, 31, 28, 0.04); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+.wr-tile::after { content: ''; position: absolute; inset-inline: 14%; bottom: 10px; height: 2px; border-radius: 2px; background: var(--teal); opacity: 0.18; }
+.wr-tile:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(33, 31, 28, 0.09); border-color: var(--teal); }
+.wr-tile:active { transform: scale(0.97); box-shadow: none; }
+html[data-theme='dark'] .wr-tile { background: linear-gradient(180deg, var(--card) 0%, var(--raised) 100%); box-shadow: none; }
+html[data-theme='dark'] .wr-tile:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); }
+.wr-tile-title { font-weight: 500; color: var(--ink); }
