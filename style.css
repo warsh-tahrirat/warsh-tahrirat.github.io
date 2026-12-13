@@ -169,3 +169,48 @@ html[data-theme='dark'] .wr-tile, html:not([data-theme]) .wr-tile { box-shadow: 
 .wr-tile-title { font-size: 13px; font-weight: 500; }
 .wr-list-label { font-size: 14px; }
 .wr-topic-title { letter-spacing: 0; }
+
+/* ===== تنسيق موحّد: هوامش ونصف قطر وخطوط ===== */
+:root { --r-card: 16px; --r-small: 12px; --gutter: 16px; --gap: 10px; }
+
+/* العنوان الرئيسي */
+.wr-hero { padding: 20px var(--gutter) 2px; }
+.wr-hero-top { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.wr-hero-mark { display: inline-flex; align-items: center; color: var(--teal); }
+.wr-hero-kicker { flex: 1; font-size: 11.5px; color: var(--ink-2); }
+.wr-hero-title { margin: 0; font-family: var(--naskh); font-size: 26px; line-height: 1.35; font-weight: 400; color: var(--ink); }
+
+/* البحث أولًا */
+.wr-ask { margin: 14px var(--gutter) 0; padding: 16px 14px; border-radius: var(--r-card); border: 1px solid var(--hairline); background: var(--card); box-shadow: 0 1px 3px rgba(33, 31, 28, 0.05); }
+html[data-theme='dark'] .wr-ask { box-shadow: none; background: var(--raised); }
+.wr-ask-head { font-size: 15px; margin-bottom: 8px; }
+.wr-ask-note { font-size: 12px; line-height: 1.85; }
+.wr-ask-input, .wr-ask-go { border-radius: var(--r-small); }
+.wr-ask-chip { border-radius: 999px; }
+
+/* المجموعات والمربعات */
+.wr-group { margin: 22px var(--gutter) 0; }
+.wr-group-head { margin: 0 0 10px; gap: 8px; }
+.wr-group-name { font-size: 12.5px; font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
+.wr-tiles { gap: var(--gap); }
+.wr-tile { border-radius: var(--r-card); padding: 12px 10px; }
+.wr-tile-title { font-size: 13px; line-height: 1.5; }
+
+/* بطاقات الموضوع */
+.wr-topic-head { margin: 14px var(--gutter) 0; }
+.wr-topic-title { font-family: var(--naskh); font-size: 23px; line-height: 1.4; font-weight: 400; margin: 0 0 8px; }
+.wr-topic-lead { font-size: 13.5px; line-height: 1.9; color: var(--ink); margin: 0 0 6px; }
+.wr-topic-place { font-size: 11.5px; color: var(--ink-2); margin: 0; }
+.wr-list { margin: 18px var(--gutter) 0; }
+.wr-list-label { font-size: 13px; font-weight: 700; color: var(--ink-2); margin: 0 0 8px; }
+.wr-quote, .wr-matn, .wr-table { border-radius: var(--r-card); }
+.wr-quote { padding: 13px; }
+.wr-quote-text { font-size: 16.5px; line-height: 1.95; }
+.wr-action { font-size: 12px; }
+.wr-foot { margin: 24px var(--gutter) 0; }
+
+@media (min-width: 768px) {
+    .wr-hero, .wr-ask, .wr-group, .wr-topic-head, .wr-list, .wr-source, .wr-foot { margin-inline: auto; max-width: 760px; }
+    .wr-ask, .wr-group, .wr-topic-head, .wr-list { padding-inline: 0; }
+    .wr-hero-title { font-size: 30px; }
+}
