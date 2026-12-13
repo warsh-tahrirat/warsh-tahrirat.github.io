@@ -112,3 +112,14 @@ a { color: var(--teal); }
 .wr-reader-note .wr-icon { color: #b07a3c; margin-top: 2px; }
 .wr-reader-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
 @media (min-width: 768px) { .wr-reader { margin-inline: 24px; } }
+
+/* شواهد المتن: البيت من الشاطبية في إطار مميز عن كلام الشارحين */
+.wr-matn { margin: 0 0 10px; padding: 12px; border: 1px solid rgba(79, 139, 124, 0.35); border-radius: 14px; background: #fbfdfa; }
+.wr-matn-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.wr-matn-bab { font-size: 11px; font-weight: 600; color: var(--teal); }
+.wr-matn-ref { font-size: 11px; color: var(--ink-2); white-space: nowrap; }
+.wr-matn-verse { margin: 10px 0 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; font-family: var(--naskh); font-size: 19px; line-height: 1.95; }
+.wr-matn-sep { color: var(--teal); font-size: 13px; opacity: 0.8; }
+.wr-matn-note { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--raised); }
+.wr-matn-note-label { display: inline-block; font-size: 11px; font-weight: 700; color: var(--ink-2); margin-bottom: 4px; }
+.wr-matn-note p { margin: 0; font-size: 12px; line-height: 1.9; color: var(--ink-2); }
