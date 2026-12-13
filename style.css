@@ -304,3 +304,31 @@ html[data-theme='dark'] .wr-tile { box-shadow: none; }
 .wr-theme[aria-pressed='true'] { background: var(--teal-soft); }
 html[data-theme='dark'] .wr-tile, html[data-theme='dark'] .wr-group-icon { background: var(--card); }
 @media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-tile, html:not([data-theme]) .wr-group-icon { background: var(--card); } }
+/* ===== v12: أخضر أعمق لبطاقات المجموعات، وجدول الأوجه بطاقات ===== */
+.wr-group-head { background: linear-gradient(180deg, #126a52 0%, #0c5140 100%); border-color: #0c5140; box-shadow: 0 4px 16px rgba(12, 81, 64, 0.22); }
+.wr-group-icon { background: rgba(255, 255, 255, 0.18); color: #ffffff; }
+.wr-group-name { color: #ffffff; font-size: 17px; }
+html[data-theme='dark'] .wr-group-head { background: linear-gradient(180deg, #157a60 0%, #0e5443 100%); border-color: #157a60; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+html[data-theme='dark'] .wr-group-icon { background: rgba(255, 255, 255, 0.16); color: #f2fffa; }
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) .wr-group-head { background: linear-gradient(180deg, #157a60 0%, #0e5443 100%); border-color: #157a60; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+    html:not([data-theme]) .wr-group-icon { background: rgba(255, 255, 255, 0.16); color: #f2fffa; }
+}
+
+/* جدول الأوجه: بطاقة لكل موضع، والأوجه شرائح واضحة */
+.wr-faces { margin-bottom: 16px; }
+.wr-faces-source { margin: 0 0 8px; font-size: 12px; font-weight: 700; color: var(--gold); line-height: 1.6; }
+.wr-faces-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.wr-face { padding: 12px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); box-shadow: 0 1px 2px rgba(26, 24, 21, 0.04); }
+.wr-face-place { margin: 0 0 8px; font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.65; }
+.wr-face-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.wr-face-chip { font-size: 12.5px; font-weight: 600; color: var(--teal); background: var(--teal-soft); border-radius: 999px; padding: 4px 11px; }
+.wr-face-text { margin: 0; font-size: 12.5px; line-height: 1.85; color: var(--ink-2); }
+html[data-theme='dark'] .wr-face { box-shadow: none; }
+/* بقية نص الصفحة من الخليجي */
+.wr-pagequote { margin-bottom: 10px; padding: 13px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); }
+.wr-pagequote-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.wr-pagequote-page { font-size: 12px; font-weight: 700; color: var(--teal); }
+.wr-pagequote-link { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--teal); text-decoration: none; }
+.wr-pagequote p { margin: 0 0 10px; font-size: 14px; line-height: 1.95; color: var(--ink); }
+.wr-pagequote p:last-child { margin-bottom: 0; }
