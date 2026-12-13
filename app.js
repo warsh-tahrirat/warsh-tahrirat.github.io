@@ -774,7 +774,7 @@ https://thahabi.org/book/19074
             <span class="wr-ask-open">${g("chevron",13)}افتح النص كاملًا</span>
         </a>
     </li>`).join("")}</ol>`:`<p class="wr-ask-none">لا نصّ مطابق في المصادر المحفوظة (${m(y.length)} مقطعًا من أبلغ المنافع والخليجي ومتن الشاطبية). جرّب كلمة أخرى: بدل، توسط، تقليل، لين، إشباع، نقل.</p>`}function $(){let a=f.length,n=f.filter(r=>r.status==="done").length,e=a-n,s=Math.round((n+e*.5)/a*100),i=H.map(r=>{let d=f.filter(b=>P[b.id]===r.name);return d.length?`<section class="wr-group">
-                <h2 class="wr-group-head"><span class="wr-group-name">${o(r.name)}</span></h2>
+                <h2 class="wr-group-head"><span class="wr-group-icon">${g(r.icon,19)}</span><span class="wr-group-name">${o(r.name)}</span></h2>
                 <div class="wr-tiles">${d.map(b=>`<a class="wr-tile" href="#/t/${b.id}">
                     <span class="wr-tile-title">${o(b.title)}</span>
                 </a>`).join("")}</div>

@@ -241,3 +241,66 @@ body { font-size: 15px; }
 html[data-theme='dark'] .wr-tile { background: linear-gradient(180deg, var(--card) 0%, var(--raised) 100%); box-shadow: none; }
 html[data-theme='dark'] .wr-tile:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); }
 .wr-tile-title { font-weight: 500; color: var(--ink); }
+
+/* ===== v11: رؤوس المجموعات كبطاقات أيقونات، ولوحة ألوان أوضح ===== */
+:root {
+    --page: #f9f7f2; --ink: #1a1815; --ink-2: #665f54; --hairline: #e3dacb;
+    --raised: #f2ebdf; --card: #ffffff; --teal: #0f6b5b; --teal-soft: #e3f0ec;
+    --gold: #9c6b26; --gold-soft: #fbf2e2; --mark: #f4e7cc;
+}
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) {
+        --page: #0f1316; --ink: #ece7de; --ink-2: #a49b8d; --hairline: #293238;
+        --raised: #1b2226; --card: #161c20; --teal: #46c9a6; --teal-soft: rgba(70, 201, 166, 0.14);
+        --gold: #dcaa63; --gold-soft: rgba(220, 170, 99, 0.12); --mark: rgba(70, 201, 166, 0.22);
+        color-scheme: dark;
+    }
+}
+html[data-theme='dark'] {
+    --page: #0f1316; --ink: #ece7de; --ink-2: #a49b8d; --hairline: #293238;
+    --raised: #1b2226; --card: #161c20; --teal: #46c9a6; --teal-soft: rgba(70, 201, 166, 0.14);
+    --gold: #dcaa63; --gold-soft: rgba(220, 170, 99, 0.12); --mark: rgba(70, 201, 166, 0.22);
+}
+body { background: radial-gradient(900px 340px at 50% -150px, var(--teal-soft), transparent 72%) no-repeat, var(--page); }
+
+/* رؤوس المجموعات: بطاقة أيقونة واضحة، والمربعات تحتها */
+.wr-group-head { display: flex; align-items: center; gap: 11px; margin: 0 0 var(--gap); padding: 12px 14px; border-radius: 18px; border: 1px solid var(--hairline); background: linear-gradient(180deg, var(--teal-soft) 0%, var(--card) 100%); box-shadow: 0 1px 2px rgba(26, 24, 21, 0.05), 0 3px 12px rgba(26, 24, 21, 0.05); }
+.wr-group-head::after { content: none; }
+.wr-group-icon { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; flex: 0 0 auto; border-radius: 12px; background: var(--card); color: var(--teal); }
+.wr-group-name { flex: 1; font-family: var(--sans), 'WarshSansBold', sans-serif; font-size: 16.5px; font-weight: 600; color: var(--ink); letter-spacing: 0; }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-group-head { box-shadow: none; } }
+html[data-theme='dark'] .wr-group-head { box-shadow: none; }
+
+/* العنوان والبحث */
+.wr-hero-mark { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 12px; background: var(--teal-soft); color: var(--teal); }
+.wr-hero-kicker { color: var(--ink-2); font-weight: 600; }
+.wr-ask { box-shadow: 0 1px 2px rgba(26, 24, 21, 0.04), 0 4px 18px rgba(26, 24, 21, 0.05); }
+.wr-ask-head .wr-icon { color: var(--teal); }
+.wr-ask-input:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px var(--teal-soft); }
+.wr-ask-go { border-color: var(--teal); background: linear-gradient(180deg, var(--teal) 0%, #0a5347 100%); color: #fff; box-shadow: 0 2px 10px rgba(15, 107, 91, 0.25); }
+.wr-ask-chip { background: var(--card); color: var(--ink-2); }
+.wr-ask-chip:hover { border-color: var(--teal); color: var(--teal); }
+.wr-mark { box-shadow: inset 0 -0.5em 0 var(--mark); }
+html[data-theme='dark'] .wr-ask-go { background: linear-gradient(180deg, #52d8b4 0%, #2ba98b 100%); color: #08130f; box-shadow: none; }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-ask-go { background: linear-gradient(180deg, #52d8b4 0%, #2ba98b 100%); color: #08130f; box-shadow: none; } }
+
+/* المربعات: أوضح وأقرب للمسة الحديثة */
+.wr-tile { background: linear-gradient(180deg, #ffffff 0%, #fbf6ec 100%); box-shadow: 0 1px 2px rgba(26, 24, 21, 0.05), 0 4px 14px rgba(26, 24, 21, 0.05); }
+.wr-tile::after { opacity: 0.35; }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-tile { box-shadow: none; } }
+html[data-theme='dark'] .wr-tile { box-shadow: none; }
+
+/* الشاهد من المتن: لون ذهبي يميّزه عن كلام الشارح */
+.wr-matn { border: 1px solid rgba(156, 107, 38, 0.28); border-inline-start: 3px solid var(--gold); background: var(--card); }
+.wr-matn-bab, .wr-matn-sep { color: var(--gold); }
+.wr-matn-note { background: var(--raised); }
+.wr-review .wr-icon, .wr-reader-note .wr-icon { color: var(--gold); }
+
+/* عناوين الأقسام: علامة صغيرة تعطي تراتبًا واضحًا */
+.wr-list-label { display: flex; align-items: center; gap: 7px; color: var(--ink); }
+.wr-list-label::before { content: ''; width: 7px; height: 7px; border-radius: 2px; background: var(--teal); flex: none; }
+.wr-action, .wr-ask-link, .wr-ask-open, .wr-ask-count { color: var(--teal); }
+.wr-theme { border-radius: 12px; }
+.wr-theme[aria-pressed='true'] { background: var(--teal-soft); }
+html[data-theme='dark'] .wr-tile, html[data-theme='dark'] .wr-group-icon { background: var(--card); }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-tile, html:not([data-theme]) .wr-group-icon { background: var(--card); } }
