@@ -845,3 +845,8 @@ html[data-theme='dark'] .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink)
 @media (prefers-color-scheme: dark) {
     html:not([data-theme]) .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink); }
 }
+
+/* ===== v44: اختيار شكل أيقونة التطبيق ===== */
+.wr-fp-icons { display: flex; flex-wrap: wrap; gap: 8px; }
+.wr-fp-ico-chip { gap: 7px; }
+.wr-fp-ico { width: 26px; height: 26px; border-radius: 7px; display: block; flex: none; }

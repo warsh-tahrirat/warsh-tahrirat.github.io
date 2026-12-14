@@ -1,4 +1,4 @@
-const CACHE = 'warsh-tahrirat-v43';
+const CACHE = 'warsh-tahrirat-v44';
 const ASSETS = [
     './',
     './index.html',
@@ -14,7 +14,27 @@ const ASSETS = [
     './sans-bold.woff',
     './icon-192.png',
     './icon-512.png',
-    './icon-maskable-512.png'
+    './icon-maskable-512.png',
+    './icon-192-egg.png',
+    './icon-512-egg.png',
+    './icon-maskable-512-egg.png',
+    './manifest-egg.webmanifest',
+    './icon-192-frame.png',
+    './icon-512-frame.png',
+    './icon-maskable-512-frame.png',
+    './manifest-frame.webmanifest',
+    './icon-192-seal.png',
+    './icon-512-seal.png',
+    './icon-maskable-512-seal.png',
+    './manifest-seal.webmanifest',
+    './icon-192-mihrab.png',
+    './icon-512-mihrab.png',
+    './icon-maskable-512-mihrab.png',
+    './manifest-mihrab.webmanifest',
+    './icon-192-teal.png',
+    './icon-512-teal.png',
+    './icon-maskable-512-teal.png',
+    './manifest-teal.webmanifest'
 ];
 
 self.addEventListener('install', (event) => {

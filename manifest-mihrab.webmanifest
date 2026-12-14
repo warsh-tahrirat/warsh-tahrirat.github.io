@@ -1,0 +1,33 @@
+{
+    "name": "تحريرات ورش من الشاطبية",
+    "short_name": "تحريرات ورش",
+    "description": "مرجع تحريرات ورش عن نافع من طريق الشاطبية، مع بحث في نصوص المصادر، يعمل بلا إنترنت.",
+    "lang": "ar",
+    "dir": "rtl",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#faf7f2",
+    "theme_color": "#faf7f2",
+    "icons": [
+        {
+            "src": "icon-192-mihrab.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icon-512-mihrab.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icon-maskable-512-mihrab.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
