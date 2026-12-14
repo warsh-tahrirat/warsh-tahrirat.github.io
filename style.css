@@ -879,3 +879,21 @@ html[data-theme='dark'] .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink)
 .wr-fp-group[open] > summary::after { content: '▴'; }
 .wr-fp-group > div { padding: 9px 2px 2px; }
 .wr-fp-install-title { margin: 10px 0 6px; }
+
+/* ===== v47: النص يتحدد ويتنسخ، وما فيش أي حاجة بتمنع لقطة الشاشة ===== */
+html, body {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+    touch-action: manipulation;
+}
+.wr-quote, .wr-quote *, .wr-note, .wr-topic-lead, .wr-face-text, .wr-pagequote p,
+.wr-matn-bayt, .wr-tile-title, .wr-list-label, .wr-sec-text, p, li, h1, h2, h3, blockquote {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+}
+.wr-appbar, .wr-fp-group > summary, .wr-fp-chip, .wr-fp-color, .wr-group-head, .wr-tile, .wr-indexbar {
+    -webkit-user-select: none;
+    user-select: none;
+}
