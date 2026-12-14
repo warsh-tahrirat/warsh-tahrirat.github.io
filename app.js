@@ -785,7 +785,7 @@ https://thahabi.org/book/19074
         </header>
         ${aa()}
         ${s}
-    </div>`}function ea(a){let n=x[a.id];return!n||!n.verses.length?'<section class="wr-list"><h2 class="wr-list-label">الشواهد من المتن</h2><p class="wr-note">لم أجد في المتن بيتًا يخص هذا التحرير بعينه، فتركت مكانه فارغًا بدل أن أنقل من معرفة عامة.</p></section>':`<section class="wr-list">
+    </div>`}function ea(a){let n=x[a.id];return!n||!n.verses.length?`<section class="wr-list"><h2 class="wr-list-label">الشواهد من المتن</h2><p class="wr-note">${a.why.some(s=>s.text.includes("الشاطبي"))?"أبيات الشاطبية منقولة هنا بلا رقم بيت في المطبوعة.":"لم أجد في المتن بيتًا يخص هذا التحرير بعينه، فتركت مكانه فارغًا بدل أن أنقل من معرفة عامة."}</p></section>`:`<section class="wr-list">
         <h2 class="wr-list-label">الشواهد من المتن</h2>
         <p class="wr-note">أبيات الشاطبية كما وردت في المتن، برقم البيت والباب والصفحة. البيت الممال بخط النسخ هو كلام الناظم، وما بعده من «توضيح» فهو كلام التطبيق مفصولًا عنه.</p>
         ${n.verses.map(e=>`<article class="wr-matn">
