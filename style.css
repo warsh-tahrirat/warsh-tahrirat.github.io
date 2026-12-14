@@ -248,6 +248,8 @@ html[data-theme='dark'] .wr-tile:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.
     --raised: #f2ebdf; --card: #ffffff; --teal: #0f6b5b; --teal-soft: #e3f0ec;
     --gold: #9c6b26; --gold-soft: #fbf2e2; --mark: #f4e7cc;
     --amber: #b0621a; --amber-soft: #f9ecd9;
+    --accent-deep: color-mix(in srgb, var(--teal) 72%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 8%, var(--card));
 }
 @media (prefers-color-scheme: dark) {
     html:not([data-theme]) {
@@ -255,6 +257,8 @@ html[data-theme='dark'] .wr-tile:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.
         --raised: #1b2226; --card: #161c20; --teal: #46c9a6; --teal-soft: rgba(70, 201, 166, 0.14);
         --gold: #dcaa63; --gold-soft: rgba(220, 170, 99, 0.12); --mark: rgba(70, 201, 166, 0.22);
         --amber: #e9ad61; --amber-soft: rgba(233, 173, 97, 0.16);
+        --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+        --accent-wash: color-mix(in srgb, var(--teal) 12%, var(--card));
         color-scheme: dark;
     }
 }
@@ -263,6 +267,8 @@ html[data-theme='dark'] {
     --raised: #1b2226; --card: #161c20; --teal: #46c9a6; --teal-soft: rgba(70, 201, 166, 0.14);
     --gold: #dcaa63; --gold-soft: rgba(220, 170, 99, 0.12); --mark: rgba(70, 201, 166, 0.22);
     --amber: #e9ad61; --amber-soft: rgba(233, 173, 97, 0.16);
+    --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 12%, var(--card));
 }
 body { background: radial-gradient(900px 340px at 50% -150px, var(--teal-soft), transparent 72%) no-repeat, var(--page); }
 
@@ -280,7 +286,7 @@ html[data-theme='dark'] .wr-group-head { box-shadow: none; }
 .wr-ask { box-shadow: 0 1px 2px rgba(26, 24, 21, 0.04), 0 4px 18px rgba(26, 24, 21, 0.05); }
 .wr-ask-head .wr-icon { color: var(--teal); }
 .wr-ask-input:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px var(--teal-soft); }
-.wr-ask-go { border-color: var(--teal); background: linear-gradient(180deg, var(--teal) 0%, #0a5347 100%); color: #fff; box-shadow: 0 2px 10px rgba(15, 107, 91, 0.25); }
+.wr-ask-go { border-color: var(--teal); background: linear-gradient(180deg, var(--teal) 0%, var(--accent-deep) 100%); color: #fff; box-shadow: 0 2px 10px color-mix(in srgb, var(--teal) 30%, transparent); }
 .wr-ask-chip { background: var(--card); color: var(--ink-2); }
 .wr-ask-chip:hover { border-color: var(--teal); color: var(--teal); }
 .wr-mark { box-shadow: inset 0 -0.5em 0 var(--mark); }
@@ -288,7 +294,7 @@ html[data-theme='dark'] .wr-ask-go { background: linear-gradient(180deg, #52d8b4
 @media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-ask-go { background: linear-gradient(180deg, #52d8b4 0%, #2ba98b 100%); color: #08130f; box-shadow: none; } }
 
 /* المربعات: أوضح وأقرب للمسة الحديثة */
-.wr-tile { background: linear-gradient(180deg, #ffffff 0%, #fbf6ec 100%); box-shadow: 0 1px 2px rgba(26, 24, 21, 0.05), 0 4px 14px rgba(26, 24, 21, 0.05); }
+.wr-tile { background: linear-gradient(180deg, var(--card) 0%, var(--accent-wash) 100%); box-shadow: 0 1px 2px rgba(26, 24, 21, 0.05), 0 4px 14px rgba(26, 24, 21, 0.05); }
 .wr-tile::after { opacity: 0.35; }
 @media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-tile { box-shadow: none; } }
 html[data-theme='dark'] .wr-tile { box-shadow: none; }
@@ -308,13 +314,13 @@ html[data-theme='dark'] .wr-tile { box-shadow: none; }
 html[data-theme='dark'] .wr-tile, html[data-theme='dark'] .wr-group-icon { background: var(--card); }
 @media (prefers-color-scheme: dark) { html:not([data-theme]) .wr-tile, html:not([data-theme]) .wr-group-icon { background: var(--card); } }
 /* ===== v12: أخضر أعمق لبطاقات المجموعات، وجدول الأوجه بطاقات ===== */
-.wr-group-head { background: linear-gradient(180deg, #126a52 0%, #0c5140 100%); border-color: #0c5140; box-shadow: 0 4px 16px rgba(12, 81, 64, 0.22); }
+.wr-group-head { background: linear-gradient(180deg, var(--teal) 0%, var(--accent-deep) 100%); border-color: var(--accent-deep); box-shadow: 0 4px 16px color-mix(in srgb, var(--teal) 26%, transparent); }
 .wr-group-icon { background: rgba(255, 255, 255, 0.18); color: #ffffff; }
 .wr-group-name { color: #ffffff; font-size: 17px; }
-html[data-theme='dark'] .wr-group-head { background: linear-gradient(180deg, #157a60 0%, #0e5443 100%); border-color: #157a60; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+html[data-theme='dark'] .wr-group-head { background: linear-gradient(180deg, color-mix(in srgb, var(--teal) 80%, #000) 0%, var(--accent-deep) 100%); border-color: color-mix(in srgb, var(--teal) 70%, #000); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
 html[data-theme='dark'] .wr-group-icon { background: rgba(255, 255, 255, 0.16); color: #f2fffa; }
 @media (prefers-color-scheme: dark) {
-    html:not([data-theme]) .wr-group-head { background: linear-gradient(180deg, #157a60 0%, #0e5443 100%); border-color: #157a60; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+    html:not([data-theme]) .wr-group-head { background: linear-gradient(180deg, color-mix(in srgb, var(--teal) 80%, #000) 0%, var(--accent-deep) 100%); border-color: color-mix(in srgb, var(--teal) 70%, #000); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
     html:not([data-theme]) .wr-group-icon { background: rgba(255, 255, 255, 0.16); color: #f2fffa; }
 }
 
@@ -446,6 +452,27 @@ html[data-font='kufi'] { --content-font: 'KufiApp', var(--sans); }
 html[data-font='ruqaa'] { --content-font: 'RuqaaApp', var(--naskh); }
 .wr-hero-title, .wr-topic-title, .wr-quote-text, .wr-verse-text, .wr-matn-verse,
 .wr-reader-text p, .wr-ask-text, .wr-faces-source, .wr-read-text { font-family: var(--content-font); }
+/* خط القراءة يحكم العناوين والنصوص كلها، والواجهة الصغيرة بس تفضل بخط التطبيق */
+body { font-family: var(--content-font); }
+.wr-fp-chip, .wr-fp-title, .wr-fp-color, .wr-indexnum, .wr-indexgroup-count, .wr-index-count,
+.wr-index-all, .wr-theme, .wr-back, .wr-ask-go, .wr-ask-chip, .wr-install-go { font-family: var(--sans); }
+.wr-group-name, .wr-tile-title, .wr-appbar-title, .wr-sec-text, .wr-indexgroup-name, .wr-indexlink,
+.wr-topic-lead, .wr-note, .wr-face-place, .wr-face-chip, .wr-face-text, .wr-pagequote p, .wr-table,
+.wr-matn-bab, .wr-matn-ref, .wr-read-label, .wr-ask-note, .wr-topic-place, .wr-hero-kicker,
+.wr-matn-note-label, .wr-tile-title span { font-family: var(--content-font); }
+html[data-font='ruqaa'] .wr-tile-title, html[data-font='ruqaa'] .wr-group-name,
+html[data-font='ruqaa'] .wr-sec-text, html[data-font='ruqaa'] .wr-indexlink { line-height: 2.05; }
+html[data-font='kufi'] .wr-tile-title, html[data-font='kufi'] .wr-group-name,
+html[data-font='kufi'] .wr-sec-text, html[data-font='kufi'] .wr-indexlink { line-height: 1.9; }
+html[data-font='ruqaa'] .wr-hero-title { line-height: 1.85; }
+html[data-font='ruqaa'] .wr-topic-title { line-height: 1.8; }
+html[data-font='ruqaa'] .wr-appbar-title, html[data-font='ruqaa'] .wr-hero-kicker { line-height: 1.9; }
+html[data-font='ruqaa'] .wr-ask-input { line-height: 2.1; min-height: 54px; }
+html[data-font='ruqaa'] .wr-topic-lead, html[data-font='ruqaa'] .wr-note,
+html[data-font='ruqaa'] .wr-pagequote p, html[data-font='ruqaa'] .wr-face-text { line-height: 2.1; }
+html[data-font='kufi'] .wr-hero-title { line-height: 1.6; }
+html[data-font='kufi'] .wr-topic-title { line-height: 1.6; }
+html[data-font='kufi'] .wr-ask-input { line-height: 1.9; }
 body { font-size: calc(15px * var(--fs)); }
 .wr-hero-title { font-size: calc(26px * var(--fs)); }
 .wr-topic-title { font-size: calc(23px * var(--fs)); }
@@ -678,3 +705,87 @@ html[data-font='kufi'] .wr-reader-text p { line-height: 2.2; }
 html[data-font='quran'] .wr-quote-text, html[data-font='quran'] .wr-read-text,
 html[data-font='quran'] .wr-verse-text, html[data-font='quran'] .wr-matn-verse,
 html[data-font='quran'] .wr-reader-text p { line-height: 2.25; }
+
+/* ===== v40: تحكم منفصل — لون وخط لكل جزء ===== */
+:root {
+    --p-green: #4f8b7c; --p-blue: #3f6fa8; --p-gold: #9c6b26; --p-plum: #7a5a8c; --p-slate: #4e6070;
+    --head-font: var(--naskh);
+    --head-ink: var(--teal);
+    --sec-ink: var(--teal);
+    --accent-deep: color-mix(in srgb, var(--sec-ink) 72%, #000);
+    --accent-wash: color-mix(in srgb, var(--sec-ink) 8%, var(--card));
+}
+html[data-theme='dark'] {
+    --p-green: #7cc0ad; --p-blue: #78aede; --p-gold: #d8ab63; --p-plum: #b79ccc; --p-slate: #9fb2c0;
+    --accent-deep: color-mix(in srgb, var(--sec-ink) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--sec-ink) 12%, var(--card));
+}
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) {
+        --p-green: #7cc0ad; --p-blue: #78aede; --p-gold: #d8ab63; --p-plum: #b79ccc; --p-slate: #9fb2c0;
+        --accent-deep: color-mix(in srgb, var(--sec-ink) 55%, #000);
+        --accent-wash: color-mix(in srgb, var(--sec-ink) 12%, var(--card));
+    }
+}
+html[data-hfont='naskh'] { --head-font: var(--naskh); }
+html[data-hfont='sans'] { --head-font: var(--sans); }
+html[data-hfont='amiri'] { --head-font: 'AmiriApp', var(--naskh); }
+html[data-hfont='quran'] { --head-font: 'QuranApp', var(--naskh); }
+html[data-hfont='kufi'] { --head-font: 'KufiApp', var(--sans); }
+html[data-hfont='ruqaa'] { --head-font: 'RuqaaApp', var(--naskh); }
+html[data-hcolor='green'] { --head-ink: var(--p-green); }
+html[data-hcolor='blue'] { --head-ink: var(--p-blue); }
+html[data-hcolor='gold'] { --head-ink: var(--p-gold); }
+html[data-hcolor='plum'] { --head-ink: var(--p-plum); }
+html[data-hcolor='slate'] { --head-ink: var(--p-slate); }
+html[data-scolor='green'] { --sec-ink: var(--p-green); }
+html[data-scolor='blue'] { --sec-ink: var(--p-blue); }
+html[data-scolor='gold'] { --sec-ink: var(--p-gold); }
+html[data-scolor='plum'] { --sec-ink: var(--p-plum); }
+html[data-scolor='slate'] { --sec-ink: var(--p-slate); }
+
+/* خط العناوين */
+.wr-hero-title, .wr-topic-title, .wr-appbar-title, .wr-group-name, .wr-tile-title,
+.wr-indexgroup-name, .wr-index-title, .wr-sec-text, .wr-list-label, .wr-tile-title span {
+    font-family: var(--head-font);
+}
+html[data-hfont='ruqaa'] .wr-hero-title { line-height: 1.85; }
+html[data-hfont='ruqaa'] .wr-topic-title { line-height: 1.8; }
+html[data-hfont='ruqaa'] .wr-appbar-title, html[data-hfont='ruqaa'] .wr-index-title { line-height: 1.9; }
+html[data-hfont='ruqaa'] .wr-tile-title, html[data-hfont='ruqaa'] .wr-group-name,
+html[data-hfont='ruqaa'] .wr-sec-text, html[data-hfont='ruqaa'] .wr-indexgroup-name,
+html[data-hfont='ruqaa'] .wr-list-label { line-height: 2.05; }
+html[data-hfont='kufi'] .wr-hero-title { line-height: 1.6; }
+html[data-hfont='kufi'] .wr-topic-title { line-height: 1.6; }
+html[data-hfont='kufi'] .wr-tile-title, html[data-hfont='kufi'] .wr-group-name,
+html[data-hfont='kufi'] .wr-sec-text, html[data-hfont='kufi'] .wr-indexgroup-name { line-height: 1.9; }
+
+/* لون العناوين */
+.wr-hero-title, .wr-topic-title, .wr-appbar-title, .wr-index-title, .wr-indexgroup-name,
+.wr-list-label, .wr-tile-title, .wr-tile-title span { color: var(--head-ink); }
+
+/* لون الأقسام: رأس القسم، المربعات، أيقوناتها، وزر البحث */
+.wr-group-head {
+    background: linear-gradient(180deg, var(--sec-ink) 0%, var(--accent-deep) 100%);
+    border-color: var(--accent-deep);
+    box-shadow: 0 4px 16px color-mix(in srgb, var(--sec-ink) 26%, transparent);
+}
+html[data-theme='dark'] .wr-group-head {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--sec-ink) 80%, #000) 0%, var(--accent-deep) 100%);
+    border-color: color-mix(in srgb, var(--sec-ink) 70%, #000);
+}
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) .wr-group-head {
+        background: linear-gradient(180deg, color-mix(in srgb, var(--sec-ink) 80%, #000) 0%, var(--accent-deep) 100%);
+        border-color: color-mix(in srgb, var(--sec-ink) 70%, #000);
+    }
+}
+.wr-tile { background: linear-gradient(180deg, var(--card) 0%, var(--accent-wash) 100%); }
+.wr-tile::after { background: var(--sec-ink); }
+.wr-tile:hover { border-color: var(--sec-ink); }
+.wr-ask-go {
+    border-color: var(--sec-ink);
+    background: linear-gradient(180deg, var(--sec-ink) 0%, var(--accent-deep) 100%);
+    box-shadow: 0 2px 10px color-mix(in srgb, var(--sec-ink) 30%, transparent);
+}
+.wr-fp-dot-auto { background: transparent; border: 1px dashed var(--ink-2); box-shadow: none; }
