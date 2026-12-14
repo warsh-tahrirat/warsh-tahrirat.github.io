@@ -1,4 +1,4 @@
-const CACHE = 'warsh-tahrirat-v42';
+const CACHE = 'warsh-tahrirat-v43';
 const ASSETS = [
     './',
     './index.html',

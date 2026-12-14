@@ -789,3 +789,59 @@ html[data-theme='dark'] .wr-group-head {
     box-shadow: 0 2px 10px color-mix(in srgb, var(--sec-ink) 30%, transparent);
 }
 .wr-fp-dot-auto { background: transparent; border: 1px dashed var(--ink-2); box-shadow: none; }
+
+/* ===== v43: لون العنوان الفرعي ولون مربعه ===== */
+:root {
+    --sub-fill: var(--amber);
+    --sub-bg: var(--amber-soft);
+    --sub-ink: var(--head-ink);
+    --sub-line: color-mix(in srgb, var(--amber) 26%, transparent);
+    --sub-rule: var(--amber);
+    --sub-icon-bg: var(--amber);
+    --sub-icon-ink: #fff;
+}
+html[data-theme='dark'] { --sub-icon-ink: #1a1206; }
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) { --sub-icon-ink: #1a1206; }
+}
+/* لون الأقسام يوصل لمربع العنوان الفرعي، ولون المربع صار له تحكم مستقل */
+html[data-scolor] { --sub-fill: var(--sec-ink); }
+html[data-ssub='green'] { --sub-fill: var(--p-green); }
+html[data-ssub='blue'] { --sub-fill: var(--p-blue); }
+html[data-ssub='gold'] { --sub-fill: var(--p-gold); }
+html[data-ssub='plum'] { --sub-fill: var(--p-plum); }
+html[data-ssub='slate'] { --sub-fill: var(--p-slate); }
+html[data-scolor], html[data-ssub] {
+    --sub-bg: var(--sub-fill);
+    --sub-ink: #fff;
+    --sub-line: color-mix(in srgb, var(--sub-fill) 45%, transparent);
+    --sub-rule: color-mix(in srgb, var(--sub-fill) 65%, #000);
+    --sub-icon-bg: rgba(255, 255, 255, 0.22);
+    --sub-icon-ink: #fff;
+}
+html[data-theme='dark'][data-scolor], html[data-theme='dark'][data-ssub] {
+    --sub-bg: color-mix(in srgb, var(--sub-fill) 72%, #000);
+}
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme])[data-scolor], html:not([data-theme])[data-ssub] {
+        --sub-bg: color-mix(in srgb, var(--sub-fill) 72%, #000);
+    }
+}
+/* لون نص العنوان الفرعي، مستقل عن لون المربع */
+html[data-hsub='green'] { --sub-ink: var(--p-green); }
+html[data-hsub='blue'] { --sub-ink: var(--p-blue); }
+html[data-hsub='gold'] { --sub-ink: var(--p-gold); }
+html[data-hsub='plum'] { --sub-ink: var(--p-plum); }
+html[data-hsub='slate'] { --sub-ink: var(--p-slate); }
+
+.wr-list-label {
+    color: var(--sub-ink);
+    background: var(--sub-bg);
+    border-color: var(--sub-line);
+    border-inline-start: 3px solid var(--sub-rule);
+}
+.wr-list-label .wr-sec-icon { background: var(--sub-icon-bg); color: var(--sub-icon-ink); }
+html[data-theme='dark'] .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink); }
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink); }
+}
