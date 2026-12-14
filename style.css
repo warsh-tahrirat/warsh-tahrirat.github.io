@@ -846,11 +846,6 @@ html[data-theme='dark'] .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink)
     html:not([data-theme]) .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink); }
 }
 
-/* ===== v44: اختيار شكل أيقونة التطبيق ===== */
-.wr-fp-icons { display: flex; flex-wrap: wrap; gap: 8px; }
-.wr-fp-ico-chip { gap: 7px; }
-.wr-fp-ico { width: 26px; height: 26px; border-radius: 7px; display: block; flex: none; }
-
 /* ===== v45: لوحة الإعدادات — سحب حقيقي ومجموعات مقفولة ===== */
 .wr-fontpanel {
     max-height: calc(100dvh - 156px);
