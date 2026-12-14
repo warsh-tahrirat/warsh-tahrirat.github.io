@@ -850,3 +850,37 @@ html[data-theme='dark'] .wr-list-label .wr-sec-icon { color: var(--sub-icon-ink)
 .wr-fp-icons { display: flex; flex-wrap: wrap; gap: 8px; }
 .wr-fp-ico-chip { gap: 7px; }
 .wr-fp-ico { width: 26px; height: 26px; border-radius: 7px; display: block; flex: none; }
+
+/* ===== v45: لوحة الإعدادات — سحب حقيقي ومجموعات مقفولة ===== */
+.wr-fontpanel {
+    max-height: calc(100dvh - 156px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding-bottom: 10px;
+}
+.wr-fp-group { border: 0; margin: 0 0 6px; }
+.wr-fp-group > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 38px;
+    margin: 0;
+    padding: 0 11px;
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    background: var(--page);
+    color: var(--ink);
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+.wr-fp-group > summary::-webkit-details-marker { display: none; }
+.wr-fp-group > summary::after { content: '▾'; font-size: 10px; color: var(--ink-2); }
+.wr-fp-group[open] > summary { border-color: var(--teal); color: var(--teal); border-end-start-radius: 6px; border-end-end-radius: 6px; }
+.wr-fp-group[open] > summary::after { content: '▴'; }
+.wr-fp-group > div { padding: 9px 2px 2px; }
+.wr-fp-install-title { margin: 10px 0 6px; }
