@@ -367,3 +367,18 @@ html[data-theme='dark'] .wr-read-barred .wr-read-face { background: rgba(224, 13
 .wr-read-practice { border-color: rgba(15, 107, 91, 0.32); background: var(--teal-soft); }
 .wr-read-practice .wr-read-label, .wr-read-practice .wr-read-face { color: var(--teal); }
 .wr-read-practice .wr-read-face { background: var(--card); }
+/* الوجه الممتنع داخل جدول الأوجه */
+.wr-face-barred { border-color: rgba(163, 59, 42, 0.38); background: rgba(163, 59, 42, 0.05); }
+.wr-face-term { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; color: #a33b2a; }
+.wr-face-chip-barred { color: #a33b2a; background: rgba(163, 59, 42, 0.08); border: 1px solid rgba(163, 59, 42, 0.35); }
+.wr-face-quote { margin: 8px 0 6px; padding: 0; border: 0; font-size: 12.5px; line-height: 1.9; color: var(--ink-2); }
+.wr-face-src { margin: 0; font-size: 11.5px; color: var(--ink-2); }
+.wr-face-src a { color: var(--teal); text-decoration: none; }
+html[data-theme='dark'] .wr-face-barred { border-color: rgba(224, 139, 116, 0.4); background: rgba(224, 139, 116, 0.08); }
+html[data-theme='dark'] .wr-face-term, html[data-theme='dark'] .wr-face-chip-barred { color: #e08b74; }
+html[data-theme='dark'] .wr-face-chip-barred { background: rgba(224, 139, 116, 0.1); border-color: rgba(224, 139, 116, 0.35); }
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme]) .wr-face-barred { border-color: rgba(224, 139, 116, 0.4); background: rgba(224, 139, 116, 0.08); }
+    html:not([data-theme]) .wr-face-term, html:not([data-theme]) .wr-face-chip-barred { color: #e08b74; }
+    html:not([data-theme]) .wr-face-chip-barred { background: rgba(224, 139, 116, 0.1); border-color: rgba(224, 139, 116, 0.35); }
+}
