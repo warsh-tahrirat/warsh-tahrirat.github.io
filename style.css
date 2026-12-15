@@ -1563,3 +1563,80 @@ html[data-theme='dark'], html:not([data-theme]) {
     .sk-stats { margin-top: 12px !important; margin-bottom: 0 !important; }
     .wr-page { max-width: none !important; margin-inline: 0 !important; }
 }
+
+/* ===== v17: «لون التطبيق والخلفية» بيغيّر خلفية التطبيق والهيرو فعليًا ===== *//* الافتراضي (أخضر) ما لوش أي قاعدة هنا، فشكله زي ما هو بالحرف */html[data-color='blue'][data-theme='dark'],
+html[data-color='blue']:not([data-theme]) {
+    --sk-bg: #090c11;
+    --sk-surface: #131821;
+    --sk-surface-2: #1a2130;
+    --sk-card: #151b24;
+    --sk-input: #0e131a;
+    --sk-nav: rgba(9, 12, 17, 0.98);
+    --sk-hero: linear-gradient(155deg, #123253 0%, #0b2138 62%, #08182a 100%);
+}
+html[data-color='gold'][data-theme='dark'],
+html[data-color='gold']:not([data-theme]) {
+    --sk-bg: #0d0a06;
+    --sk-surface: #1a150e;
+    --sk-surface-2: #241c12;
+    --sk-card: #1c1610;
+    --sk-input: #120e09;
+    --sk-nav: rgba(13, 10, 6, 0.98);
+    --sk-hero: linear-gradient(155deg, #5a3f14 0%, #3d2a0c 62%, #2c1e08 100%);
+}
+html[data-color='plum'][data-theme='dark'],
+html[data-color='plum']:not([data-theme]) {
+    --sk-bg: #0c090e;
+    --sk-surface: #181222;
+    --sk-surface-2: #211730;
+    --sk-card: #1a1324;
+    --sk-input: #100b16;
+    --sk-nav: rgba(12, 9, 14, 0.98);
+    --sk-hero: linear-gradient(155deg, #3c2456 0%, #2a1840 62%, #1f1230 100%);
+}
+html[data-color='slate'][data-theme='dark'],
+html[data-color='slate']:not([data-theme]) {
+    --sk-bg: #0a0b0c;
+    --sk-surface: #16181a;
+    --sk-surface-2: #1e2124;
+    --sk-card: #181b1e;
+    --sk-input: #0f1113;
+    --sk-nav: rgba(10, 11, 12, 0.98);
+    --sk-hero: linear-gradient(155deg, #33414c 0%, #242e36 62%, #1a2228 100%);
+}
+html[data-color='blue'][data-theme='light'] {
+    --sk-bg: #eaf0f6;
+    --sk-surface: #ffffff;
+    --sk-surface-2: #f6f9fc;
+    --sk-card: #ffffff;
+    --sk-input: #eef3f8;
+    --sk-nav: rgba(250, 252, 254, 0.98);
+    --sk-hero: linear-gradient(155deg, #2a4f7a 0%, #1d3a5c 62%, #16304c 100%);
+}
+html[data-color='gold'][data-theme='light'] {
+    --sk-bg: #f5efe1;
+    --sk-surface: #fffdf8;
+    --sk-surface-2: #fbf6ec;
+    --sk-card: #fffdf8;
+    --sk-input: #f7f0e2;
+    --sk-nav: rgba(253, 251, 246, 0.98);
+    --sk-hero: linear-gradient(155deg, #7a5a1f 0%, #5a4114 62%, #46320f 100%);
+}
+html[data-color='plum'][data-theme='light'] {
+    --sk-bg: #f1ecf4;
+    --sk-surface: #fffdff;
+    --sk-surface-2: #f8f4fb;
+    --sk-card: #fffdff;
+    --sk-input: #f3edf7;
+    --sk-nav: rgba(252, 250, 253, 0.98);
+    --sk-hero: linear-gradient(155deg, #5a3f70 0%, #422c53 62%, #33213f 100%);
+}
+html[data-color='slate'][data-theme='light'] {
+    --sk-bg: #eceeef;
+    --sk-surface: #ffffff;
+    --sk-surface-2: #f6f7f8;
+    --sk-card: #ffffff;
+    --sk-input: #eef0f2;
+    --sk-nav: rgba(250, 251, 251, 0.98);
+    --sk-hero: linear-gradient(155deg, #44555f 0%, #33424a 62%, #26333a 100%);
+}
