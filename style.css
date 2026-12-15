@@ -1535,3 +1535,12 @@ html[data-theme='dark'], html:not([data-theme]) {
     -webkit-overflow-scrolling: touch;
     padding-bottom: calc(96px + env(safe-area-inset-bottom)) !important;
 }
+
+/* ===== v15: تاب واحد مضيء بس، ومفيش hover لاصق على الموبايل ===== */
+.sk-item { -webkit-tap-highlight-color: transparent; }
+@media (hover: none), (pointer: coarse) {
+    .sk-item:hover { color: var(--sk-ink-2) !important; }
+    .sk-item:hover .sk-chip { border-color: var(--sk-chip2-line) !important; }
+    .sk-item.is-on:hover { color: var(--sk-gold) !important; }
+    .sk-item.is-on:hover .sk-chip { border-color: var(--sk-gold) !important; }
+}
