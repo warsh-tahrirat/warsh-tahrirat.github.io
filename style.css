@@ -1544,3 +1544,22 @@ html[data-theme='dark'], html:not([data-theme]) {
     .sk-item.is-on:hover { color: var(--sk-gold) !important; }
     .sk-item.is-on:hover .sk-chip { border-color: var(--sk-gold) !important; }
 }
+
+/* ===== v16: الشاشات الكبيرة بعرض الصفحة كامل وبحواف واحدة ===== */
+@media (min-width: 768px) {
+    .wr-hero,
+    .wr-ask,
+    .wr-group,
+    .wr-topic-head,
+    .wr-list,
+    .wr-source,
+    .wr-foot,
+    .sk-stats {
+        box-sizing: border-box !important;
+        width: auto !important;
+        max-width: none !important;
+        margin-inline: var(--gutter) !important;
+    }
+    .sk-stats { margin-top: 12px !important; margin-bottom: 0 !important; }
+    .wr-page { max-width: none !important; margin-inline: 0 !important; }
+}
