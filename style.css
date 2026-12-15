@@ -1640,3 +1640,16 @@ html[data-color='slate'][data-theme='light'] {
     --sk-nav: rgba(250, 251, 251, 0.98);
     --sk-hero: linear-gradient(155deg, #44555f 0%, #33424a 62%, #26333a 100%);
 }
+
+/* ===== v18: مرجع الصفحة في كارت الاقتباس نفسه بيفتح الصفحة ===== */
+.wr-quote-page.is-link {
+    color: inherit !important;
+    text-decoration: none !important;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.wr-quote-page.is-link:active { opacity: 0.65; }
+
+/* ===== v18: عنوان صفحة النشر يبان كامل وزرار «افتح الصفحة» ما يتعصرش ===== */
+.wr-pagequote-head { flex-wrap: wrap !important; gap: 4px 10px !important; }
+.wr-pagequote-link { flex: 0 0 auto !important; white-space: nowrap !important; }
