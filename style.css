@@ -1521,3 +1521,17 @@ html[data-theme='dark'], html:not([data-theme]) {
 .wr-ask-input, .wr-ask-go { height: 42px !important; }
 .wr-ask-examples { margin-top: 6px !important; }
 .wr-ask-chip { min-height: 26px !important; }
+
+/* ===== v14: الفهرس يتمرر صح وآخره ما يتغطاش بالشريط السفلي ===== */
+.wr-indexpanel {
+    height: 100% !important;
+    max-height: 100dvh !important;
+    overflow: hidden !important;
+}
+.wr-indexbody {
+    min-height: 0 !important;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom)) !important;
+}
