@@ -2262,3 +2262,28 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 .wr-shahid2-sum::marker { content: ''; }
 .wr-shahid2[open] .wr-shahid2-sum { border-bottom: 1px dashed var(--hairline); margin-bottom: 2px; }
 .wr-shahid2 > .wr-babsh-b, .wr-shahid2 > .wr-babsh-s, .wr-shahid2 > details, .wr-shahid2 > div { padding: 0 6px; }
+
+/* ===== v601: خانة بحث مختصرة أعلى الفرش والأصول ===== */
+.sk-qbar {
+    display: flex; align-items: center; gap: 8px;
+    margin: 10px var(--gutter) 4px; padding: 6px 8px 6px 10px;
+    border: 1px solid var(--sk-line); border-radius: 14px;
+    background: var(--sk-surface);
+}
+.sk-qbar-ic { display: inline-flex; color: var(--sk-ink-2); flex: none; }
+.sk-qbar-in {
+    flex: 1 1 auto; min-width: 0; height: 38px; border: 0; background: transparent;
+    color: var(--sk-ink); font-family: inherit; font-size: 14px; line-height: 1.6;
+}
+.sk-qbar-in::placeholder { color: var(--sk-ink-2); opacity: 0.85; }
+.sk-qbar-in:focus { outline: none; }
+.sk-qbar-in::-webkit-search-cancel-button { -webkit-appearance: none; }
+.sk-qbar-go {
+    flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 10px;
+    background: var(--sk-gold); color: var(--sk-gold-ink);
+    font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+
+/* ===== v601: شريط التحميل مبيغطّيش آخر الصفحة ===== */
+body.sk-offline .wr-page { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
+body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
