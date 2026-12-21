@@ -26,6 +26,7 @@ html[data-theme='sepia'] {
     --amber: #b07a3c; --amber-soft: rgba(176, 122, 60, 0.14);
     --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
     --accent-wash: color-mix(in srgb, var(--teal) 10%, var(--card));
+    --sk-sec: #5c4322;
     color-scheme: light;
 }
 html[data-theme='darkwarm'] {
@@ -35,6 +36,7 @@ html[data-theme='darkwarm'] {
     --amber: #e9ad61; --amber-soft: rgba(233, 173, 97, 0.16);
     --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
     --accent-wash: color-mix(in srgb, var(--teal) 12%, var(--card));
+    --sk-sec: #3a2b1c;
     color-scheme: dark;
 }
 html[data-theme='sepia'] .wr-ask-go, html[data-theme='darkwarm'] .wr-ask-go {
@@ -1012,6 +1014,61 @@ html[data-theme='darkwarm'] {
     --sk-chip2-line: #4a3a2c;
     --sk-soft-gold: rgba(227, 185, 120, 0.16);
     color-scheme: dark;
+}
+html[data-theme='bright'] {
+    --page: #f7f8fb; --ink: #111827; --ink-2: #5b6474; --hairline: #e3e6ee;
+    --raised: #eef1f7; --card: #ffffff; --teal: #4f46e5; --teal-soft: rgba(79, 70, 229, 0.10);
+    --gold: #4f46e5; --gold-soft: rgba(79, 70, 229, 0.10); --mark: rgba(79, 70, 229, 0.14);
+    --amber: #6d5ce7; --amber-soft: rgba(109, 92, 231, 0.12);
+    --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 8%, var(--card));
+    --sk-bg: #f7f8fb; --sk-surface: #ffffff; --sk-surface-2: #ffffff; --sk-card: #ffffff;
+    --sk-line: rgba(17, 24, 39, 0.10); --sk-ink: #111827; --sk-ink-2: #5b6474;
+    --sk-gold: #4f46e5; --sk-gold-2: #4338ca; --sk-gold-ink: #ffffff;
+    --sk-hero: linear-gradient(155deg, #4f46e5 0%, #3730a3 62%, #312e81 100%); --sk-hero-ink: #ffffff;
+    --sk-chip: rgba(79, 70, 229, 0.07); --sk-input: #f3f4f8; --sk-nav: rgba(255, 255, 255, 0.98);
+    --sk-chip2: #e5e7ee; --sk-chip2-ink: #1f2937; --sk-chip2-line: #d3d7e2;
+    --sk-soft-gold: rgba(79, 70, 229, 0.12);
+    --sk-sec: #3730a3;
+    color-scheme: light;
+}
+html[data-theme='cool'] {
+    --page: #f6f9fb; --ink: #0f172a; --ink-2: #566274; --hairline: #dde5ec;
+    --raised: #eef4f8; --card: #ffffff; --teal: #0e7490; --teal-soft: rgba(14, 116, 144, 0.10);
+    --gold: #0e7490; --gold-soft: rgba(14, 116, 144, 0.10); --mark: rgba(14, 116, 144, 0.14);
+    --amber: #0d7f95; --amber-soft: rgba(13, 127, 149, 0.12);
+    --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 8%, var(--card));
+    --sk-bg: #f6f9fb; --sk-surface: #ffffff; --sk-surface-2: #ffffff; --sk-card: #ffffff;
+    --sk-line: rgba(15, 23, 42, 0.10); --sk-ink: #0f172a; --sk-ink-2: #566274;
+    --sk-gold: #0e7490; --sk-gold-2: #0b5c73; --sk-gold-ink: #ffffff;
+    --sk-hero: linear-gradient(155deg, #0e7490 0%, #0b5568 62%, #0a4655 100%); --sk-hero-ink: #ffffff;
+    --sk-chip: rgba(14, 116, 144, 0.07); --sk-input: #eff5f8; --sk-nav: rgba(255, 255, 255, 0.98);
+    --sk-chip2: #e0e9ee; --sk-chip2-ink: #16303a; --sk-chip2-line: #cddae2;
+    --sk-soft-gold: rgba(14, 116, 144, 0.12);
+    --sk-sec: #0b5568;
+    color-scheme: light;
+}
+html[data-theme='coral'] {
+    --page: #fdf8f7; --ink: #1f1a1a; --ink-2: #6b5f5d; --hairline: #ecdfdc;
+    --raised: #f9efed; --card: #ffffff; --teal: #d15348; --teal-soft: rgba(209, 83, 72, 0.10);
+    --gold: #d15348; --gold-soft: rgba(209, 83, 72, 0.10); --mark: rgba(209, 83, 72, 0.14);
+    --amber: #c2503f; --amber-soft: rgba(194, 80, 63, 0.12);
+    --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 8%, var(--card));
+    --sk-bg: #fdf8f7; --sk-surface: #ffffff; --sk-surface-2: #ffffff; --sk-card: #ffffff;
+    --sk-line: rgba(31, 26, 26, 0.10); --sk-ink: #1f1a1a; --sk-ink-2: #6b5f5d;
+    --sk-gold: #d15348; --sk-gold-2: #b8433a; --sk-gold-ink: #ffffff;
+    --sk-hero: linear-gradient(155deg, #d15348 0%, #a83c33 62%, #8f3029 100%); --sk-hero-ink: #ffffff;
+    --sk-chip: rgba(209, 83, 72, 0.07); --sk-input: #fbf1ef; --sk-nav: rgba(255, 255, 255, 0.98);
+    --sk-chip2: #f0e2df; --sk-chip2-ink: #3a2b28; --sk-chip2-line: #e2cfcb;
+    --sk-soft-gold: rgba(209, 83, 72, 0.12);
+    --sk-sec: #a83c33;
+    color-scheme: light;
+}
+html[data-theme='bright'] .wr-ask-go, html[data-theme='cool'] .wr-ask-go, html[data-theme='coral'] .wr-ask-go {
+    background: linear-gradient(180deg, var(--teal) 0%, var(--accent-deep) 100%);
+    color: #fff;
 }
 html, body { background: var(--sk-bg) !important; color: var(--sk-ink) !important; }
 body { padding-bottom: 112px; }
