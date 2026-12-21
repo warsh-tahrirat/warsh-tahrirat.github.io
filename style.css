@@ -652,9 +652,13 @@ html[data-color]:not([data-color='green']) .wr-appbar { background: color-mix(in
     color: var(--teal);
     transition: transform 0.18s ease;
 }
-.wr-indexgroup.is-open .wr-indexgroup-chev { transform: rotate(-90deg); }
-.wr-indexgroup.is-open .wr-indexgroup-head { background: var(--card); border-color: var(--teal); }
-.wr-indexgroup.is-open .wr-indexlist { margin-top: 8px; }
+.wr-indexgroup[open] .wr-indexgroup-chev { transform: rotate(-90deg); }
+.wr-indexgroup[open] .wr-indexgroup-head { background: var(--card); border-color: var(--teal); }
+.wr-indexgroup[open] .wr-indexlist { margin-top: 8px; }
+.wr-indexgroup-head { list-style: none; }
+.wr-indexgroup:not([open]) > .wr-indexlist { display: none; }
+.wr-indexgroup-head::-webkit-details-marker { display: none; }
+.wr-indexgroup-head::marker { content: ''; }
 .wr-index-all {
     flex: none;
     padding: 6px 11px;
