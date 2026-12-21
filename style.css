@@ -1,6 +1,3 @@
-
-@font-face { font-family: 'WarshNaskh'; font-style: normal; font-weight: 400; font-display: swap; src: url('naskh.woff') format('woff'); }
-@font-face { font-family: 'WarshSans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('sans.woff') format('woff'); }
 :root {
     --page: #faf7f2;
     --ink: #211f1c;
@@ -55,6 +52,7 @@ a { color: var(--teal); }
 .wr-ask-chip { border: 1px solid var(--hairline); border-radius: 999px; background: var(--page); color: var(--ink-2); font-family: inherit; font-size: 11px; padding: 6px 10px; min-height: 32px; cursor: pointer; }
 .wr-ask-results { margin-top: 12px; }
 .wr-ask-count { margin: 0 0 8px; font-size: 12px; color: var(--teal); font-weight: 600; }
+.wr-ask-sec { margin: 14px 0 8px; font-size: 13px; font-weight: 700; color: #4a3a20; border-bottom: 1px solid #e6dcc8; padding-bottom: 4px; }
 .wr-ask-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .wr-ask-hit { padding: 10px 12px; border-radius: 12px; background: var(--page); border: 1px solid var(--hairline); }
 .wr-ask-hit-top { display: flex; flex-direction: column; gap: 2px; }
@@ -216,7 +214,6 @@ html[data-theme='dark'] .wr-ask { box-shadow: none; background: var(--raised); }
 }
 
 /* ===== خط أحدث وأكبر قليلًا، ومربعات بشكل معاصر ===== */
-@font-face { font-family: 'WarshSansBold'; font-style: normal; font-weight: 600; font-display: swap; src: url('sans-bold.woff') format('woff'); }
 
 body { font-size: 15px; }
 .wr-ask-note { font-size: 12.5px; }
@@ -439,10 +436,6 @@ html[data-fs='2'] { --fs: 1; }
 html[data-fs='3'] { --fs: 1.13; }
 html[data-fs='4'] { --fs: 1.27; }
 /* أنواع الخط: تُطبَّق على نصوص القراءة والعناوين، وواجهة التطبيق تفضل زي ما هي */
-@font-face { font-family: 'AmiriApp'; src: url('amiri.woff') format('woff'); font-display: swap; }
-@font-face { font-family: 'QuranApp'; src: url('quran.woff') format('woff'); font-display: swap; }
-@font-face { font-family: 'KufiApp'; src: url('kufi.woff') format('woff'); font-display: swap; }
-@font-face { font-family: 'RuqaaApp'; src: url('ruqaa.woff') format('woff'); font-display: swap; }
 :root { --content-font: var(--naskh); }
 html[data-font='naskh'] { --content-font: var(--naskh); }
 html[data-font='sans'] { --content-font: var(--sans); }
@@ -1653,3 +1646,418 @@ html[data-color='slate'][data-theme='light'] {
 /* ===== v18: عنوان صفحة النشر يبان كامل وزرار «افتح الصفحة» ما يتعصرش ===== */
 .wr-pagequote-head { flex-wrap: wrap !important; gap: 4px 10px !important; }
 .wr-pagequote-link { flex: 0 0 auto !important; white-space: nowrap !important; }
+
+/* ---- قارئ الكتب (PDF) ---- */
+.wr-pdfbar { position: sticky; top: 51px; z-index: 4; display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--page); border-bottom: 1px solid var(--hairline); }
+.wr-pdfbtn { min-height: 34px; padding: 0 12px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; font-size: 13px; }
+.wr-pdfbtn:disabled { opacity: 0.4; }
+.wr-pdfzoom-btn { min-width: 34px; padding: 0; font-size: 16px; line-height: 1; }
+.wr-pdfjump { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); }
+.wr-pdfjump input { width: 54px; text-align: center; border: 1px solid var(--hairline); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; font-size: 13px; padding: 6px 4px; }
+.wr-pdfspacer { flex: 1; }
+.wr-pdfzoom { font-size: 12px; color: var(--ink-2); min-width: 42px; text-align: center; }
+.wr-pdfstage { display: flex; justify-content: center; padding: 10px 8px 24px; overflow: auto; }
+.wr-pdfstage canvas { max-width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 6px; background: #fff; }
+.wr-pdfnote { text-align: center; padding: 16px; }
+
+/* ---- الأصول وفرش الحروف (إضافة) ---- */
+.wr-accs { padding: 0 var(--gutter); display: flex; flex-direction: column; gap: 8px; }
+.wr-acc { border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); }
+.wr-acc[open] { border-color: var(--teal); }
+.wr-acc > summary { display: flex; align-items: center; gap: 8px; padding: 12px 13px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 600; color: var(--ink); }
+.wr-acc > summary::-webkit-details-marker { display: none; }
+.wr-acc-n { margin-inline-start: auto; font-size: 11.5px; color: var(--ink-2); border: 1px solid var(--hairline); border-radius: 999px; padding: 2px 8px; }
+.wr-acc-body { padding: 0 10px 10px; }
+.wr-surahs { display: flex; flex-direction: column; gap: 6px; padding: 0 var(--gutter) 20px; }
+.wr-surah { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--card); text-decoration: none; color: var(--ink); font-size: 13.5px; }
+.wr-surah-n { color: var(--ink-2); font-size: 11.5px; min-width: 32px; text-align: center; border: 1px solid var(--hairline); border-radius: 8px; padding: 1px 4px; }
+.wr-surah-p { margin-inline-start: auto; color: var(--teal); font-size: 11.5px; }
+
+/* ---- farsh rows ---- */
+.wr-surah-name { flex: 1; }
+.wr-surah-c { color: var(--ink-2); font-size: 11.5px; }
+.wr-frows { display: flex; flex-direction: column; gap: 10px; padding: 0 var(--gutter); }
+.wr-frow { border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); padding: 11px 12px; }
+.wr-frow-top { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--ink-2); }
+.wr-frow-p { margin-inline-start: auto; }
+.wr-frow-body { display: flex; align-items: center; gap: 12px; margin: 8px 0 10px; }
+.wr-frow-img { display: block; max-width: 46%; height: auto; background: #fff; border: 1px solid var(--hairline); border-radius: 8px; padding: 6px 8px; }
+.wr-frow-rule { margin: 0; font-size: 14px; line-height: 1.6; }
+
+/* ---- أصول: أبواب الكتاب ---- */
+.wr-babs { display: flex; flex-direction: column; gap: 10px; padding: 0 var(--gutter) 24px; }
+.wr-bab { display: block; border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); overflow: hidden; text-decoration: none; color: var(--ink); }
+.wr-bab-sub { margin-inline-start: 18px; }
+.wr-bab-head { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-bottom: 1px solid var(--hairline); }
+.wr-bab-name { font-weight: 600; font-size: 14px; }
+.wr-bab-p { margin-inline-start: auto; color: var(--teal); font-size: 11.5px; }
+.wr-bab-img { display: block; width: 100%; height: auto; background: #fff; }
+
+/* ---- شاهد الشاطبية ---- */
+.wr-shahid { margin: 4px 0 10px; padding: 9px 11px; border: 1px solid var(--hairline); border-radius: 11px; background: var(--raised); }
+.wr-shahid-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.wr-shahid-tag { font-size: 11px; color: var(--teal); border: 1px solid var(--teal); border-radius: 999px; padding: 1px 8px; }
+.wr-shahid-ref { margin-inline-start: auto; font-size: 11px; color: var(--ink-2); }
+.wr-shahid-verse { margin: 0; font-family: var(--naskh); font-size: 15.5px; line-height: 1.95; text-align: center; }
+.wr-shahid-sep { color: var(--teal); padding: 0 8px; }
+.wr-shahid-foot { display: flex; align-items: center; gap: 8px; margin-top: 7px; }
+.wr-shahid-src { font-size: 11px; color: var(--ink-2); line-height: 1.6; }
+.wr-review-badge { margin-inline-start: auto; flex: none; font-size: 10.5px; color: #8a5a00; background: rgba(214, 158, 46, 0.16); border: 1px solid rgba(214, 158, 46, 0.45); border-radius: 999px; padding: 1px 8px; }
+.wr-shahid-none { background: transparent; position: relative; padding-bottom: 30px; }
+.wr-shahid-none .wr-shahid-tag { color: var(--ink-2); border-color: var(--hairline); }
+.wr-shahid-none .wr-shahid-note { margin: 6px 0 0; font-size: 11.5px; color: var(--ink-2); line-height: 1.7; }
+.wr-shahid-none .wr-review-badge { position: absolute; inset-inline-start: 11px; bottom: 8px; margin: 0; }
+.wr-babshahid { margin-top: 10px; }
+
+.wr-shahid-img { display: block; width: 100%; height: auto; background: #fff; border-radius: 8px; margin: 2px 0 6px; }
+.wr-shahid-bab { background: var(--card); }
+
+/* ---- باب مشروح ---- */
+.wr-babsec { padding: 0 var(--gutter) 6px; }
+.wr-babsec-h { font-size: 14px; margin: 16px 0 8px; color: var(--ink); }
+.wr-babintro { margin: 0 0 8px; font-size: 13px; color: var(--ink-2); line-height: 1.8; }
+.wr-table { width: 100%; border-collapse: collapse; border: 1px solid var(--hairline); border-radius: 12px; overflow: hidden; font-size: 13px; background: var(--card); }
+.wr-table th, .wr-table td { padding: 9px 11px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--hairline); line-height: 1.75; }
+.wr-table thead th { background: var(--raised); font-size: 12px; color: var(--ink-2); font-weight: 600; }
+.wr-table tr:last-child th, .wr-table tr:last-child td { border-bottom: 0; }
+.wr-table tbody th { width: 38%; font-weight: 600; color: var(--ink); background: transparent; }
+.wr-babsrc { margin: 6px 2px 0; font-size: 11px; color: var(--ink-2); }
+.wr-babmodel { display: block; margin: 12px 0 4px; padding: 11px 12px; border: 1px solid var(--teal); border-radius: 12px; background: var(--card); text-decoration: none; color: var(--ink); }
+.wr-babmodel-t { display: block; font-weight: 600; font-size: 14px; color: var(--teal); }
+.wr-babmodel-s { display: block; font-size: 11.5px; color: var(--ink-2); margin-top: 3px; line-height: 1.6; }
+
+/* ---- باب: الشرح مقسّمًا بجداول، والأمثلة بصورتها، والشاهد تحت كل مسألة ---- */
+.wr-babart { padding: 0 0 4px; }
+.wr-bablead { margin: 10px var(--gutter) 4px; font-size: 12.5px; line-height: 1.85; color: var(--ink-2); }
+.wr-babsec { padding: 0 var(--gutter) 4px; margin-bottom: 14px; }
+.wr-babsec-h { display: flex; align-items: center; gap: 8px; font-size: 14.5px; margin: 20px 0 8px; color: var(--ink); }
+.wr-babsec-h::after { content: ''; flex: 1; height: 1px; background: var(--hairline); }
+.wr-babsec-n { flex: none; min-width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--teal); color: #fff; font-size: 11.5px; padding: 0 6px; }
+.wr-babsub { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-2); line-height: 1.8; }
+.wr-babt tbody th { width: 30%; }
+.wr-babv-t { display: block; }
+.wr-nourimg { display: block; width: 100%; max-width: 100%; height: auto; margin: 10px auto 2px; background: #fff; border: 1px solid var(--hairline); border-radius: 8px; padding: 4px 6px; }
+.wr-babx-img { display: block; max-width: 100%; width: auto; max-height: 78px; margin: 7px auto 2px; background: #fff; border: 1px solid var(--hairline); border-radius: 8px; padding: 3px 8px; }
+.wr-babsh { margin: 10px 0 0; padding: 9px 11px; border: 1px solid var(--hairline); border-inline-start: 3px solid var(--teal); border-radius: 10px; background: var(--raised); }
+.wr-babsh-h { font-size: 10.5px; color: var(--teal); margin-bottom: 3px; }
+.wr-babsh-b { font-family: var(--naskh); font-size: 15px; line-height: 1.9; color: var(--ink); }
+.wr-babsh-s { margin-top: 4px; font-size: 11px; color: var(--ink-2); }
+.wr-babsh-n { margin-top: 4px; font-size: 11px; color: var(--ink-2); line-height: 1.7; }
+.wr-babr { margin: 9px 0 0; padding: 7px 10px; font-size: 11.5px; line-height: 1.75; color: #8a5a00; background: rgba(214, 158, 46, 0.12); border: 1px solid rgba(214, 158, 46, 0.4); border-radius: 8px; }
+.wr-babpgs { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 0; }
+.wr-babpg { font-size: 11.5px; color: var(--teal); text-decoration: none; border: 1px solid var(--teal); border-radius: 999px; padding: 2px 10px; }
+
+/* ---- شكل ب: بطاقات مسألة-مسألة ---- */
+.wr-mcard { margin: 0 var(--gutter) 14px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--card); overflow: hidden; }
+.wr-mcard-h { display: flex; align-items: center; gap: 9px; padding: 11px 12px; background: var(--raised); border-bottom: 1px solid var(--hairline); }
+.wr-mcard-n { flex: none; width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--teal); color: #fff; font-size: 12px; }
+.wr-mcard-t { margin: 0; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+.wr-mcard-row { padding: 10px 12px; border-bottom: 1px dashed var(--hairline); }
+.wr-mcard-row:last-of-type { border-bottom: 0; }
+.wr-mcard-k { font-size: 11px; color: var(--teal); margin-bottom: 3px; }
+.wr-mcard-v { font-size: 13.5px; line-height: 1.9; color: var(--ink); }
+.wr-mcard .wr-babsh { margin: 0 12px 10px; }
+/* ---- مسائل فرعية تحت عنوان واحد ---- */
+.wr-subsec { margin: 10px 12px; padding: 10px 11px 6px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--raised); }
+.wr-subsec-t { margin: 0 0 6px; font-family: var(--naskh); font-size: 15px; font-weight: 700; line-height: 1.85; color: var(--ink); }
+.wr-subsec .wr-mcard-v { font-size: 13.5px; }
+.wr-subsec .wr-babsub { margin: 0 0 6px; }
+.wr-subsec .wr-babsh { margin: 8px 0 6px; }
+.wr-subsec .wr-babila { margin: 8px 0 6px; }
+.wr-mcard .wr-subsec .wr-babsh { margin: 8px 0 6px; }
+.wr-mcard .wr-subsec .wr-babila { margin: 8px 0 6px; }
+
+.wr-mcard .wr-babr { margin: 0 12px 10px; }
+.wr-mcard-f { padding: 8px 12px 11px; display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* ---- شكل ج: نص متصل بفواصل ---- */
+.wr-fsec { padding: 0 var(--gutter); margin-bottom: 18px; }
+.wr-fhead { display: flex; align-items: baseline; gap: 8px; margin: 18px 0 6px; padding-bottom: 6px; border-bottom: 2px solid var(--teal); }
+.wr-fnum { font-size: 11px; color: var(--teal); }
+.wr-ft { margin: 0; font-size: 15px; font-weight: 600; color: var(--ink); }
+.wr-fpara { margin: 0 0 8px; font-size: 13.5px; line-height: 1.95; color: var(--ink); }
+.wr-fk { color: var(--teal); font-weight: 600; }
+
+/* ---- صندوق العلة ---- */
+.wr-babila { margin: 10px 12px 0; padding: 9px 11px; border: 1px solid rgba(31,90,60,.35); border-radius: 10px; background: rgba(31,90,60,.06); }
+.wr-babila-h { font-size: 10.5px; color: var(--teal); margin-bottom: 3px; }
+.wr-babila-t { font-size: 13px; line-height: 1.85; color: var(--ink); }
+.wr-babila-s { display: inline-block; margin-top: 5px; font-size: 11px; color: var(--teal); text-decoration: none; }
+.wr-babsec .wr-babila { margin: 10px 0 0; }
+
+/* ---- الشاهد القابل للفتح مع شرحه ---- */
+.wr-babsh { padding: 0; }
+.wr-babsh-sum { list-style: none; cursor: pointer; padding: 9px 11px; display: block; -webkit-tap-highlight-color: transparent; }
+.wr-babsh-sum::-webkit-details-marker { display: none; }
+.wr-babsh-sum::marker { content: ''; }
+.wr-babsh-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wr-babsh-cue { font-size: 10px; color: var(--ink-2); border: 1px solid var(--hairline); border-radius: 999px; padding: 1px 8px; }
+.wr-babsh[open] .wr-babsh-cue { color: var(--teal); border-color: var(--teal); }
+.wr-babsh-sh { border-top: 1px dashed var(--hairline); padding: 9px 11px 11px; background: rgba(0,0,0,0.015); }
+.wr-babsh-shh { font-size: 10.5px; color: var(--teal); margin-bottom: 4px; }
+.wr-babsh-sht { margin: 0; font-size: 12.5px; line-height: 1.95; color: var(--ink); text-align: start; }
+.wr-babsh-src { display: inline-block; margin-top: 7px; font-size: 11px; color: var(--teal); text-decoration: none; border-bottom: 1px dotted var(--teal); }
+.wr-mcardsrc { flex: 1 1 100%; margin: 2px 0 0; font-size: 10.5px; color: var(--ink-2); }
+
+/* ---- تفاصيل مقفولة: البيان والمصادر ---- */
+.wr-fdet { margin: 4px 0 0; padding-top: 4px; border-top: 1px dashed var(--hairline); }
+.wr-fdet > summary { cursor: pointer; font-size: 13.5px; color: var(--teal); list-style: none; }
+.wr-fdet > summary::-webkit-details-marker { display: none; }
+.wr-fdet > summary::marker { content: ''; }
+.wr-fdet > summary::before { content: "▾  "; }
+/* صندوقا الشرح (الوافي وفتح الوصيد) بنفس الشكل الواحد */
+.wr-cue { margin-inline-start: 6px; font-size: 11px; color: var(--ink-2); }
+.wr-fdet.wr-fdet-sh > summary, .wr-fdet.wr-fdet-sakh > summary { color: var(--teal); }
+
+.wr-fdet[open] > summary::before { content: "▴  "; }
+.wr-frow-noimg { display: flex; align-items: center; justify-content: center; min-width: 40%; min-height: 50px; border: 1px dashed var(--hairline); border-radius: 8px; font-size: 12px; color: var(--ink-2); text-align: center; padding: 6px; }
+
+/* ---- ضغط الكروت + تكبير الكلام (طلب يوسف 3:05) ---- */
+.wr-frows { gap: 7px; }
+.wr-frow { padding: 8px 10px 9px; border-radius: 12px; }
+.wr-frow-top { font-size: 11px; margin-bottom: -2px; }
+.wr-frow-body { gap: 9px; margin: 5px 0 6px; }
+.wr-frow-img { max-width: 38%; max-height: 62px; width: auto; padding: 3px 5px; border-radius: 7px; }
+.wr-frow-rule { font-size: 16.5px; line-height: 1.65; font-weight: 500; }
+.wr-frow-src { font-size: 12.5px; line-height: 1.65; }
+.wr-frow .wr-action { font-size: 12.5px; }
+
+.wr-shahid { margin: 3px 0 6px; padding: 7px 9px; border-radius: 10px; }
+.wr-shahid-head { margin-bottom: 4px; }
+.wr-shahid-tag { font-size: 11.5px; padding: 1px 7px; }
+.wr-shahid-ref { font-size: 11.5px; }
+.wr-shahid-verse { font-size: 17.5px; line-height: 1.9; }
+.wr-shahid-src { font-size: 12.5px; line-height: 1.65; }
+.wr-shahid-foot { margin-top: 5px; }
+
+.wr-babsh-sum { padding: 6px 9px; }
+.wr-babsh-sh { padding: 7px 9px 9px; }
+.wr-babsh-shh { font-size: 11.5px; }
+.wr-babsh-sht { font-size: 14.5px; line-height: 1.9; }
+.wr-babsh-src { font-size: 12.5px; margin-top: 5px; }
+
+.wr-fdet { margin: 4px 0 0; padding-top: 4px; }
+.wr-fdet > summary { font-size: 13.5px; }
+
+.wr-mcard { margin-bottom: 9px; border-radius: 12px; }
+.wr-mcard-h { padding: 8px 10px; }
+.wr-mcard-t { font-size: 16px; }
+.wr-mcard-row { padding: 7px 10px; }
+.wr-mcard-k { font-size: 12px; margin-bottom: 2px; }
+.wr-mcard-v { font-size: 15.5px; line-height: 1.85; }
+.wr-mcard .wr-babsh { margin: 0 10px 8px; }
+.wr-mcard .wr-babr { margin: 0 10px 8px; }
+.wr-mcard-f { padding: 6px 10px 8px; }
+.wr-babila { margin: 8px 10px 0; padding: 7px 9px; }
+.wr-babila-t { font-size: 14.5px; line-height: 1.8; }
+.wr-babila-h { font-size: 11.5px; }
+.wr-mcardsrc { font-size: 11.5px; }
+.wr-babs { gap: 7px; }
+
+/* ---- استغلال المساحة: النص بعرض الكارت، أقسام أقرب، فراغ أقل (طلب يوسف) ---- */
+.wr-frow { padding: 7px 10px 6px; }
+.wr-frow-top { font-size: 10.5px; margin: 0 0 1px; }
+.wr-frow-body { display: block; margin: 2px 0 3px; }
+.wr-frow-body::after { content: ""; display: block; clear: both; }
+.wr-frow-img { float: inline-start; max-width: 33%; max-height: 52px; width: auto; margin: 0 0 2px 8px; padding: 2px 4px; }
+.wr-frow-rule { display: block; font-size: 16.5px; line-height: 1.55; margin: 0; }
+.wr-frow-src { font-size: 12px; line-height: 1.55; margin: 0; }
+.wr-fdet { margin: 2px 0 0; padding-top: 3px; }
+.wr-fdet > summary { font-size: 13px; }
+.wr-frow .wr-action { font-size: 12px; margin-top: 2px; }
+.wr-frows { gap: 6px; }
+
+/* شاهد أقرب وأضيق */
+.wr-shahid { margin: 2px 0 4px; padding: 6px 8px; }
+.wr-shahid-head { margin-bottom: 2px; }
+.wr-shahid-verse { font-size: 17.5px; line-height: 1.75; }
+.wr-shahid-foot { margin-top: 3px; }
+.wr-babsh-sum { padding: 5px 8px; }
+.wr-babsh-sh { padding: 6px 8px 7px; }
+.wr-babsh-sht { font-size: 14.5px; line-height: 1.8; }
+.wr-babsh-src { margin-top: 4px; font-size: 12px; }
+
+/* كروت الأصول: أقسام أقرب وفراغ أقل */
+.wr-mcard { margin-bottom: 7px; }
+.wr-mcard-h { padding: 7px 10px; }
+.wr-mcard-row { padding: 6px 10px; }
+.wr-mcard-k { font-size: 11.5px; margin-bottom: 1px; }
+.wr-mcard-v { font-size: 15.5px; line-height: 1.75; }
+.wr-mcard .wr-babsh { margin: 0 10px 6px; }
+.wr-mcard .wr-babr { margin: 0 10px 6px; }
+.wr-mcard-f { padding: 5px 10px 6px; }
+.wr-babila { margin: 6px 10px 0; padding: 6px 8px; }
+.wr-babila-t { font-size: 14.5px; line-height: 1.7; }
+.wr-babart { padding: 0 0 2px; }
+.wr-bablead { margin: 8px var(--gutter) 3px; font-size: 12.5px; line-height: 1.7; }
+/* ارتفاع الشريط السفلي 70 + 6 + 6 + 1 = 83px، ونسيبه 12px فاصل */
+.wr-page { padding-bottom: calc(95px + env(safe-area-inset-bottom)) !important; }
+
+/* ---- سطرين الفتح (الشاهد + البيان) جنب بعض + صورة أصغر ---- */
+.wr-frow-dets { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; margin-top: 2px; }
+.wr-frow-dets > .wr-nosh { flex: 1 1 100%; width: 100%; order: -1; margin: 0 0 2px; }
+.wr-frow-dets > details { flex: 1 1 0; min-width: 0; margin: 0; border-top: 1px dashed var(--hairline); padding-top: 3px; }
+.wr-frow-dets > details > summary { font-size: 12.5px; }
+.wr-frow-dets .wr-babsh { border: 0; background: transparent; padding: 0; margin: 0; }
+.wr-frow-dets .wr-babsh-sum { padding: 0; }
+.wr-frow-dets .wr-babsh-b { font-family: var(--naskh); font-size: 15px; line-height: 1.5; }
+.wr-frow-dets .wr-babsh-s, .wr-frow-dets .wr-babsh-n { display: none; }
+/* سطر مصدر الشاهد ورقم البيت لازم يظهروا جوه صندوق الشاهد */
+.wr-frow-dets .wr-frow-shahid .wr-babsh-s, .wr-frow-dets .wr-frow-shahid .wr-babsh-n { display: block; }
+/* نص شرح الوافي وسطر صفحته (بيتستخدم في كارت الفرش وفي صناديق الأصول) */
+.wr-sh-t { margin: 0; font-size: 12.5px; line-height: 1.9; white-space: pre-wrap; color: var(--ink); }
+.wr-sh-a { display: inline-block; margin-top: 4px; font-size: 12px; color: var(--teal); text-decoration: none; border-bottom: 1px dotted var(--teal); }
+.wr-frow-dets .wr-babsh-sh { padding: 4px 0 2px; background: transparent; border-top: 0; }
+.wr-frow-dets .wr-frow-src { font-size: 12px; }
+.wr-frow-img { max-height: 46px; max-width: 27%; }
+.wr-frow-rule { font-size: 16.5px; line-height: 1.5; }
+
+.wr-frow-dets .wr-babsh:not([open]) .wr-babsh-b { display: none; }
+.wr-frow-dets .wr-babsh[open] .wr-babsh-b { display: block; }
+
+/* ---- الشرح الطويل: لما يتفتح ياخد عرض الكارت كله مش عمود ضيق ---- */
+.wr-frow-dets { flex-wrap: wrap !important; }
+.wr-frow-dets > details[open] { flex: 1 1 100% !important; }
+.wr-frow-dets > details[open] .wr-babsh-sht { font-size: 15px; line-height: 1.95; }
+.wr-frow-dets > details[open] ~ details:not([open]) { flex: 0 0 auto !important; }
+
+/* ---- قسم الثمر: نص الكتاب كما هو مطبوع ---- */
+.wr-tham { border: 1px solid var(--sk-gold, #b8862b); border-radius: 10px; }
+.wr-tham .wr-babila-h { color: #8a6414; }
+.wr-tham-t { white-space: pre-line; font-family: var(--naskh, inherit); font-size: 15px; line-height: 2.0; }
+.wr-tham .wr-babpgs { margin-top: 6px; }
+
+/* كارت مختصر: النص الطويل مقفول */
+.wr-tham-lead { font-family: var(--naskh, inherit); font-size: 15px; line-height: 1.95; margin: 0 0 2px; }
+.wr-tham-d > summary, .wr-ila-d > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wr-tham-d > summary::-webkit-details-marker, .wr-ila-d > summary::-webkit-details-marker { display: none; }
+.wr-tham-d[open] > summary, .wr-ila-d[open] > summary { margin-bottom: 4px; }
+.wr-ila-sum { font-weight: 600; }
+.wr-tham-v { font-family: var(--naskh, inherit); font-size: 15px; line-height: 1.95; margin: 2px 0 4px; }
+.wr-mrow-d { margin: 6px 0; }
+.wr-mrow-sum { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wr-mrow-sum::-webkit-details-marker { display: none; }
+
+.wr-bill { border-color: rgba(176,141,58,.55); background: rgba(176,141,58,.10); }
+.wr-bill .wr-babila-h { color: #8a6d1f; font-weight: 600; }
+
+.wr-nosh{margin:10px 0 0;border:1px solid rgba(140,140,140,.45);border-radius:12px;padding:8px 12px;background:rgba(140,140,140,.06)}
+.wr-nosh-h{font-size:13px;font-weight:700;color:#6b6b6b;margin-bottom:2px}
+.wr-nosh-t{font-size:14px;line-height:1.7;color:#555}
+.wr-nosh-s{font-size:12px;line-height:1.6;color:#6b6b6b;margin-top:2px}
+html[data-theme="dark"] .wr-nosh{border-color:rgba(200,200,200,.35);background:rgba(255,255,255,.05)}
+html[data-theme="dark"] .wr-nosh-h{color:#c9c9c9}
+html[data-theme="dark"] .wr-nosh-t{color:#cfcfcf}
+html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
+
+/* ---- كارت الفرش: اللفظان (حفص وورش) جنب بعض بعرض الكارت ---- */
+.wr-frow-duo{display:flex;gap:8px;align-items:stretch;margin:6px 0 4px}
+.wr-frow-duo figure{flex:1 1 0;min-width:0;margin:0;border:1px solid var(--hairline);border-radius:10px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--card)}
+.wr-frow-duo figcaption{font-size:11.5px;font-weight:700;color:var(--teal);margin-bottom:6px}
+.wr-frow-duo img{max-width:100%;height:auto;max-height:110px;object-fit:contain;display:block}
+
+/* ---- تصغير كارت الفرش ليطابق حجم كروت الأصول ---- */
+.wr-frow{padding:7px 9px 8px;border-radius:12px}
+.wr-frow-top{font-size:11px;gap:6px}
+.wr-frow-duo{gap:6px;margin:4px 0 3px}
+.wr-frow-duo figure{padding:3px 4px;border-radius:8px}
+.wr-frow-duo figcaption{font-size:9.5px;margin-bottom:2px;font-weight:600}
+.wr-frow-duo img{max-height:44px;max-width:100%;width:auto}
+.wr-frow-rule{font-size:13.5px;line-height:1.55;margin:0}
+.wr-frow .wr-nosh{margin:6px 0 0;padding:5px 8px;border-radius:9px}
+.wr-frow .wr-nosh-h{font-size:11px;margin-bottom:1px}
+.wr-frow .wr-nosh-t{font-size:12px;line-height:1.55}
+.wr-frow .wr-nosh-s{font-size:11px;line-height:1.45}
+.wr-frow .wr-babsh{margin:6px 0 0}
+.wr-frow .wr-fdet summary{font-size:11.5px;padding:3px 0}
+
+/* ---- تصغير إضافي: كارت الفرش أصغر من كروت الأصول ---- */
+.wr-frow{padding:5px 7px 6px;border-radius:11px}
+.wr-frow-top{font-size:10px;gap:5px}
+.wr-frow-duo{gap:5px;margin:3px 0 2px}
+.wr-frow-duo figure{padding:2px 3px;border-radius:7px}
+.wr-frow-duo figcaption{font-size:9px;margin-bottom:1px}
+.wr-frow-duo img{max-height:34px;max-width:100%;width:auto}
+.wr-frow-rule{font-size:12.5px;line-height:1.45;margin:0}
+.wr-frow .wr-nosh{margin:4px 0 0;padding:4px 7px;border-radius:8px}
+.wr-frow .wr-nosh-h{font-size:10px;margin-bottom:1px}
+.wr-frow .wr-nosh-t{font-size:11px;line-height:1.45}
+.wr-frow .wr-babsh{margin:4px 0 0}
+.wr-frow .wr-fdet summary{font-size:11px;padding:2px 0}
+
+/* ---- الرسم واحد في العمودين: صورة واحدة والفرق مكتوب في المنتصف تحتها ---- */
+.wr-frow-solo{display:flex;flex-direction:column;align-items:center;gap:3px;margin:3px 0 2px}
+.wr-frow-solo img{max-height:36px;max-width:72%;width:auto;display:block}
+.wr-frow-solo .wr-frow-badge{font-size:11px;font-weight:700;color:var(--teal);border:1px solid var(--hairline);border-radius:999px;padding:1px 10px;background:var(--card)}
+
+/* ---- شاهد كارت الفرش: البيت ظاهر، وشرح الوافي مقفول ---- */
+.wr-frow-shahid{margin:4px 0 0;padding:4px 7px 5px;border:1px solid var(--hairline);border-radius:9px;background:var(--card)}
+.wr-frow-shahid .wr-shahid-head{margin-bottom:1px}
+.wr-frow-shahid .wr-shahid-tag{font-size:10px;font-weight:700;color:var(--teal)}
+.wr-frow-shahid .wr-babsh-b{font-family:var(--naskh);font-size:13.5px;line-height:1.5}
+.wr-frow-shahid .wr-babsh-s{font-size:10px;line-height:1.45;color:#777;margin-top:1px}
+.wr-frow-shahid .wr-babsh-n{font-size:10.5px;line-height:1.45;color:#666;margin-top:1px}
+.wr-fdet-sh > summary{font-size:10.5px;padding:2px 0}
+.wr-fdet-sh > .wr-frow-src{display:block}
+
+/* ---- الشاهد ياخد عرض الكارت كله، والمصادر تحته ---- */
+.wr-frow-dets{flex-wrap:wrap;align-items:flex-start}
+.wr-frow-dets > .wr-frow-shahid{flex:1 1 100%;order:1}
+.wr-frow-dets > details.wr-fdet{flex:0 0 auto;order:2}
+
+/* بادج الحكم/الخلاف: نفس شكل بادج «الشاهد»، في منتصف الكارت تحت الصورتين */
+.wr-rule-badge-wrap{display:flex;justify-content:center;margin:9px 0 2px;padding:0 6px}
+.wr-rule-badge{display:inline-block;font-size:12.5px;font-weight:700;line-height:1.55;color:var(--teal);border:1px solid var(--teal);border-radius:999px;padding:3px 12px;text-align:center;max-width:100%}
+.wr-frow-solo .wr-rule-badge-wrap,.wr-frow-body .wr-rule-badge-wrap{margin-top:8px}
+
+/* طلب يوسف ٥:٢٠: رقم الآية واسم الصورة باينين وواضحين من غير ما الكارت يكبر */
+.wr-frow-top{font-size:12px;gap:7px;margin:0 0 1px;color:var(--ink)}
+.wr-frow-v{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:.2px}
+.wr-frow-p{font-size:11px;color:var(--ink-2)}
+.wr-frow-duo figcaption{font-size:11px;font-weight:800;color:var(--teal);margin-bottom:2px;opacity:1}
+.wr-frow-solo .wr-frow-badge,.wr-frow-solo .wr-rule-badge{font-size:11.5px}
+
+/* صف مش من الثمر: سطر صغير مكان صورة الكلمة */
+.wr-frow-nn { margin-top: 4px; font-size: 11px; line-height: 1.6; color: var(--ink-2); }
+
+/* ── الأوفلاين: شريط التحميل + زرار تنزيل الكتاب + رسالة السورة غير المخزّنة ── */
+.wr-offline-bar {
+    position: fixed; inset-inline: 0; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 61;
+    display: none; align-items: center; gap: 8px;
+    padding: 8px 14px;
+    background: rgba(26, 18, 6, 0.98); color: #faf7f2;
+    font-size: 12px; line-height: 1.4;
+    border-top: 1px solid rgba(244, 215, 154, 0.35);
+}
+.wr-offline-bar.wr-offline-on { display: flex; }
+.wr-offline-text { flex: 1 1 auto; }
+.wr-offline-track { flex: 0 0 34%; height: 4px; border-radius: 3px; background: rgba(250, 247, 242, 0.25); overflow: hidden; }
+.wr-offline-fill { display: block; height: 100%; width: 2%; border-radius: 3px; background: #7cc0ad; transition: width 0.3s ease; }
+.wr-offline-note {
+    margin: 14px 0; padding: 14px 16px; border-radius: 12px;
+    background: #fff; border: 1px solid rgba(216, 171, 99, 0.5);
+    font-size: 13px; line-height: 1.7; color: #1a1206; text-align: center;
+}
+.wr-retry { margin-top: 8px; border: 1px solid var(--teal); border-radius: 10px; padding: 4px 14px; background: transparent; }
+.wr-dlbar {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin: 10px 12px 24px; padding: 10px 12px; border-radius: 12px;
+    background: #fff; border: 1px solid rgba(216, 171, 99, 0.45);
+}
+.wr-dlbtn { border: 1px solid var(--teal); border-radius: 10px; padding: 6px 12px; background: transparent; }
+.wr-dlnote { font-size: 12px; color: var(--teal); }
+
+/* أبيات الباب في صندوق «مفيش بيت مخصوص» */
+.wr-bayts { margin: 6px 0 2px; }
+.wr-bayt { display: flex; gap: 8px; align-items: flex-start; padding: 6px 0; border-top: 1px dashed rgba(216, 171, 99, 0.45); }
+.wr-bayt:first-child { border-top: 0; }
+.wr-bayt-n { flex: 0 0 auto; min-width: 30px; text-align: center; font-size: 11px; font-weight: 700; color: #7a5a1e; background: rgba(216, 171, 99, 0.18); border-radius: 8px; padding: 2px 6px; }
+.wr-bayt-t { flex: 1 1 auto; font-size: 13.5px; line-height: 1.9; color: #2a1c06; }
+.wr-bayt-seg { margin: 8px 0 2px; font-size: 11px; font-weight: 700; color: #8a6a2a; }
+.wr-sh-grp { margin: 4px 0 8px; border: 1px dashed rgba(216,171,99,.5); border-radius: 10px; padding: 6px 10px; }
+.wr-sh-grp > summary { cursor: pointer; font-size: 12px; color: #7a5a1e; font-weight: 700; list-style: none; }
+.wr-sh-grp > summary::-webkit-details-marker { display: none; }
+.wr-ver-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 2px 8px; }
+.wr-ver-row .wr-fp-note { font-size: 12px; color: #6b5636; }
+.wr-fontpanel::before { display: none !important; }
+.wr-sheet-handle { width: 46px; height: 4px; margin: 2px auto 12px; border-radius: 999px; background: var(--sk-line); }

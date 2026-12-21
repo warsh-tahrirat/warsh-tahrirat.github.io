@@ -1,27 +1,25 @@
-const CACHE = 'warsh-tahrirat-v55';
-const ASSETS = [
+const BUILD = '540';
+const VERSION = 'warsh-tahrirat-v540';
+const SHELL_CACHE = 'warsh-shell-v' + BUILD;
+const DATA_CACHE = 'warsh-data-v1';
+const BOOK_CACHE = 'warsh-books-v1';
+const PART_CACHE = 'warsh-bookparts-v1';
+const BOOKS = ['./assets/thamar.pdf', './assets/ablagh.pdf'];
+const SHELL = [
     './',
     './index.html',
     './app.js',
     './style.css',
     './manifest.webmanifest',
-    './naskh.woff',
-    './amiri.woff',
-    './quran.woff',
-    './kufi.woff',
-    './ruqaa.woff',
-    './sans.woff',
-    './sans-bold.woff',
     './icon-192.png',
     './icon-512.png',
     './icon-maskable-512.png'
 ];
 
 self.addEventListener('install', (event) => {
-    // cache: 'reload' so the new copy is fetched from the server, not from the browser's HTTP cache
     event.waitUntil(
-        caches.open(CACHE)
-            .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
+        caches.open(SHELL_CACHE)
+            .then((cache) => cache.addAll(SHELL.map((url) => new Request(url, { cache: 'reload' }))))
             .then(() => self.skipWaiting())
     );
 });
@@ -29,17 +27,22 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys()
-            .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+            .then((keys) => Promise.all(
+                keys.filter((key) => (key.indexOf('warsh-shell-') === 0 && key !== SHELL_CACHE) || key.indexOf('warsh-tahrirat-') === 0).map((key) => caches.delete(key))
+            ))
             .then(() => self.clients.claim())
             .then(() => self.clients.matchAll({ type: 'window' }))
             .then((clients) => {
                 for (const client of clients) {
-                    // one automatic reload so an updated build shows without the user clearing anything
                     client.navigate(client.url).catch(() => {});
                 }
             })
     );
 });
+
+const isBook = (url) => /\/assets\/(thamar|ablagh)\.pdf$/.test(url.pathname);
+const isData = (url) => /\/(assets\/farsh\/|assets\/usul\/|wafi_groups\.json$|wafi_bayt_pages\.json$|precache\.json$)/.test(url.pathname);
+const isShell = (url) => /\/(app\.js|style\.css|index\.html|sw\.js|manifest\.webmanifest|icon-[^/]*\.png)$/.test(url.pathname) || url.pathname === '/' || url.pathname.endsWith('/index.html');
 
 self.addEventListener('fetch', (event) => {
     const request = event.request;
@@ -47,16 +50,237 @@ self.addEventListener('fetch', (event) => {
     const url = new URL(request.url);
     if (url.origin !== self.location.origin) return;
 
-    // network first: online always gets the current build, offline falls back to the stored copy
+    if (isBook(url)) {
+        event.respondWith(
+            caches.open(BOOK_CACHE).then((cache) =>
+                cache.match(request).then((hit) => hit || fetch(request).then((response) => {
+                    if (response && response.status === 200) cache.put(request, response.clone()).catch(() => {});
+                    return response;
+                }))
+            )
+        );
+        return;
+    }
+
+    if (isData(url)) {
+        const dataKey = new Request(url.origin + url.pathname);
+        event.respondWith(
+            caches.open(DATA_CACHE).then((cache) =>
+                cache.match(dataKey).then((hit) => hit || fetch(request).then((response) => {
+                    if (response && response.status === 200 && response.type === 'basic') cache.put(dataKey, response.clone()).catch(() => {});
+                    return response;
+                }))
+            )
+        );
+        return;
+    }
+
     event.respondWith(
         fetch(request)
             .then((response) => {
                 if (response && response.status === 200 && response.type === 'basic') {
                     const copy = response.clone();
-                    caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+                    const target = isShell(url) ? SHELL_CACHE : DATA_CACHE;
+                    caches.open(target).then((cache) => cache.put(request, copy)).catch(() => {});
                 }
                 return response;
             })
             .catch(() => caches.match(request).then((cached) => cached || (request.mode === 'navigate' ? caches.match('./index.html') : undefined)))
     );
+});
+
+function post(data) {
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+        for (const client of clients) client.postMessage(data);
+    });
+}
+
+async function readManifest() {
+    try {
+        const response = await fetch('precache.json', { cache: 'no-store' });
+        if (!response.ok) return [];
+        const manifest = await response.json();
+        return Array.isArray(manifest.files) ? manifest.files : [];
+    } catch {
+        return [];
+    }
+}
+
+async function precacheAll() {
+    const files = await readManifest();
+    if (!files.length) {
+        post({ type: 'precache-done', done: 0, total: 0 });
+        return;
+    }
+    const cache = await caches.open(DATA_CACHE);
+    const total = files.length;
+    let done = 0;
+    let pending = 0;
+    post({ type: 'precache-start', done: 0, total });
+
+    const worker = async () => {
+        while (true) {
+            const index = done + pending;
+            if (index >= total) return;
+            pending += 1;
+            const url = files[index];
+            try {
+                const hit = await cache.match(url);
+                if (!hit) {
+                    const response = await fetch(url, { cache: 'reload' });
+                    if (response && response.status === 200) await cache.put(url, response);
+                }
+            } catch {
+                /* نكمل الباقي */
+            }
+            pending -= 1;
+            done += 1;
+            if (done % 40 === 0 || done === total) post({ type: 'precache-progress', done, total });
+        }
+    };
+    const workers = [];
+    for (let i = 0; i < 16; i += 1) workers.push(worker());
+    await Promise.all(workers);
+    post({ type: 'precache-done', done, total });
+}
+
+async function savePartial(key, chunks, size) {
+    try {
+        const cache = await caches.open(PART_CACHE);
+        await cache.put(key, new Response(new Blob(chunks, { type: 'application/octet-stream' }), { headers: { 'Content-Type': 'application/octet-stream', 'X-Size': String(size) } }));
+    } catch {
+        /* مش مشكلة: هنعيد المحاولة */
+    }
+}
+
+async function downloadBook(url, index, count) {
+    const cache = await caches.open(BOOK_CACHE);
+    if (await cache.match(url)) {
+        post({ type: 'book-done', url, cached: true });
+        return;
+    }
+    const partKey = new Request(self.location.origin + '/__part__' + url.replace('./', '/'));
+    const partCache = await caches.open(PART_CACHE);
+    let have = 0;
+    let chunks = [];
+    const saved = await partCache.match(partKey);
+    if (saved) {
+        const buffer = await saved.arrayBuffer();
+        if (buffer.byteLength) {
+            chunks = [new Uint8Array(buffer)];
+            have = buffer.byteLength;
+        }
+    }
+    try {
+        const headers = have ? { Range: `bytes=${have}-` } : {};
+        const response = await fetch(url, { cache: 'no-store', headers });
+        if (!response.ok && response.status !== 206) {
+            post({ type: 'book-error', url, status: response.status });
+            return;
+        }
+        let total = 0;
+        const range = response.headers.get('content-range');
+        if (range && /\/(\d+)$/.test(range)) total = Number(range.split('/').pop());
+        else if (response.status === 206) total = 0;
+        else {
+            total = Number(response.headers.get('content-length') || 0);
+            if (have) {
+                chunks = [];
+                have = 0;
+                await partCache.delete(partKey);
+            }
+        }
+        if (have && total && total !== have + Number(response.headers.get('content-length') || 0)) {
+            // السيرفر رجّع نطاق مختلف: نبدأ من الأول
+            chunks = [];
+            have = 0;
+            await partCache.delete(partKey);
+        }
+        const reader = response.body.getReader();
+        let received = have;
+        let lastReport = 0;
+        let lastSave = have;
+        while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            chunks.push(value);
+            received += value.length;
+            if (received - lastReport > 256 * 1024) {
+                lastReport = received;
+                post({ type: 'book-progress', url, received, total, index, count });
+            }
+            if (received - lastSave > 2 * 1024 * 1024) {
+                lastSave = received;
+                await savePartial(partKey, chunks, received);
+            }
+        }
+        const blob = new Blob(chunks, { type: 'application/pdf' });
+        await cache.put(url, new Response(blob, { headers: { 'Content-Type': 'application/pdf', 'Content-Length': String(blob.size) } }));
+        await partCache.delete(partKey);
+        post({ type: 'book-done', url, cached: true, size: blob.size, index, count });
+    } catch {
+        await savePartial(partKey, chunks, have + chunks.reduce((sum, chunk) => sum + chunk.length, 0));
+        post({ type: 'book-error', url, status: 0 });
+    }
+}
+
+async function booksAll() {
+    const cache = await caches.open(BOOK_CACHE);
+    const missing = [];
+    for (const url of BOOKS) {
+        if (!(await cache.match(url))) missing.push(url);
+    }
+    if (!missing.length) {
+        post({ type: 'books-done', done: BOOKS.length, total: BOOKS.length });
+        return;
+    }
+    post({ type: 'books-start', done: BOOKS.length - missing.length, total: BOOKS.length });
+    let index = BOOKS.length - missing.length;
+    for (const url of missing) {
+        await downloadBook(url, index, BOOKS.length);
+        index += 1;
+        post({ type: 'books-progress-step', done: index, total: BOOKS.length });
+    }
+    post({ type: 'books-done', done: BOOKS.length, total: BOOKS.length });
+}
+
+self.addEventListener('message', (event) => {
+    const data = event.data || {};
+    if (data.type === 'precache') {
+        event.waitUntil(precacheAll().then(() => booksAll()));
+        return;
+    }
+    if (data.type === 'precache-status') {
+        event.waitUntil((async () => {
+            const files = await readManifest();
+            const cache = await caches.open(DATA_CACHE);
+            const keys = new Set((await cache.keys()).map((request) => new URL(request.url).pathname));
+            let done = 0;
+            for (const url of files) {
+                if (keys.has(new URL(url, self.location.origin).pathname)) done += 1;
+            }
+            const bookCache = await caches.open(BOOK_CACHE);
+            let booksDone = 0;
+            for (const url of BOOKS) {
+                if (await bookCache.match(url)) booksDone += 1;
+            }
+            post({ type: 'precache-status', done, total: files.length, booksDone, booksTotal: BOOKS.length });
+            if (files.length && done >= files.length && booksDone < BOOKS.length) {
+                await booksAll();
+            }
+        })());
+        return;
+    }
+    if (data.type === 'book-status' || data.type === 'book-download') {
+        const url = data.url;
+        event.waitUntil((async () => {
+            if (data.type === 'book-download') {
+                await booksAll();
+                return;
+            }
+            const cache = await caches.open(BOOK_CACHE);
+            const hit = await cache.match(url);
+            post({ type: 'book-status', url, cached: !!hit });
+        })());
+    }
 });
