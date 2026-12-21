@@ -1237,7 +1237,8 @@ body { padding-bottom: 112px; }
     text-decoration: none;
     cursor: pointer;
 }
-.sk-item.is-on, .sk-item:hover { color: var(--sk-gold); }
+.sk-item.is-on { color: var(--sk-gold); }
+@media (hover: hover) and (pointer: fine) { .sk-item:hover { color: var(--sk-gold); } }
 .sk-fab {
     transform: translateY(-16px);
     margin-inline-start: 8px;
@@ -1278,7 +1279,7 @@ body { padding-bottom: 112px; }
     box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12);
 }
 .sk-item:hover .sk-chip { border-color: var(--sk-gold); }
-.sk-item.is-on .sk-chip, .sk-item:active .sk-chip { background: var(--sk-gold); color: var(--sk-gold-ink); border-color: var(--sk-gold); }
+.sk-item.is-on .sk-chip { background: var(--sk-gold); color: var(--sk-gold-ink); border-color: var(--sk-gold); }
 
 /* ===== preview v3: تناسق الشكل والألوان ===== */
 html[data-theme='dark'], html:not([data-theme]) {
@@ -2216,3 +2217,6 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 .wr-skel-line-2 { width: 72%; }
 .wr-skel-line-3 { width: 46%; margin-bottom: 0; }
 @keyframes wr-skel-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.7; } }
+
+/* شريط التنقل: مفيش fade في تبديل الأيقونة المضيئة — القديمة تطفي في نفس لحظة الجديدة */
+.sk-item, .sk-item .sk-chip { transition: none !important; }
