@@ -2103,7 +2103,7 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 .wr-frow-duo{display:flex;gap:8px;align-items:stretch;margin:6px 0 4px}
 .wr-frow-duo figure{flex:1 1 0;min-width:0;margin:0;border:1px solid var(--hairline);border-radius:10px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--card)}
 .wr-frow-duo figcaption{font-size:11.5px;font-weight:700;color:var(--teal);margin-bottom:6px}
-.wr-frow-duo img{max-width:100%;height:auto;max-height:110px;object-fit:contain;display:block}
+.wr-frow-duo img{max-width:100%;height:auto;max-height:110px;min-height:44px;object-fit:contain;display:block}
 
 /* ---- تصغير كارت الفرش ليطابق حجم كروت الأصول ---- */
 .wr-frow{padding:7px 9px 8px;border-radius:12px}
@@ -2220,3 +2220,10 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 
 /* شريط التنقل: مفيش fade في تبديل الأيقونة المضيئة — القديمة تطفي في نفس لحظة الجديدة */
 .sk-item, .sk-item .sk-chip { transition: none !important; }
+
+/* توحيد مقاس صور الكلمات: كل صورة في نفس الصندوق وبنفس الارتفاع المرئي */
+.wr-frow-duo figure { min-height: 132px; }
+.wr-frow-duo img, .wr-frow-solo img { height: 86px; max-height: 86px; width: auto; max-width: 100%; object-fit: contain; }
+.wr-frow-solo { display: flex; align-items: center; justify-content: center; }
+/* الصور اللي أصلها كبير (قصاصات جداول): تاخد صندوق أطول عشان الكلمة تبان */
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 132px; max-height: 132px; }
