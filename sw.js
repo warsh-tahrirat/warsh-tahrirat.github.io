@@ -1,5 +1,5 @@
-const BUILD = '544';
-const VERSION = 'warsh-tahrirat-v544';
+const BUILD = '546';
+const VERSION = 'warsh-tahrirat-v546';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v' + BUILD;
 const BOOK_CACHE = 'warsh-books-v1';
@@ -110,6 +110,32 @@ async function readManifest() {
     }
 }
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function fetchOne(cache, url, retries = 4) {
+    const key = new URL(url, self.location.origin).href;
+    if (await cache.match(key)) return 'hit';
+    for (let attempt = 0; attempt <= retries; attempt += 1) {
+        try {
+            const response = await fetch(url, { cache: 'reload' });
+            if (response && response.status === 200) {
+                await cache.put(key, response);
+                return 'ok';
+            }
+            if (response && (response.status === 429 || response.status === 403)) {
+                // احترام حد الطلبات: نستنى ونعيد المحاولة
+                await sleep(4000 * (attempt + 1));
+                continue;
+            }
+            return 'fail';
+        } catch {
+            await sleep(1500 * (attempt + 1));
+        }
+    }
+    return 'fail';
+}
+
+// الأساس بس: ملفات قليلة، بهدوء، من غير ما نضرب حد الطلبات
 async function precacheAll() {
     const files = await readManifest();
     if (!files.length) {
@@ -119,33 +145,45 @@ async function precacheAll() {
     const cache = await caches.open(DATA_CACHE);
     const total = files.length;
     let done = 0;
-    let pending = 0;
     post({ type: 'precache-start', done: 0, total });
-
-    const worker = async () => {
-        while (true) {
-            const index = done + pending;
-            if (index >= total) return;
-            pending += 1;
-            const url = files[index];
-            try {
-                const hit = await cache.match(url);
-                if (!hit) {
-                    const response = await fetch(url, { cache: 'reload' });
-                    if (response && response.status === 200) await cache.put(url, response);
-                }
-            } catch {
-                /* نكمل الباقي */
-            }
-            pending -= 1;
-            done += 1;
-            if (done % 40 === 0 || done === total) post({ type: 'precache-progress', done, total });
-        }
-    };
-    const workers = [];
-    for (let i = 0; i < 16; i += 1) workers.push(worker());
-    await Promise.all(workers);
+    for (const url of files) {
+        await fetchOne(cache, url);
+        done += 1;
+        if (done % 3 === 0 || done === total) post({ type: 'precache-progress', done, total });
+        await sleep(900);
+    }
     post({ type: 'precache-done', done, total });
+}
+
+// التحميل الكامل: اختياري وبضغط منخفض — ٤ ملفات كل دفعة ووقفة بينهم
+async function precacheFull() {
+    let files = [];
+    try {
+        const response = await fetch('precache_full.json', { cache: 'no-store' });
+        if (response.ok) {
+            const manifest = await response.json();
+            if (Array.isArray(manifest.files)) files = manifest.files;
+        }
+    } catch {
+        /* هنبلّغ بالفشل تحت */
+    }
+    if (!files.length) {
+        post({ type: 'full-done', done: 0, total: 0, failed: true });
+        return;
+    }
+    const cache = await caches.open(DATA_CACHE);
+    const total = files.length;
+    let done = 0;
+    let failed = 0;
+    post({ type: 'full-start', done: 0, total });
+    for (const url of files) {
+        const result = await fetchOne(cache, url);
+        done += 1;
+        if (result === 'fail') failed += 1;
+        if (done % 3 === 0 || done === total) post({ type: 'full-progress', done, total, failed });
+        await sleep(900);
+    }
+    post({ type: 'full-done', done, total, failed });
 }
 
 async function savePartial(key, chunks, size) {
@@ -251,7 +289,11 @@ async function booksAll() {
 self.addEventListener('message', (event) => {
     const data = event.data || {};
     if (data.type === 'precache') {
-        event.waitUntil(precacheAll().then(() => booksAll()));
+        event.waitUntil(precacheAll());
+        return;
+    }
+    if (data.type === 'precache-full') {
+        event.waitUntil(precacheFull());
         return;
     }
     if (data.type === 'precache-status') {
@@ -269,9 +311,6 @@ self.addEventListener('message', (event) => {
                 if (await bookCache.match(url)) booksDone += 1;
             }
             post({ type: 'precache-status', done, total: files.length, booksDone, booksTotal: BOOKS.length });
-            if (files.length && done >= files.length && booksDone < BOOKS.length) {
-                await booksAll();
-            }
         })());
         return;
     }
