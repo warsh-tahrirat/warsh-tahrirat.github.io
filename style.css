@@ -2287,3 +2287,5 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 /* ===== v601: شريط التحميل مبيغطّيش آخر الصفحة ===== */
 body.sk-offline .wr-page { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
 body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
+.sk-fres { margin: 2px var(--gutter) 12px; }
+.sk-fres:empty { margin: 0; }
