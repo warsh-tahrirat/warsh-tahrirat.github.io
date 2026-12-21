@@ -1,7 +1,7 @@
-const BUILD = '540';
-const VERSION = 'warsh-tahrirat-v540';
+const BUILD = '542';
+const VERSION = 'warsh-tahrirat-v542';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
-const DATA_CACHE = 'warsh-data-v1';
+const DATA_CACHE = 'warsh-data-v' + BUILD;
 const BOOK_CACHE = 'warsh-books-v1';
 const PART_CACHE = 'warsh-bookparts-v1';
 const BOOKS = ['./assets/thamar.pdf', './assets/ablagh.pdf'];
@@ -28,16 +28,15 @@ self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys()
             .then((keys) => Promise.all(
-                keys.filter((key) => (key.indexOf('warsh-shell-') === 0 && key !== SHELL_CACHE) || key.indexOf('warsh-tahrirat-') === 0).map((key) => caches.delete(key))
+                keys.filter((key) => /^warsh-(shell|data)-/.test(key) && key !== SHELL_CACHE && key !== DATA_CACHE).map((key) => caches.delete(key))
             ))
             .then(() => self.clients.claim())
-            .then(() => self.clients.matchAll({ type: 'window' }))
-            .then((clients) => {
-                for (const client of clients) {
-                    client.navigate(client.url).catch(() => {});
-                }
-            })
     );
+});
+
+// الصفحة تطلب تفعيل النسخة الجديدة فورًا
+self.addEventListener('message', (event) => {
+    if (event.data && event.data.type === 'skip-waiting') self.skipWaiting();
 });
 
 const isBook = (url) => /\/assets\/(thamar|ablagh)\.pdf$/.test(url.pathname);
@@ -63,13 +62,17 @@ self.addEventListener('fetch', (event) => {
     }
 
     if (isData(url)) {
+        // شبكة الأول عشان البيانات ما تبقاش قديمة، والكاش بديل لما النت يقطع
         const dataKey = new Request(url.origin + url.pathname);
         event.respondWith(
-            caches.open(DATA_CACHE).then((cache) =>
-                cache.match(dataKey).then((hit) => hit || fetch(request).then((response) => {
-                    if (response && response.status === 200 && response.type === 'basic') cache.put(dataKey, response.clone()).catch(() => {});
-                    return response;
-                }))
+            fetch(request, { cache: 'no-cache' }).then((response) => {
+                if (response && response.status === 200 && response.type === 'basic') {
+                    const copy = response.clone();
+                    caches.open(DATA_CACHE).then((cache) => cache.put(dataKey, copy)).catch(() => {});
+                }
+                return response;
+            }).catch(() =>
+                caches.open(DATA_CACHE).then((cache) => cache.match(dataKey).then((hit) => hit || caches.match(request)))
             )
         );
         return;
