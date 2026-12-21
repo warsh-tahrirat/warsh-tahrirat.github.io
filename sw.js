@@ -1,5 +1,5 @@
-const BUILD = '580';
-const VERSION = 'warsh-tahrirat-v580';
+const BUILD = '582';
+const VERSION = 'warsh-tahrirat-v582';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -180,8 +180,11 @@ async function precacheFull() {
         const result = await fetchOne(cache, url);
         done += 1;
         if (result === 'fail') failed += 1;
-        if (done % 3 === 0 || done === total) post({ type: 'full-progress', done, total, failed });
-        if (result !== 'hit') await sleep(900);
+        if (done % 10 === 0 || done === total) post({ type: 'full-progress', done, total, failed });
+        // صور الكلمات صغيرة وكتير: بنحمّلها على طول من غير وقفة، والوقفة بتفضل لملفات البيانات
+        const isImg = /\.png(\?|$)/.test(url);
+        if (result !== 'hit' && !isImg) await sleep(900);
+        else if (result !== 'hit' && isImg) await sleep(8);
     }
     post({ type: 'full-done', done, total, failed });
 }
