@@ -626,6 +626,8 @@ html[data-color]:not([data-color='green']) .wr-appbar { background: color-mix(in
 .wr-indexgroup { margin: 0 0 18px; }
 .wr-indexgroup-head {
     display: flex;
+    box-sizing: border-box;
+    max-width: 100%;
     align-items: center;
     gap: 8px;
     width: 100%;

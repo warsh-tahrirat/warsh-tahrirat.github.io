@@ -1,7 +1,7 @@
-const BUILD = '548';
-const VERSION = 'warsh-tahrirat-v548';
+const BUILD = '550';
+const VERSION = 'warsh-tahrirat-v550';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
-const DATA_CACHE = 'warsh-data-v' + BUILD;
+const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
 const PART_CACHE = 'warsh-bookparts-v1';
 const BOOKS = ['./assets/thamar.pdf', './assets/ablagh.pdf'];
@@ -29,7 +29,7 @@ self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys()
             .then((keys) => Promise.all(
-                keys.filter((key) => /^warsh-(shell|data)-/.test(key) && key !== SHELL_CACHE && key !== DATA_CACHE).map((key) => caches.delete(key))
+                keys.filter((key) => key.indexOf('warsh-shell-') === 0 && key !== SHELL_CACHE).map((key) => caches.delete(key))
             ))
             .then(() => self.clients.claim())
     );
@@ -181,7 +181,7 @@ async function precacheFull() {
         done += 1;
         if (result === 'fail') failed += 1;
         if (done % 3 === 0 || done === total) post({ type: 'full-progress', done, total, failed });
-        await sleep(900);
+        if (result !== 'hit') await sleep(900);
     }
     post({ type: 'full-done', done, total, failed });
 }
