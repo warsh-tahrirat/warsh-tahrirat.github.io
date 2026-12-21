@@ -29,6 +29,18 @@ if ('serviceWorker' in navigator) {
     });
     window.addEventListener('load', function () {
         navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+            // لو فيه نسخة جديدة مستنية التفعيل، فعّلها على طول — ونتابع لحد ما تتفعّل
+            var pushWaiting = function () {
+                if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage({ type: 'skip-waiting' });
+            };
+            pushWaiting();
+            var tries = 0;
+            var timer = setInterval(function () {
+                tries++;
+                pushWaiting();
+                reg.update().catch(function () {});
+                if (tries > 20 || !navigator.serviceWorker.controller) clearInterval(timer);
+            }, 3000);
             reg.update().catch(function () {});
             reg.addEventListener('updatefound', function () {
                 var w = reg.installing;

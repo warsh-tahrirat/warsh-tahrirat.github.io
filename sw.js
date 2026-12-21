@@ -1,5 +1,5 @@
-const BUILD = '542';
-const VERSION = 'warsh-tahrirat-v542';
+const BUILD = '544';
+const VERSION = 'warsh-tahrirat-v544';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v' + BUILD;
 const BOOK_CACHE = 'warsh-books-v1';
@@ -17,10 +17,11 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (event) => {
+    // التفعيل الفوري: من غير ما نستنى المستخدم يقفل كل الصفحات
+    self.skipWaiting();
     event.waitUntil(
         caches.open(SHELL_CACHE)
             .then((cache) => cache.addAll(SHELL.map((url) => new Request(url, { cache: 'reload' }))))
-            .then(() => self.skipWaiting())
     );
 });
 
