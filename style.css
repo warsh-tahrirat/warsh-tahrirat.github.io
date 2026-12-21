@@ -2227,3 +2227,38 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 .wr-frow-solo { display: flex; align-items: center; justify-content: center; }
 /* الصور اللي أصلها كبير (قصاصات جداول): تاخد صندوق أطول عشان الكلمة تبان */
 .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 132px; max-height: 132px; }
+
+/* كارت الفرش: صناديق الشاهد مضغوطة عشان الصف ياخد مساحة أقل (طلب يوسف ٢١/١٢) */
+.wr-frow-shahid { padding: 5px 7px; margin: 1px 0 3px; border-radius: 9px; }
+.wr-frow-shahid .wr-shahid-head { margin-bottom: 1px; }
+.wr-frow-shahid .wr-shahid-tag { font-size: 10px; padding: 0 6px; }
+.wr-frow-shahid .wr-babsh-b { font-family: var(--naskh); font-size: 15px; line-height: 1.5; margin: 0; }
+.wr-frow-shahid .wr-babsh-s { font-size: 10.5px; line-height: 1.45; margin-top: 2px; }
+.wr-frow-shahid .wr-fdet { margin: 1px 0 0; padding-top: 2px; }
+.wr-frow-shahid .wr-fdet > summary { font-size: 11px; }
+.wr-frow-shahid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
+.wr-frow-shahid > .wr-shahid-head,
+.wr-frow-shahid > .wr-babsh-b,
+.wr-frow-shahid > .wr-babsh-s,
+.wr-frow-shahid > .wr-shahid-verse { grid-column: 1 / -1; }
+.wr-frow-shahid > details { margin: 2px 0 0; }
+
+/* صور الكلمة أصغر: الكارت كله يقصر (طلب يوسف ٢١/١٢) */
+.wr-frow .wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 66px; max-height: 66px; }
+.wr-frow-img { max-height: 40px; }
+.wr-frow { padding: 6px 9px 5px; }
+.wr-frow-body { margin: 1px 0 2px; }
+.wr-frow-shahid { padding: 4px 6px; margin: 0 0 2px; }
+.wr-frow-shahid .wr-babsh-b { font-size: 14px; line-height: 1.4; }
+.wr-frow-shahid .wr-fdet > summary { font-size: 10.5px; }
+.wr-frows { gap: 5px; }
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall, .wr-frow img.wr-img-tall { height: 66px; max-height: 66px; }
+.wr-frow-duo figure { min-height: 76px; }
+.wr-frow-img { max-height: 40px; }
+/* الشاهد الثاني مطويّ في سطر واحد (طلب يوسف ٢١/١٢) */
+.wr-shahid2 { padding: 0; }
+.wr-shahid2-sum { display: flex; align-items: center; gap: 6px; padding: 4px 6px; cursor: pointer; list-style: none; }
+.wr-shahid2-sum::-webkit-details-marker { display: none; }
+.wr-shahid2-sum::marker { content: ''; }
+.wr-shahid2[open] .wr-shahid2-sum { border-bottom: 1px dashed var(--hairline); margin-bottom: 2px; }
+.wr-shahid2 > .wr-babsh-b, .wr-shahid2 > .wr-babsh-s, .wr-shahid2 > details, .wr-shahid2 > div { padding: 0 6px; }
