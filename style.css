@@ -1423,6 +1423,24 @@ body:has(.wr-indexpanel:not([hidden])) .sk-item#sk-home .sk-chip {
     border-color: var(--sk-chip2-line) !important;
 }
 
+/* ===== أيقونة واحدة مضيئة في كل وقت: لو الفهرس أو الإعدادات مفتوحين، الباقي بيتطفي ===== */
+body:has(.wr-indexpanel:not([hidden])) .sk-item.is-on:not(#sk-index),
+body:has(#wr-settingspanel:not([hidden])) .sk-item.is-on:not(#sk-settings) {
+    color: var(--sk-ink-2) !important;
+}
+body:has(.wr-indexpanel:not([hidden])) .sk-item.is-on:not(#sk-index) .sk-chip,
+body:has(#wr-settingspanel:not([hidden])) .sk-item.is-on:not(#sk-settings) .sk-chip {
+    background: var(--sk-chip2) !important;
+    color: var(--sk-chip2-ink) !important;
+    border-color: var(--sk-chip2-line) !important;
+}
+body:has(#wr-settingspanel:not([hidden])) .sk-item#sk-settings { color: var(--sk-gold) !important; }
+body:has(#wr-settingspanel:not([hidden])) .sk-item#sk-settings .sk-chip {
+    background: var(--sk-gold) !important;
+    color: var(--sk-gold-ink) !important;
+    border-color: var(--sk-gold) !important;
+}
+
 /* ===== preview v8: معاينة حية جوه شيت الإعدادات ===== */
 .wr-fontpanel::before { display: none !important; }
 
