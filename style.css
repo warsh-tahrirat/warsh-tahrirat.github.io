@@ -2289,3 +2289,17 @@ body.sk-offline .wr-page { padding-bottom: calc(162px + env(safe-area-inset-bott
 body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
 .sk-fres { margin: 2px var(--gutter) 12px; }
 .sk-fres:empty { margin: 0; }
+
+/* سطر بيانات صف الفرش في نتايج البحث: الكلمة واسم ملف الصورة */
+.wr-fh .wr-ask-text { margin: 6px 0 4px; }
+.wr-fh-meta { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 2px; font-size: 11.5px; line-height: 1.7; color: var(--ink-2); }
+.wr-fh-meta > span { white-space: nowrap; }
+.wr-fh-meta bdi { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; direction: ltr; unicode-bidi: isolate; background: var(--page); border: 1px solid var(--hairline); border-radius: 6px; padding: 0 5px; }
+.wr-fh .wr-ask-open { margin-inline-start: auto; }
+
+/* «الشاهد الثاني» جوّه الكارت، ما يخرجش عن حدوده */
+.wr-frow-dets { width: 100%; box-sizing: border-box; }
+.wr-frow-dets > .wr-shahid2 { flex: 1 1 100%; min-width: 0; max-width: 100%; box-sizing: border-box; overflow: hidden; }
+.wr-shahid2-sum { min-width: 0; flex-wrap: wrap; row-gap: 2px; box-sizing: border-box; }
+.wr-shahid2-sum .wr-shahid-tag { min-width: 0; overflow-wrap: anywhere; }
+.wr-shahid2 > .wr-babsh-b, .wr-shahid2 > .wr-babsh-s, .wr-shahid2 > details, .wr-shahid2 > div { min-width: 0; overflow-wrap: anywhere; }
