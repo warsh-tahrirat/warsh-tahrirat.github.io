@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;padding:0;background:#fff}iframe{border:0;display:block}</style></head>
+<body>
+<iframe id="f"></iframe>
+<script>
+var q=new URLSearchParams(location.search);
+var W=parseInt(q.get('w')||'390'), H=parseInt(q.get('h')||'1000');
+var f=document.getElementById('f');
+f.style.width=W+'px'; f.style.height=H+'px';
+f.src='index-nosw.html'+(q.get('h2')||'#/farsh');
+f.addEventListener('load',function(){
+  setTimeout(function(){
+    try{
+      var d=f.contentWindow.document, w=f.contentWindow;
+      var list=d.querySelectorAll('details.wr-babsh');
+      var t=null;
+      var needle=q.get('q')||'';
+      for(var i=0;i<list.length;i++){ if(!needle || list[i].textContent.indexOf(needle)>=0){ t=list[i]; break; } }
+      if(!t) t=list[0];
+      if(t){ t.open=true; t.scrollIntoView(true); w.scrollBy(0,-8); }
+    }catch(e){}
+  },2000);
+});
+</script></body></html>

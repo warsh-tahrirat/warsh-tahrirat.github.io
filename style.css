@@ -2323,3 +2323,85 @@ body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset
 /* بديل مؤقت لمكان صورة الكلمة لحد ما الصورة تحمّل — بدل الصندوق الفاضي */
 .wr-wph{display:block;margin:.35rem 0;padding:.5rem .6rem;border:1px dashed #d8cdb8;border-radius:8px;background:#faf7f2;color:#8a7f6d;font-size:.78rem;line-height:1.7;text-align:center}
 .wr-dark .wr-wph{border-color:#3a352c;background:#1b1915;color:#9a9080}
+
+/* زرارين الشرح جنب بعض في سطر واحد */
+.wr-shbtns { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 8px; margin-top: 8px; }
+.wr-shbtns:empty { display: none; }
+.wr-shbtn {
+    flex: 1 1 0; min-width: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    padding: 8px 6px; border: 1px solid var(--hairline); border-radius: 12px;
+    background: var(--page); color: var(--teal);
+    font: inherit; font-size: 12.5px; font-weight: 700; line-height: 1.2; cursor: pointer;
+}
+.wr-shbtn-b { font-size: 10.5px; font-weight: 400; color: var(--ink-2); }
+.wr-shbtn:active { transform: scale(0.99); }
+
+/* الشرح المفتوح جوه الكارت: بعرض الكارت كامل */
+.wr-shinl { margin: 8px 0 2px; padding: 10px 2px 2px; border-top: 1px dashed var(--hairline); }
+.wr-shinl .wr-sh-t { font-size: 13.5px; line-height: 2; }
+.wr-shinl .wr-sh-a { display: inline-block; margin-top: 8px; }
+
+
+/* ---- كارت الفرش أقصر: صورة الكلمة أصغر ٢٥٪ ومسافات أقل (زي v140) ---- */
+.wr-frow img.wr-img-tall, .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 50px; max-height: 50px; }
+.wr-frow { padding: 5px 8px 4px; }
+.wr-frow-body { margin: 4px 0 5px; gap: 8px; }
+.wr-frow-shahid { padding: 4px 6px; margin: 2px 0; }
+.wr-frow .wr-rule-badge-wrap { margin: 5px 0 1px; }
+.wr-frow-dets { margin-top: 2px; }
+/* الشرح المفتوح ياخد عرض الكارت كامل مش عمود ضيق */
+.wr-shinl { grid-column: 1 / -1; flex: 1 1 100%; min-width: 100%; width: 100%; box-sizing: border-box; }
+
+/* ---- شرايط الشرح: كل زرار سطر واحد بعرض الكارت (تعديل يوسف على v653) ---- */
+.wr-shbtns { flex-direction: column; flex-wrap: nowrap; gap: 4px; margin-top: 6px; }
+.wr-shbtn {
+    flex: 0 0 auto; width: 100%; display: block;
+    padding: 4px 8px; border-radius: 8px;
+    font-size: 11.5px; font-weight: 700; line-height: 1.55;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center;
+}
+.wr-shbtn-b { display: none; }
+
+/* ---- خلية صورة الكلمة: الكلمة بحجمها، الإطار والبادينج يتقلّصوا ---- */
+.wr-frow-duo { gap: 5px; margin: 3px 0 2px; }
+.wr-frow-duo figure { min-height: 0; padding: 1px 3px; border-radius: 8px; }
+.wr-frow-duo figcaption { margin-bottom: 0; line-height: 1.4; }
+.wr-frow-solo { gap: 1px; margin: 2px 0 1px; }
+.wr-frow { padding: 4px 7px 3px; }
+/* الشرايين تاخد عرض الكارت كامل حتى جوه الـgrid */
+.wr-shbtns { grid-column: 1 / -1; width: 100%; box-sizing: border-box; }
+.wr-shbtn { padding: 3px 8px; line-height: 1.45; }
+.wr-frow-shahid { padding: 3px 6px; }
+.wr-shinl { margin: 6px 0 1px; padding: 6px 2px 1px; }
+.wr-frow-duo figcaption { font-size: 9.5px; font-weight: 600; }
+/* تقليص أخير لكارت الفرش: مسافات أقل حوالين الكلمة والحكم */
+.wr-frow-body { margin: 2px 0 3px; }
+.wr-frow-duo figure { padding: 0 2px; }
+.wr-frow-duo figcaption { font-size: 9px; margin: 0; }
+.wr-frow-wj { margin: 3px 0 0; padding: 3px 6px; }
+.wr-frow-shahid .wr-babsh-b { line-height: 1.75; }
+.wr-frow-shahid .wr-babsh-s { margin-top: 1px; }
+/* خلية الكلمة كلها (الصورة + الإطار + البادينج) تصغر كوحدة واحدة — تعديل يوسف */
+.wr-frow-duo img, .wr-frow-solo img { height: 62px; max-height: 62px; }
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall, .wr-frow img.wr-img-tall { height: 46px; max-height: 46px; }
+/* زرارين الشرح جنب بعض، سطر واحد، وارتفاع صغير — تعديل يوسف الأخير */
+.wr-shbtns { flex-direction: row; flex-wrap: nowrap; gap: 6px; }
+.wr-shbtn {
+    flex: 1 1 0; width: auto; min-width: 0; display: block;
+    padding: 3px 4px; font-size: 10.5px; line-height: 1.45;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center;
+}
+/* الكلمة ومربعها أصغر شوية كمان */
+.wr-frow-duo img, .wr-frow-solo img { height: 54px; max-height: 54px; }
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall, .wr-frow img.wr-img-tall { height: 40px; max-height: 40px; }
+/* الزرار المفتوح يبان مفعّل بلون مختلف */
+.wr-shbtn.is-on { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 800; }
+.wr-shbtn.is-on:active { transform: none; }
+/* خطوة تصغير تانية للكلمة ومربعها */
+.wr-frow-duo img, .wr-frow-solo img { height: 46px; max-height: 46px; }
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall, .wr-frow img.wr-img-tall { height: 34px; max-height: 34px; }
+/* «الشاهد الثاني — البيت …» و«اضغط للعرض» في سطر واحد */
+.wr-shahid2-sum { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; row-gap: 0; }
+.wr-shahid2-sum .wr-shahid-tag { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wr-shahid2-sum .wr-cue { flex: 0 0 auto; white-space: nowrap; margin: 0; }

@@ -1,0 +1,32 @@
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+const PORT = 9358, profile = '/tmp/shot-live5';
+fs.rmSync(profile, { recursive: true, force: true });
+const chrome = spawn('google-chrome', ['--headless=new','--disable-gpu','--no-sandbox','--disable-dev-shm-usage',
+  `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`, '--window-size=430,1200'], { stdio: 'ignore' });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function target(){ for(let i=0;i<60;i++){ try{ const l=await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json(); const p=l.find(t=>t.type==='page'); if(p) return p; }catch{} await sleep(250);} throw new Error('no target'); }
+class CDP{ constructor(ws){this.ws=ws;this.id=0;this.waiting=new Map();}
+ static async connect(u){const ws=new WebSocket(u);await new Promise((res,rej)=>{ws.onopen=res;ws.onerror=rej;});const c=new CDP(ws);
+ ws.onmessage=(ev)=>{const m=JSON.parse(ev.data);if(m.id&&c.waiting.has(m.id)){const{resolve,reject}=c.waiting.get(m.id);c.waiting.delete(m.id);m.error?reject(new Error(JSON.stringify(m.error))):resolve(m.result);}};return c;}
+ send(method,params={}){const id=++this.id;this.ws.send(JSON.stringify({id,method,params}));return new Promise((resolve,reject)=>this.waiting.set(id,{resolve,reject}));}
+ async ev(expression){const r=await this.send('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value;}}
+const t=await target(); const cdp=await CDP.connect(t.webSocketDebuggerUrl);
+await cdp.send('Page.enable'); await cdp.send('Runtime.enable');
+await cdp.send('Page.navigate',{url:'https://warsh-preview.surge.sh/index.html'});
+await sleep(6500);
+const clean = `(()=>{document.querySelectorAll('[class*=install],[class*=banner],[class*=toast],[class*=snack]').forEach(e=>e.style.display='none');return 1})()`;
+await cdp.ev(clean);
+await cdp.ev('location.hash="#/farsh/6"'); await sleep(5500); await cdp.ev(clean);
+async function grab(idx,out){
+  const rect = await cdp.ev(`(()=>{const c=[...document.querySelectorAll('.wr-frow')][${idx}]; if(!c) return null;
+    const top=c.getBoundingClientRect().top+window.scrollY; window.scrollTo(0, Math.max(0, top-70));
+    return JSON.stringify({});})()`);
+  await sleep(700);
+  const r = await cdp.ev(`(()=>{const c=[...document.querySelectorAll('.wr-frow')][${idx}]; const b=c.getBoundingClientRect(); return JSON.stringify({x:b.x,y:b.y,w:b.width,h:b.height});})()`);
+  const shot=await cdp.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
+  fs.writeFileSync(out+'.full.png',Buffer.from(shot.data,'base64'));
+  fs.writeFileSync(out+'.json', r);
+  console.log(out, r, 'dpr', await cdp.ev('devicePixelRatio'), 'vp', await cdp.ev('innerWidth+"x"+innerHeight'));
+}
+const idx=await cdp.ev(`(()=>{const cs=[...document.querySelectorAll(".wr-frow")];return cs.findIndex(c=>/لا بيت في الشاطبية على هذا الحكم/.test(c.innerText));})()`);console.log("nobayt idx",idx);await grab(idx,"/downloads/nn_card");

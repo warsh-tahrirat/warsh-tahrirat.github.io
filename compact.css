@@ -1,0 +1,42 @@
+
+/* ---- ضغط الكروت + تكبير الكلام (طلب يوسف 3:05) ---- */
+.wr-frows { gap: 7px; }
+.wr-frow { padding: 8px 10px 9px; border-radius: 12px; }
+.wr-frow-top { font-size: 11px; margin-bottom: -2px; }
+.wr-frow-body { gap: 9px; margin: 5px 0 6px; }
+.wr-frow-img { max-width: 38%; max-height: 62px; width: auto; padding: 3px 5px; border-radius: 7px; }
+.wr-frow-rule { font-size: 16.5px; line-height: 1.65; font-weight: 500; }
+.wr-frow-src { font-size: 12.5px; line-height: 1.65; }
+.wr-frow .wr-action { font-size: 12.5px; }
+
+.wr-shahid { margin: 3px 0 6px; padding: 7px 9px; border-radius: 10px; }
+.wr-shahid-head { margin-bottom: 4px; }
+.wr-shahid-tag { font-size: 11.5px; padding: 1px 7px; }
+.wr-shahid-ref { font-size: 11.5px; }
+.wr-shahid-verse { font-size: 17.5px; line-height: 1.9; }
+.wr-shahid-src { font-size: 12.5px; line-height: 1.65; }
+.wr-shahid-foot { margin-top: 5px; }
+
+.wr-babsh-sum { padding: 6px 9px; }
+.wr-babsh-sh { padding: 7px 9px 9px; }
+.wr-babsh-shh { font-size: 11.5px; }
+.wr-babsh-sht { font-size: 14.5px; line-height: 1.9; }
+.wr-babsh-src { font-size: 12.5px; margin-top: 5px; }
+
+.wr-fdet { margin: 4px 0 0; padding-top: 4px; }
+.wr-fdet > summary { font-size: 13.5px; }
+
+.wr-mcard { margin-bottom: 9px; border-radius: 12px; }
+.wr-mcard-h { padding: 8px 10px; }
+.wr-mcard-t { font-size: 16px; }
+.wr-mcard-row { padding: 7px 10px; }
+.wr-mcard-k { font-size: 12px; margin-bottom: 2px; }
+.wr-mcard-v { font-size: 15.5px; line-height: 1.85; }
+.wr-mcard .wr-babsh { margin: 0 10px 8px; }
+.wr-mcard .wr-babr { margin: 0 10px 8px; }
+.wr-mcard-f { padding: 6px 10px 8px; }
+.wr-babila { margin: 8px 10px 0; padding: 7px 9px; }
+.wr-babila-t { font-size: 14.5px; line-height: 1.8; }
+.wr-babila-h { font-size: 11.5px; }
+.wr-mcardsrc { font-size: 11.5px; }
+.wr-babs { gap: 7px; }
