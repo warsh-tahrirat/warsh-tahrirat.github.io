@@ -2222,11 +2222,12 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 .sk-item, .sk-item .sk-chip { transition: none !important; }
 
 /* توحيد مقاس صور الكلمات: كل صورة في نفس الصندوق وبنفس الارتفاع المرئي */
-.wr-frow-duo figure { min-height: 132px; }
-.wr-frow-duo img, .wr-frow-solo img { height: 86px; max-height: 86px; width: auto; max-width: 100%; object-fit: contain; }
+.wr-frow-duo figure { min-height: 116px; }
+.wr-frow-duo img, .wr-frow-solo img { height: 92px; max-height: 92px; width: auto; max-width: 100%; object-fit: contain; }
 .wr-frow-solo { display: flex; align-items: center; justify-content: center; }
-/* الصور اللي أصلها كبير (قصاصات جداول): تاخد صندوق أطول عشان الكلمة تبان */
-.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 132px; max-height: 132px; }
+/* الصور اتقلمت على حدود الحبر، فبقى الارتفاع الواحد = حجم كلمة واحد. مفيش استثناء «صورة كبيرة» بعد كده. */
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 92px; max-height: 92px; }
+@media (max-width: 420px) { .wr-frow-duo img, .wr-frow-solo img, .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 72px; max-height: 72px; } .wr-frow-duo figure { min-height: 96px; } }
 
 /* كارت الفرش: صناديق الشاهد مضغوطة عشان الصف ياخد مساحة أقل (طلب يوسف ٢١/١٢) */
 .wr-frow-shahid { padding: 5px 7px; margin: 1px 0 3px; border-radius: 9px; }
@@ -2411,3 +2412,19 @@ details.wr-shahid2 > .wr-shinl, .wr-shahid2 .wr-shinl { grid-column: 1 / -1; wid
 /* «الشاهد الثاني» كان grid بعمودين فكان الشرح بيتحشر في عمود؛ نخليه block عادي */
 details.wr-shahid2, details.wr-shahid2[open] { display: block; }
 details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-sizing: border-box; }
+
+/* ---- توحيد حجم الكلمة النهائي (طلب يوسف ٢٢/١٢): كل صورة اتقاست على سطر النص
+   واتقصّت بمقاس واحد، فالارتفاع بقى طبيعي 1:1 مفيش تصغير ولا تكبير.
+   القاعدة دي في آخر الملف عشان تلغي كل قواعد التصغير القديمة. ---- */
+.wr-frow-duo img, .wr-frow-solo img, .wr-frow img,
+.wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall, .wr-frow img.wr-img-tall {
+    height: auto !important; max-height: none !important;
+    width: auto !important; max-width: 100% !important;
+    min-height: 0 !important;
+}
+.wr-frow-duo figure, .wr-frow-solo figure { min-height: 0 !important; }
+
+/* الشاهد الأول يبدأ مفتوح والتاني مقفول — نفس الماركب والضغط بيقفل ويفتح */
+.wr-frow-shahid .wr-cue-open { display: none; }
+.wr-frow-shahid[open] .wr-cue-open { display: inline; }
+.wr-frow-shahid[open] .wr-cue-closed { display: none; }
