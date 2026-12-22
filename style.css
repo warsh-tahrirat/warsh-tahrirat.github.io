@@ -2152,7 +2152,7 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 /* ---- الشاهد ياخد عرض الكارت كله، والمصادر تحته ---- */
 .wr-frow-dets{flex-wrap:wrap;align-items:flex-start}
 .wr-frow-dets > .wr-frow-shahid{flex:1 1 100%;order:1}
-.wr-frow-dets > details.wr-fdet{flex:0 0 auto;order:2}
+.wr-frow-dets > details.wr-fdet{flex:1 1 100%;order:2}
 
 /* بادج الحكم/الخلاف: نفس شكل بادج «الشاهد»، في منتصف الكارت تحت الصورتين */
 .wr-rule-badge-wrap{display:flex;justify-content:center;margin:9px 0 2px;padding:0 6px}
@@ -2308,3 +2308,18 @@ body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset
 .wr-frow-wj { margin: 5px 0 0; padding: 5px 7px; border: 1px dashed var(--hairline); border-radius: 9px; background: var(--page); }
 .wr-frow-wj-h { display: block; font-size: 10.5px; font-weight: 700; color: var(--teal); margin-bottom: 2px; }
 .wr-frow-wj-t { margin: 0; font-size: 12.5px; line-height: 1.7; color: var(--ink); }
+
+/* زرار «انظر الأصول» في كارت الفرش + إبراز المسألة اللي بينزلها */
+.wr-frow-usul { display: inline-flex; align-items: center; gap: 4px; margin: 4px 0 0; padding: 3px 9px; font-size: 11.5px; font-weight: 700; color: var(--teal); background: var(--card); border: 1px solid var(--hairline); border-radius: 999px; text-decoration: none; }
+.wr-frow-usul:hover { background: var(--page); }
+.wr-mcard-target { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 12px; }
+
+/* ---- صورة الكلمة في نتايج البحث: مصغّرة جنب سطر البيانات، مش بلوك كبير ---- */
+.wr-fh-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:11px;line-height:1.6;color:#666}
+.wr-fh-img{height:26px;width:auto;max-width:90px;object-fit:contain;flex:0 0 auto;border:1px solid var(--hairline);border-radius:6px;background:#fff;padding:1px 3px}
+/* صناديق الشرح تاخد عرض الكارت كله حتى لما الحاوية grid بعمودين */
+.wr-frow-shahid > .wr-fdet{grid-column:1 / -1}
+
+/* بديل مؤقت لمكان صورة الكلمة لحد ما الصورة تحمّل — بدل الصندوق الفاضي */
+.wr-wph{display:block;margin:.35rem 0;padding:.5rem .6rem;border:1px dashed #d8cdb8;border-radius:8px;background:#faf7f2;color:#8a7f6d;font-size:.78rem;line-height:1.7;text-align:center}
+.wr-dark .wr-wph{border-color:#3a352c;background:#1b1915;color:#9a9080}

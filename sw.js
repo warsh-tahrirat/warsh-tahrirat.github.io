@@ -1,5 +1,5 @@
-const BUILD = '606';
-const VERSION = 'warsh-tahrirat-v606';
+const BUILD = '613';
+const VERSION = 'warsh-tahrirat-v644';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -41,7 +41,8 @@ self.addEventListener('message', (event) => {
 });
 
 const isBook = (url) => /\/assets\/(thamar|ablagh)\.pdf$/.test(url.pathname);
-const isData = (url) => /\/(assets\/farsh\/|assets\/usul\/|wafi_groups\.json$|wafi_bayt_pages\.json$|precache\.json$)/.test(url.pathname);
+const isWordImg = (url) => /\/assets\/farsh\/w\//.test(url.pathname);
+const isData = (url) => /\/(assets\/farsh\/|assets\/usul\/|assets\/sakh\/|sharh_keys\.json$|wafi_groups\.json$|wafi_bayt_pages\.json$|precache\.json$)/.test(url.pathname);
 const isShell = (url) => /\/(app\.js|style\.css|index\.html|sw\.js|manifest\.webmanifest|icon-[^/]*\.png)$/.test(url.pathname) || url.pathname === '/' || url.pathname.endsWith('/index.html');
 
 self.addEventListener('fetch', (event) => {
@@ -53,6 +54,19 @@ self.addEventListener('fetch', (event) => {
     if (isBook(url)) {
         event.respondWith(
             caches.open(BOOK_CACHE).then((cache) =>
+                cache.match(request).then((hit) => hit || fetch(request).then((response) => {
+                    if (response && response.status === 200) cache.put(request, response.clone()).catch(() => {});
+                    return response;
+                }))
+            )
+        );
+        return;
+    }
+
+    if (isWordImg(url)) {
+        // صور الكلمات ثابتة بالاسم: كاش أولًا عشان الكارت يفتح بالصورة على طول
+        event.respondWith(
+            caches.open(DATA_CACHE).then((cache) =>
                 cache.match(request).then((hit) => hit || fetch(request).then((response) => {
                     if (response && response.status === 200) cache.put(request, response.clone()).catch(() => {});
                     return response;
