@@ -2428,3 +2428,5 @@ details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-
 .wr-frow-shahid .wr-cue-open { display: none; }
 .wr-frow-shahid[open] .wr-cue-open { display: inline; }
 .wr-frow-shahid[open] .wr-cue-closed { display: none; }
+
+.wr-wordtext{display:block;font-family:var(--naskh);font-size:35px;line-height:1.3;text-align:center;color:var(--ink);letter-spacing:0}
