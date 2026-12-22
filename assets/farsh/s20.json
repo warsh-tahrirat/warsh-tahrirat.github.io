@@ -1,1 +1,2880 @@
-{"im":{"20_1.png":"data:image/png;base64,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","20_1h.png":"data:image/png;base64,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","16_65h.png":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOMAAADeCAAAAADqAejjAAAODElEQVR4nO1deXRVxRn/HlkgagJFQRADCIKIS+ICaAlIbT1u1SPKIpiyFDgoYDz1AFVAT+2CemqL1qXYnioSkCqLIJtSVzCIgkICiIACIots8ggYCCR5/SPbm2++2e7M227e759378w3v/v97sy9b2buLIEQ+B6NYu1AFJDU6A8kNfoDSY3+QFKjP5DU6A80BI2pooiK94M3toimJ5GDSOOJG9dC1tK8qPoSKYjK6rS1AKXjoupKxBAQtB8v2gUAUJ4eRVciBkE+froLAACORc+RCEKgcXb1j581Vr5Z/etnje8dqv71s8ZZNb8+1nhyYc2BjzUuPlFzUBpFTyIHUuPs2gP/5mNwed1R9ByJICiN887UHvk3H2fVHbnW+EOZY0ItXkLj3pV1h041hubltm4z1SWjLm+IwzP1kT34WK+omns5AADMcUepy0tovKpeYxdnnsy7ooZyhCtKfV6+jbx1ff2xo7IaWvDExtrjNm4ojXg51VPCIs9ycq/nX1nPGPjWBaUZL6+xY/gdOGPvyYIrwwn7WhOa83IaP2Ny+Yi1JzlssVllSeiFl9NYwCTdaefJW8gTuNaKzyMv1lhxPpN2g40rnCcAr9vweeXFGlewaT/27snCXM4TaGP/fHvgxRqHsonfdukJwNNe6ax4kcZTWWziQm+eLLqK8gTOOuqNzpIXaZyHUr/g0BOAAi9s9rxIY1+Ueqq5J2+LPIG0783ZXPCyGoO4X3yisSdXizwBeMCUzBEvq/F/OPloM08WSzyBrANmZM54WY0LcPp7jTy5RuIJZCw1VeaKl9X4ISa4Vd+TJdfKPAn032KszRUvq7EYU/zckScDNpuLc8bLatyNSS7T82RpN6knA78yF+eQl9V4HNNkO/BkkNdS6ooX/T/iboEsNcOy7jJPGg32qtAdL9LIjXKosvPkvq/NxTnnRRo7Y7Zj0tQH+kg9yd9qLi4CvEhjD8y3W5r6Lpknv9lmKi1CvEjjrZhxoyzxdxJPhmw39CRyvOgl8zPMKf0697ooIiX/sY6iOA245mUlj8XRy2Q36DKBJ8MsOxgd86J8bI55Zb3IxZtJT4ZM6SBJpAHXvDYaZxFhqUOmXOTNkwjystk6A0dLekoq+e731BE7PZWmyPKq3jlB8d35eC/2ZNiUdmJzbTjnVZVVyXu1kD1NGz7JhcJI8LLZuglH5wtLANuFlzb6O4vSFFleVVkVv3OWhGVx2ohJ2Zr3VIkI8LKST+Lo3sK7U9+Fl/6AvMZnBve8uJ+8MdKYI0xZ+/ZLH2PVpRgFXqyxFdLYXpiyT7UnY/c48iRyvFjjpUhjc2HK9RkAjcftdeZJ5HjxWOu8IvY8pYJ8igEAjhSm9GstjPUO57xY4x1LkMFPZ7m8XEyAxyAZ/HkkDLBGo0p5gqAhajTrCEgMJJ9H8KXGhpCPJo3kREGyrIIv36tpuOrmw3zkMtKPGvED6UeNDSEfG4LGhlhWT5+OkieRgzIffZCRynz0o8ZkPiYkGqRGk69zCYIGmY/NcED8a6z6RtyZD0BoTMlEAUGH3kQE72V3arpQZsDP1U20ytyB/vug7J61EgteY6JVyqcHAaBqhKS4qjXG+Xu14mUAANj4V7FJwpfVBfurf5/YLjRJ+LL6fM1v+SjhqseJrrHkk9qjj/8jskn0svpC/eH4HwQ2ao1llc4cco/g7PrjY6Kl4tRlNa5frIXhC3XMf5c20tAYz4X1Zebs97SRuqzGs8bV7Gje4ndIq8TOx+no/DnSKqE1BueigHd2UWb8miRN8ZAd7xoPFe3ef+BkVotr8iKzyunMUzjklT9SdvzQK5yRL3oawFWx/KEr6ihSBhZbjgcj0ZVT044yIzTi0fce5l2HvhrPrhcBqU9VeqCR4xPgUUTYEWs94XwMUtkvxbKeXZ85wAZVPDLwDG3sHfiNAwAwhzLkZd+ELAznXYc2XE+7NMZLXknwIx5rCwDQmiguGvlo+M6ZdvWndMRLVNmywMxyInA/cXHXGsuHPFwlivuLCZEaL5Oh3NR4LY0m9dUjvQvFke8GDZiU2LSFDH6LDyI0novODfLx4A2fS2LJF6FnHKSDd/KTtZyW1X29ydlgdVitzaSB7lzFuhqLuRCXGg/32So3EDViPeGchfQI6WVcCKER35/jmttDld0u7jaqxo96RJroRc2vA/iCa9Nr5CO/agCJygGyZxEAAE6oDMzQdwwVWsa9izQ0ahbWh5YqTVpqEeljGrlYyTocoKNR689j1otqGzfz6uqRPoPa7oArToTGTJxQJx9LRmkYWc9wxbic6t3QyUfu85yGxmN9uaYcAdf5CPDYJXxYMa78Uxo9/HmM2aHjUXsdIyM0/jcfdnonCqA0mvcizxfO6GfgPh+h10g+TEejcT4eHK3lT9smWmZmeLIpF4TLlBONE45ouSNd0sgrzvsDF/QtOnehsWimnjuR2blmXBccopOPps/jeE1vcAeDG6Q+i0O+xxZEKkON763hgnLuvvrc8n2biorC646tLpfzeMXNt6Ma1h5sQXSUvIpMxPOuQ6FQKHQ7psz7pDYqOCtsOaOhdt03YmxDhTGAViqlNC5CPudIr/ADKgoZ/2LWh1pUu4hK4EtLKWIMRg6j6eiUxpUoSWfpBSaxxm1KUHxlYXVVfLiVDClwy3w1G029c85G51mETT1Qj+a57VF8o/wt+QDQSTLwwhZd72bPUTuV0ohHVws6FaqxDdUqSq7nVmpqXrhm8j/W4W4il/gzKwOt5EC9V7HG82T0G3DA5u6LrsNhPbi1wNzi0kGzw0+RRp18vIKwqQPfhXOw9+NRH2d/G3OG2kA6GoUL2AKQfTRn/pTrtAdOA79gzjzko1QjuTvIlp5D9ouT7JGsreYRrZnPZOb52FnaDcP1jFSjsNPkbXTM+3nZ7XsGZZRewC66w8ZpaLxZSi7aU+KnqZfkTMUtADi18Je/KgJYPVHK6QFMnxP6oKXxXsVrXbOQrONbUjL5qoHXda5deyO4ceOqJTXdj9yCvZY4xXwZMNbYoreUvVsGt65QGNavB8hskXkOHC8tDX87UZ/VbLCd6ec21jg4Rcqe1lswuqkOx4k+aOrzqA3YHTnQO0L9PA5T0A80dgiIkfmWYKvYqNJCaWT67q7NVdD3TVMYUHA8lqWKHWCF2JX5+ICKvxnXftRAWw9pJPjsEHOqoTF8+HnTQcoLKO8CAbyklCXYL1iZaPqGSuPQDOUFbrrY3Clp1ckYZ95gTvESrQqNgQIiHiFAfiKTIk26orMx5rJ9n4Ya79JZtvZ+acOEwmC3vcnPsqeGGifrXCLjbWkrmke3F9Q2BvgQTdLBw+jkGu+Q7rhQh/ZzhVu7U+i54hwTcyUeQ+fcRhhEF1DdZ5JG2jsZLDdYoe2uMssuKgS8WlxjvEkSpXFYrbXBSLnPQBfjHQ+APN0JXYDbz4sqZLWd2y2f0nb8p2l6dk36Pej2lQrwNzyahO87Iu5M7d/+fO17uS9Xy53cF4M2OUZiC1e9fxObUBr7V9vqd/pu1lkINuv+L2y0CFDJDyTdj20ojb8FAIAc7VfDB/xnTg55rzl+09SAf0Y6cjaUxjcBAC7UXsN2lrLh0XKC1w0gVNjKVzX54kdprJwI0EvbK9Wo1Ea3LnCwkx6NMqKGxW+TRGkMhb7bpHuVCmLMQTja/dHtSsIshvMXbMP/NdEa9SEd7ZDWf4VqHxcrzCCu+ShvZqlRNuq2698P25GrsIFq9xFVMzuNVcI90s4evlqd3A57qK7dHMLQqDLNYf6XdHj3Ufe6rXYTOH4b3lcAACCfMrW5k1XkKIbmBdINahyh4hbq2gHqDWelkR/WDHDjnFM2lNoYQWbuPZSplUbuVl4waYcNnwEEc48/p2xtNH4fYPhT7lxcYcFmhIdpifQoGxuNTNPr4ie5unDk8CgtEZaQ1jYaB9RxN7nvIwseY0wSSLyErnHY/HfU1sVzRt3XzILGFFVj6JlWAL8L0OEWt3NTKgBkjV5nQeEB5f1E4lucpFPY5ONlm58LdO8X5f0ESu9+XxRVIOi1xROs4x07fk1PlwOAzN3N6AiqfzWOsaq7UCI82EwQkVj5OL1APKk5c5eot96uTh5dlI7Eax6EY6Lwg0QC5eMXA2STSFpvx8M165Awz2P5oz2k82SeFkpMmHxcPeJrafwNH4njEiMfDw3vKZd49iuSyETQWPVS5xkKk+nS7S+jWxHzgsXqz9RDpQRx/zyuekQ9Fja3SFqhjG+NoSXP4EkKBFquk39TimUdoPRoW0FjqCZ+zjTFZHwAAGj8luqzWXSeKQJVE5pA87ErRV+VK98dpDf4I6D8TBo7jTUjFc4bPIPfPy/4Rr72VIl/Kq8Us+fxmy7188069unRsWN29d/YwR2b16z5Srh2C4cnHleaxEzjODzXPq199pkTJ/aSY/DFmPi02iZWGita6c19VaCAXlGORazqOSudSJygIzFm/x3cPEwPSH3+fj07B9fygrxU+ZriGsieqzmLK1ZltcOr6oGxcgwu0Z6oFom/Pi3sGS6t5Chw/jz9K8Wy3bF9rOe+2VFHDa4T27bV0ac8baB7yxqjq8S6/Xh65pWmCu9ca3iNWGsMhUKrRsonPDPIGGn+IT4u2o+nFr/2jtbq2W3HjjQc1g0QP23kw3P/u0rhSrs7+vXy9FcXLxoB4ODS5R8IanjpXbv16KMzRYFEHGkEgFDxipXFh+um2jbKatbqggs7dOjSQT53T4H40liD8vIqgEBKeroburjU6BiJ0Idsi6RGfyCp0R9IavQHkhr9gaRGf6AhaPw/0IJaQg4ovAkAAAAASUVORK5CYII=","10_14h.png":"data:image/png;base64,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","10_14.png":"data:image/png;base64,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"},"rows":[{"v":1,"p":205,"r":"إمالة فتحة الهاء والألف","i":"20_1.png","ih":"20_1h.png","sh":{"n":739,"s1":"وَكَمْ صُحْبَةٍ يَا كَافَ والْخُلْفُ يَاسِرٌ","s2":"وَهَا صِفْ رِضًى حُلْوًا وَتَحْتَ جَنًى حَلَا","src":"حرز الأماني (الشاطبية)، البيت ٧٣٩ — باب الفتح والإمالة وبين اللفظين"}},{"v":2,"p":205,"r":"تقليل فتحة القاف والألف","i":"20_2.png","ih":"20_2h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":3,"p":205,"r":"تقليل فتحة الشين والألف","i":"20_3.png","ih":"20_3h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":4,"p":206,"r":"تقليل فتحة اللام والألف وقفاً","i":"20_4.png","ih":"20_4h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":5,"p":206,"r":"تقليل فتحة الواو والألف","i":"20_157.png","ih":"20_157h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":6,"p":206,"r":"تقليل فتحة الراء والألف","i":"20_6.png","ih":"20_6h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":7,"p":206,"r":"تقليل فتحة الفاء والألف وقفاً","i":"20_7.png","ih":"20_7h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":8,"p":206,"r":"تقليل فتحة النون والألف","i":"20_8.png","ih":"16_48h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":9,"p":206,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_9.png","ih":"20_9h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":9,"p":206,"r":"تقليل فتحة السين والألف","i":"20_158.png","ih":"20_158h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":10,"p":206,"r":"تقليل فتحة الراء والهمزة والألف","i":"20_11.png","ih":"16_65h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":10,"p":206,"r":"فتح الياء","i":"11_15.png","ih":"10_17h.png","sh":{"n":398,"s1":"أَرَهْطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً","s2":"لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٨ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":10,"p":206,"r":"فتح الياء","i":"20_13.png","ih":"12_54h.png","sh":{"n":398,"s1":"أَرَهْطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً","s2":"لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٨ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":10,"p":206,"r":"تقليل فتحة النون والألف","i":"20_159.png","ih":"20_159h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":10,"p":206,"r":"تقليل فتحة الدال والألف وقفاً","i":"20_160.png","ih":"20_160h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":11,"p":206,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_16.png","ih":"20_16h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":11,"p":206,"r":"تقليل فتحة السين والألف","i":"20_17.png","ih":"20_17h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":12,"p":206,"r":"فتح الياء","i":"11_15.png","ih":"10_17h.png","sh":{"n":390,"s1":"فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا","s2":"سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"}},{"v":12,"p":206,"r":"فتح الواو دون تنوين وتقليل الواو وصلاً ووقفاً","i":"20_19.png","ih":"20_19h.png","sh":{"n":872,"s1":"وَنَوِّنْ بِها وَالنَّازِعَاتِ طُوًى ذَكَا","s2":"وَفِي اخْتَرْتُكَ اخْتَرْناَكَ فَازَ وَثَقَّلَا","src":"حرز الأماني (الشاطبية)، البيت 872 — باب الإمالة"}},{"v":13,"p":206,"r":"تقليل فتحة الحاء والألف","i":"20_161.png","ih":"20_161h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":14,"p":206,"r":"فتح الياء","i":"20_21.png","ih":"20_21h.png","sh":{"n":412,"s1":"وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا","s2":"حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ","src":"حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":14,"p":206,"r":"تغليظ اللام","i":"20_162.png","ih":"20_162h.png","sh":{"n":359,"s1":"وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ","s2":"أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"}},{"v":14,"p":206,"r":"فتح الياء","i":"20_23.png","ih":"20_23h.png","sh":{"n":412,"s1":"وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا","s2":"حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ","src":"حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":15,"p":207,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_24.png","ih":"20_24h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":15,"p":207,"r":"تقليل فتحة العين والألف","i":"20_25.png","ih":"20_25h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":16,"p":207,"r":"إبدال الهمزة واواً","i":"20_26.png","ih":"10_45h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":16,"p":207,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_27.png","ih":"20_27h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":16,"p":207,"r":"تقليل فتحة الدال والألف","i":"20_28.png","ih":"20_28h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":17,"p":207,"r":"تقليل فتحة السين والألف","i":"20_163.png","ih":"20_163h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":18,"p":207,"r":"تقليل فتحة الراء والألف","i":"20_164.png","ih":"20_164h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":19,"p":207,"r":"تقليل فتحة السين والألف","i":"20_165.png","ih":"20_165h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":20,"p":207,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_32.png","ih":"20_32h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":20,"p":207,"r":"تقليل فتحة العين والألف","i":"20_25.png","ih":"20_25h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":21,"p":207,"r":"نقل ثم تقليل فتحة اللام والألف","i":"20_166.png","ih":"20_166h.png","shx":[{"n":226,"s1":"وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ","s2":"صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا","src":"حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"},{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"حرز الأماني (الشاطبية)، البيت 315"}]},{"v":22,"p":207,"r":"تقليل فتحة الراء والألف","i":"20_167.png","ih":"20_167h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":23,"p":207,"r":"تقليل فتحة الراء والألف وقفاً","i":"20_36.png","ih":"20_36h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":24,"p":207,"r":"تقليل فتحة الغين والألف","i":"20_37.png","ih":"20_37h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":26,"p":207,"r":"فتح الياء","i":"20_168.png","ih":"20_168h.png","sh":{"n":390,"s1":"فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا","s2":"سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"}},{"v":36,"p":207,"r":"تقليل فتحة السين والألف","i":"20_169.png","ih":"20_169h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":37,"p":207,"r":"تقليل فتحة الراء والألف","i":"20_40.png","ih":"20_40h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":38,"p":207,"r":"تقليل فتحة الحاء والألف","i":"10_16.png","ih":"10_16h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":39,"p":207,"r":"إبدال الهمزة ألفاً","i":"20_42.png","ih":"20_42h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":39,"p":207,"r":"فتح الياء","i":"20_43.png","ih":"20_43h.png","sh":{"n":390,"s1":"فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا","s2":"سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"}},{"v":40,"p":208,"r":"تقليل فتحة السين والألف","i":"17_77.png","ih":"17_77h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":41,"p":208,"r":"فتح الياء","i":"20_45.png","ih":"20_45h.png","sh":{"n":412,"s1":"وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا","s2":"حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ","src":"حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":42,"p":208,"r":"فتح الياء","i":"20_46.png","ih":"20_46h.png","sh":{"n":412,"s1":"وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا","s2":"حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ","src":"حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":43,"p":208,"r":"تقليل فتحة الغين والألف","i":"20_37.png","ih":"20_37h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":44,"p":208,"r":"تقليل فتحة الشين والألف","i":"20_3.png","ih":"20_3h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":45,"p":208,"r":"تقليل فتحة الغين والألف","i":"20_49.png","ih":"20_49h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":46,"p":208,"r":"تقليل فتحة الراء والألف","i":"20_50.png","ih":"20_50h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":47,"p":208,"r":"إبدال الهمزة ألفاً","i":"20_51.png","ih":"20_51h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":47,"p":208,"r":"تقليل فتحة الدال والألف","i":"20_52.png","ih":"20_52h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":48,"p":208,"r":"تقليل فتحة اللام والألف","i":"12_88.png","ih":"12_88h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":49,"p":208,"r":"تقليل فتحة السين والألف","i":"17_77.png","ih":"17_77h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":50,"p":208,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_55.png","ih":"20_55h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":50,"p":208,"r":"تقليل فتحة الدال والألف","i":"20_101.png","ih":"20_101h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":51,"p":208,"r":"نقل ثم تقليل فتحة اللام والألف","i":"20_154.png","ih":"20_57h.png","shx":[{"n":226,"s1":"وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ","s2":"صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا","src":"حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"},{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"حرز الأماني (الشاطبية)، البيت 315"}]},{"v":52,"p":208,"r":"وقفاً: تقليل فتحة السين والألف","i":"20_58.png","ih":"20_58h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":291,"s1":"وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ","s2":"أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":53,"p":208,"r":"كسر الميم وفتح الهاء وألف بعدها","i":"20_59.png","ih":"20_59h.png","sh":{"n":874,"s1":"معَ الزُّخْرُفِ اقْصُرْ بَعْدَ فَتْحٍ وَسَاكِنٍ","s2":"مِهَاداً ثَوَى واضْمُمْ سِوىً فِي نَدٍ كَلَا","src":"حرز الأماني (الشاطبية)، البيت ٨٧٤ — باب فرش طه (مهادا)"}},{"v":53,"p":208,"r":"تقليل فتحة التاء والألف","i":"20_60.png","ih":"20_60h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":54,"p":208,"r":"تقليل فتحة الهاء والألف","i":"20_143.png","ih":"20_143h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":55,"p":208,"r":"تقليل فتحة الراء والألف","i":"20_170.png","ih":"20_170h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":56,"p":208,"r":"تقليل فتحة الباء والألف","i":"20_63.png","ih":"20_63h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":57,"p":209,"r":"تقليل فتحة السين والألف","i":"17_77.png","ih":"17_77h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":58,"p":209,"r":"إبدال الهمزة ألفاً","i":"20_65.png","ih":"20_65h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":58,"p":209,"r":"كسر السين وتقليل الواو وقفاً","i":"20_66.png","ih":"20_66h.png","sh":{"n":538,"s1":"وَيَحْسَبُ كَسْرُ السِّينِ مُسْتَقبِلاً سَمَا","s2":"رِضَاهُ وَلَمْ يَلْزَمْ قِيَاساً مُؤَصَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٥٣٨ — باب فرش الحروف (الحاء والسين)"}},{"v":59,"p":209,"r":"تقليل فتحة الحاء والألف وقفاً","i":"20_67.png","ih":"20_67h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":60,"p":209,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_68.png","ih":"20_68h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":60,"p":209,"r":"تقليل فتحة التاء والألف","i":"20_69.png","ih":"20_69h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":61,"p":209,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_184.png","ih":"20_184h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":61,"p":209,"r":"فتح الياء والحاء","i":"20_71.png","ih":"20_71h.png","sh":{"n":390,"s1":"فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا","s2":"سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"}},{"v":61,"p":209,"r":"تقليل فتحة الراء والألف","i":"20_171.png","ih":"20_171h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":62,"p":209,"r":"تقليل فتحة الواو والألف","i":"20_73.png","ih":"20_73h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":63,"p":209,"r":"تشديد النون مفتوحة","i":"20_74.png","ih":"20_74h.png","sh":{"n":877,"s1":"وَهذَيْنِ فِي هذَانِ حَجَّ وَثِقْلُهُ","s2":"دَناَ فَاجْمَعُوا صِلْ وَافْتَحِ الْمِيمَ حُوَّلَا","src":"حرز الأماني (الشاطبية)، البيت 877 — فرش طه"}},{"v":63,"p":209,"r":"تقليل فتحة اللام والألف","i":"20_75.png","ih":"20_75h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":64,"p":209,"r":"إبدال الهمزة ألفاً وصلاً","i":"20_76.png","ih":"20_76h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":64,"p":209,"r":"تقليل فتحة اللام والألف","i":"20_77.png","ih":"20_77h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":65,"p":209,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_17.png","ih":"20_17h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":65,"p":209,"r":"تقليل فتحة القاف والألف","i":"20_79.png","ih":"20_79h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":66,"p":209,"r":"تقليل فتحة العين والألف","i":"20_25.png","ih":"20_25h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":67,"p":209,"r":"تقليل فتحة السين والألف","i":"10_67.png","ih":"10_67h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":68,"p":209,"r":"نقل ثم تقليل فتحة اللام والألف","i":"16_42.png","ih":"16_42h.png","shx":[{"n":226,"s1":"وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ","s2":"صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا","src":"حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"},{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"حرز الأماني (الشاطبية)، البيت 315"}]},{"v":69,"p":209,"r":"فتح اللام وتشديد القاف","i":"20_83.png","ih":"20_83h.png","sh":{"n":878,"s1":"وَقُلْ سَاحِرٍ سِحْرٍ شَفَا وَتَلَقَّفُ ارْ","s2":"فَعِ الْجَزْمَ مَعْ أُنْثى يُخَيَّلُ مُقْبِلَا","src":"حرز الأماني (الشاطبية)، البيت ٨٧٨ — باب فرش طه (تلقّف)"}},{"v":69,"p":210,"r":"تقليل فتحة التاء والألف","i":"20_84.png","ih":"20_84h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":70,"p":210,"r":"تقليل فتحة السين والألف","i":"20_85.png","ih":"20_85h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":71,"p":210,"r":"بدل ثم همزة استفهام وهمزة مسهلة ثم ألف","i":"20_86.png","ih":"20_86h.png","sh":{"n":189,"s1":"وَطه وفِي الأَعْرَافِ وَالشُّعَرَا بِهَا","s2":"ءَآمَنْتُمُ لِلكُلِّ ثَالِثًا ابْدِلَا","src":"حرز الأماني (الشاطبية)، البيت 189 — باب الهمزتين من كلمة"}},{"v":71,"p":210,"r":"تقليل فتحة القاف والألف","i":"20_87.png","ih":"20_87h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":72,"p":210,"r":"إبدال الهمزة واواً وترقيق الراء","i":"20_88.png","ih":"20_88h.png","shx":[{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"},{"n":343,"s1":"وَرَقَّقَ وَرْشٌ كُلَّ رَاءٍ وَقَبْلَهَا","s2":"مُسَكَّنَةً يَاءٌ أَوِ الْكَسْرُ مُوصَلَا","src":"حرز الأماني (الشاطبية)، البيت 343 — باب ترقيق الراء"}],"sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد (الوافي ص ٧٩)"}},{"v":72,"p":210,"r":"تقليل فتحة الياء والألف","i":"20_89.png","ih":"20_89h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":73,"p":210,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_90.png","ih":"20_90h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":73,"p":210,"r":"تقليل فتحة القاف والألف","i":"20_91.png","ih":"20_142h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":74,"p":210,"r":"إبدال الهمزة ألفاً","i":"20_172.png","ih":"20_172h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":74,"p":210,"r":"تقليل فتحة الياء والألف","i":"19_4.png","ih":"19_4h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":75,"p":210,"r":"إبدال الهمزة ألفاً","i":"20_94.png","ih":"20_94h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":75,"p":210,"r":"إبدال الهمزة واواً","i":"20_95.png","ih":"20_95h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":75,"p":210,"r":"تقليل فتحة اللام والألف","i":"20_96.png","ih":"20_96h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":76,"p":210,"r":"تقليل فتحة الكاف والألف","i":"20_97.png","ih":"20_97h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":77,"p":210,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_185.png","ih":"20_185h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":77,"p":210,"r":"كسر النون وهمزة وصل بدل القطع ويبتدئ بها بالكسر","i":"20_99.png","ih":"20_99h.png","sh":{"n":765,"s1":"وَفَاسْرِ أَنِ اسْرِ الْوَصْلُ أَصْلٌ دَناَ وَهَا","s2":"هُنَا حَقٌّ إِلاَّ امْرَاتَكَ ارْفَعْ وَأَبْدِلَا","src":"حرز الأماني (الشاطبية)، البيت ٧٦٥ — كما في نور النافع ص٣٩٠"}},{"v":77,"p":210,"r":"تقليل فتحة الشين والألف","i":"20_100.png","ih":"20_100h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":79,"p":210,"r":"تقليل فتحة الدال والألف","i":"20_101.png","ih":"20_101h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":80,"p":210,"r":"تقليل فتحة الواو والألف","i":"20_173.png","ih":"20_173h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":81,"p":210,"r":"تقليل فتحة الواو والألف","i":"20_103.png","ih":"20_103h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":82,"p":211,"r":"تقليل فتحة الدال والألف","i":"20_104.png","ih":"20_104h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":83,"p":211,"r":"تقليل فتحة السين والألف","i":"17_77.png","ih":"17_77h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":84,"p":211,"r":"تقليل فتحة الضاد والألف","i":"20_106.png","ih":"20_106h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":86,"p":211,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_186.png","ih":"20_186h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":86,"p":211,"r":"وجهان: تغليظ اللام وترقيقها","i":"20_108.png","ih":"20_108.png","sh":{"n":359,"s1":"وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ","s2":"أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"}},{"v":87,"p":211,"r":"وقفاً وجهان: ١. الفتح ٢. التقليل","i":"20_109.png","ih":"20_109h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":88,"p":211,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_174.png","ih":"20_174h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":91,"p":211,"r":"تقليل فتحة السين والألف","i":"20_175.png","ih":"20_175h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":93,"p":211,"r":"بالياء وصلاً مع المد","i":"20_112.png","ih":"20_112h.png","shx":[{"n":425,"s1":"سَماَ وَدُعَاءِيْ فِي جَنَا حُلْوِ هَدْيِهِ","s2":"وَفي اتَّبِعُونِيْ أَهْدِكُمْ حَقُّهُ بَلَا","src":"حرز الأماني (الشاطبية)، البيت 425"},{"n":168,"s1":"إِذَا أَلِفٌ أَوْ يَاؤُهَا بَعْدَ كَسْرَةٍ","s2":"أَوِ الْوَاوُ عَنْ ضَمٍّ لَقِي الْهَمْزَ طُوِّلَا","src":"حرز الأماني (الشاطبية)، البيت 168"}]},{"v":94,"p":211,"r":"إبدال الهمزة ألفاً","i":"20_113.png","ih":"20_113h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":94,"p":211,"r":"فتح الياء","i":"20_114.png","ih":"20_114h.png","sh":{"n":390,"s1":"فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا","s2":"سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"}},{"v":99,"p":211,"r":"وجهان: تفخيم الراء أو ترقيقها","i":"20_176.png","ih":"20_176.png","sh":{"n":346,"s1":"وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ","s2":"لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"}},{"v":100,"p":211,"r":"وجهان: تفخيم الراء أو ترقيقها","i":"20_116.png","ih":"20_116.png","sh":{"n":346,"s1":"وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ","s2":"لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"}},{"v":107,"p":211,"r":"تقليل فتحة الراء والألف","i":"20_117.png","ih":"20_117h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":112,"p":211,"r":"إبدال الهمزة واواً","i":"20_177.png","ih":"20_177h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":113,"p":211,"r":"وجهان: تفخيم الراء أو ترقيقها","i":"20_178.png","ih":"20_178.png","sh":{"n":346,"s1":"وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ","s2":"لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"}},{"v":114,"p":211,"r":"وقفاً وجهان: ١. الفتح ٢. التقليل","i":"20_120.png","ih":"20_120h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":114,"p":211,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_121.png","ih":"20_121h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":116,"p":211,"r":"تقليل فتحة الباء والألف","i":"20_122.png","ih":"20_122h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":117,"p":211,"r":"تقليل فتحة القاف والألف","i":"20_123.png","ih":"20_123h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":118,"p":212,"r":"تقليل فتحة الراء والألف","i":"20_124.png","ih":"20_124h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":119,"p":212,"r":"كسر الهمزة","i":"20_125.png","ih":"20_125h.png","sh":{"n":884,"s1":"وَبِالْقَصْرِ لِلْمَكِّيِّ وَاجْزِمْ فَلاَ يَخَفْ","s2":"وَأَنَّكَ لاَ فِي كَسْرِهِ صَفْوَةُ الْعُلَا","src":"حرز الأماني (الشاطبية)، البيت ٨٨٤ — باب فرش حروف سورة طه"}},{"v":119,"p":212,"r":"تقليل فتحة الحاء والألف","i":"20_126.png","ih":"20_126h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":120,"p":212,"r":"تقليل فتحة اللام والألف","i":"20_127.png","ih":"20_127h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":121,"p":212,"r":"قصر أو توسط اللين ثم بدل","i":"20_128.png","ih":"20_128.png","sh":{"n":179,"s1":"وَإِنْ تَسْكُنِ الْيَا بَيْنَ فَتْحٍ وَهَمْزَةٍ","s2":"بِكِلْمَةٍ أَوْ وَاوٌ فَوَجْهَانِ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 179 — باب المد والقصر"}},{"v":121,"p":212,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_129.png","ih":"20_129h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":121,"p":212,"r":"تقليل فتحة الواو والألف","i":"20_130.png","ih":"20_130h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":122,"p":212,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_131.png","ih":"20_131h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":122,"p":212,"r":"تقليل فتحة الدال والألف","i":"20_132.png","ih":"20_132h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":123,"p":212,"r":"إبدال الهمزة ألفاً","i":"20_133.png","ih":"20_133h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":123,"p":212,"r":"وقفاً: التقليل","i":"20_187.png","ih":"20_187h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":291,"s1":"وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ","s2":"أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":123,"p":212,"r":"وجهان: ١. الفتح ٢. التقليل","i":"20_135.png","ih":"20_135h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":123,"p":212,"r":"تقليل فتحة القاف والألف","i":"20_136.png","ih":"20_136h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":124,"p":212,"r":"تقليل فتحة الميم والألف","i":"17_52.png","ih":"17_52h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":125,"p":212,"r":"فتح الياء","i":"20_138.png","ih":"20_138h.png","sh":{"n":397,"s1":"وَيَحْزُنُنِيْ حِرْمِيُّهُمْ تَعِدَانِنِي","s2":"حَشَرْتَنِيَ أَعْمى تَأْمُرُونِيَ وَصَّلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٩٧ — باب ياءات الإضافة","note":"الشاهد المسمّى للكلمة في باب ياءات الإضافة."}},{"v":125,"p":212,"r":"وجهان: ١. الفتح ٢. التقليل","i":"17_52.png","ih":"17_52h.png","sh":{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"}},{"v":126,"p":212,"r":"تقليل فتحة السين والألف","i":"20_140.png","ih":"20_140h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":127,"p":212,"r":"إبدال الهمزة واواً","i":"20_141.png","ih":"20_141h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":127,"p":212,"r":"تقليل فتحة القاف والألف","i":"20_179.png","ih":"20_179h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":128,"p":212,"r":"تقليل فتحة الهاء والألف","i":"20_143.png","ih":"20_143h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":129,"p":213,"r":"تقليل فتحة الميم والألف وقفاً","i":"20_180.png","ih":"20_180h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":130,"p":213,"r":"تقليل فتحة الهاء والألف","i":"20_145.png","ih":"10_47h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":130,"p":213,"r":"تقليل فتحة الضاد والألف","i":"20_146.png","ih":"20_146h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":131,"p":213,"r":"تقليل","i":"20_181.png","ih":"20_181h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"shx":[{"n":291,"s1":"وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ","s2":"أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":131,"p":213,"r":"تقليل فتحة القاف والألف","i":"20_148.png","ih":"20_148h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":132,"p":213,"r":"إبدال الهمزة ألفاً","i":"20_149.png","ih":"20_149h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":132,"p":213,"r":"تغليظ اللام","i":"20_182.png","ih":"20_182.png","sh":{"n":359,"s1":"وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ","s2":"أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"}},{"v":132,"p":213,"r":"تقليل فتحة الواو والألف","i":"20_151.png","ih":"20_151h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":133,"p":213,"r":"إبدال الهمزة ألفاً","i":"20_152.png","ih":"20_152h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":133,"p":213,"r":"إبدال الهمزة ألفاً","i":"20_153.png","ih":"20_153h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"}},{"v":133,"p":213,"r":"نقل وبدل ثم تقليل فتحة اللام والألف","i":"20_183.png","ih":"20_183h.png","shx":[{"n":226,"s1":"وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ","s2":"صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا","src":"حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"},{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"},{"n":315,"s1":"وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا","s2":"لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا","src":"حرز الأماني (الشاطبية)، البيت 315"}]},{"v":134,"p":213,"r":"تقليل فتحة الزاي والألف","i":"20_155.png","ih":"20_155h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]},{"v":135,"p":213,"r":"تقليل فتحة الدال والألف","i":"20_104.png","ih":"20_104h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"}]}]}
+{
+ "im": {},
+ "rows": [
+  {
+   "v": 1,
+   "p": 205,
+   "r": "إمالة فتحة الهاء والألف",
+   "i": "20_1.png",
+   "ih": "20_1h.png",
+   "sh": {
+    "n": 739,
+    "s1": "وَكَمْ صُحْبَةٍ يَا كَافَ والْخُلْفُ يَاسِرٌ",
+    "s2": "وَهَا صِفْ رِضًى حُلْوًا وَتَحْتَ جَنًى حَلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٧٣٩ — باب الفتح والإمالة وبين اللفظين"
+   }
+  },
+  {
+   "v": 2,
+   "p": 205,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_2.png",
+   "ih": "20_2h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 3,
+   "p": 205,
+   "r": "تقليل فتحة الشين والألف",
+   "i": "20_3.png",
+   "ih": "20_3h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 4,
+   "p": 206,
+   "r": "تقليل فتحة اللام والألف وقفاً",
+   "i": "20_4.png",
+   "ih": "20_4h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 5,
+   "p": 206,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_157.png",
+   "ih": "20_157h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 6,
+   "p": 206,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_6.png",
+   "ih": "20_6h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 7,
+   "p": 206,
+   "r": "تقليل فتحة الفاء والألف وقفاً",
+   "i": "20_7.png",
+   "ih": "20_7h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 8,
+   "p": 206,
+   "r": "تقليل فتحة النون والألف",
+   "i": "20_8.png",
+   "ih": "16_48h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 9,
+   "p": 206,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_9.png",
+   "ih": "20_9h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 9,
+   "p": 206,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_158.png",
+   "ih": "20_158h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 10,
+   "p": 206,
+   "r": "تقليل فتحة الراء والهمزة والألف",
+   "i": "20_11.png",
+   "ih": "16_65h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 10,
+   "p": 206,
+   "r": "فتح الياء",
+   "i": "11_15.png",
+   "ih": "10_17h.png",
+   "sh": {
+    "n": 398,
+    "s1": "أَرَهْطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً",
+    "s2": "لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٨ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 10,
+   "p": 206,
+   "r": "فتح الياء",
+   "i": "20_13.png",
+   "ih": "12_54h.png",
+   "sh": {
+    "n": 398,
+    "s1": "أَرَهْطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً",
+    "s2": "لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٨ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 10,
+   "p": 206,
+   "r": "تقليل فتحة النون والألف",
+   "i": "20_159.png",
+   "ih": "20_159h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 10,
+   "p": 206,
+   "r": "تقليل فتحة الدال والألف وقفاً",
+   "i": "20_160.png",
+   "ih": "20_160h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "p": 206,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_16.png",
+   "ih": "20_16h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 11,
+   "p": 206,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_17.png",
+   "ih": "20_17h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 12,
+   "p": 206,
+   "r": "فتح الياء",
+   "i": "11_15.png",
+   "ih": "10_17h.png",
+   "sh": {
+    "n": 390,
+    "s1": "فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا",
+    "s2": "سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"
+   }
+  },
+  {
+   "v": 12,
+   "p": 206,
+   "r": "فتح الواو دون تنوين وتقليل الواو وصلاً ووقفاً",
+   "i": "20_19.png",
+   "ih": "20_19h.png",
+   "sh": {
+    "n": 872,
+    "s1": "وَنَوِّنْ بِها وَالنَّازِعَاتِ طُوًى ذَكَا",
+    "s2": "وَفِي اخْتَرْتُكَ اخْتَرْناَكَ فَازَ وَثَقَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 872 — باب الإمالة"
+   }
+  },
+  {
+   "v": 13,
+   "p": 206,
+   "r": "تقليل فتحة الحاء والألف",
+   "i": "20_161.png",
+   "ih": "20_161h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 14,
+   "p": 206,
+   "r": "فتح الياء",
+   "i": "20_21.png",
+   "ih": "20_21h.png",
+   "sh": {
+    "n": 412,
+    "s1": "وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا",
+    "s2": "حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ",
+    "src": "حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 14,
+   "p": 206,
+   "r": "تغليظ اللام",
+   "i": "20_162.png",
+   "ih": "20_162h.png",
+   "sh": {
+    "n": 359,
+    "s1": "وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ",
+    "s2": "أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"
+   }
+  },
+  {
+   "v": 14,
+   "p": 206,
+   "r": "فتح الياء",
+   "i": "20_23.png",
+   "ih": "20_23h.png",
+   "sh": {
+    "n": 412,
+    "s1": "وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا",
+    "s2": "حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ",
+    "src": "حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 15,
+   "p": 207,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_24.png",
+   "ih": "20_24h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 15,
+   "p": 207,
+   "r": "تقليل فتحة العين والألف",
+   "i": "20_25.png",
+   "ih": "20_25h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 16,
+   "p": 207,
+   "r": "إبدال الهمزة واواً",
+   "i": "20_26.png",
+   "ih": "10_45h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 16,
+   "p": 207,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_27.png",
+   "ih": "20_27h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 16,
+   "p": 207,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_28.png",
+   "ih": "20_28h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 17,
+   "p": 207,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_163.png",
+   "ih": "20_163h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 18,
+   "p": 207,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_164.png",
+   "ih": "20_164h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 19,
+   "p": 207,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_165.png",
+   "ih": "20_165h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 20,
+   "p": 207,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_32.png",
+   "ih": "20_32h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 20,
+   "p": 207,
+   "r": "تقليل فتحة العين والألف",
+   "i": "20_25.png",
+   "ih": "20_25h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 21,
+   "p": 207,
+   "r": "نقل ثم تقليل فتحة اللام والألف",
+   "i": "20_166.png",
+   "ih": "20_166h.png",
+   "shx": [
+    {
+     "n": 226,
+     "s1": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ",
+     "s2": "صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    },
+    {
+     "n": 315,
+     "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+     "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 315"
+    }
+   ]
+  },
+  {
+   "v": 22,
+   "p": 207,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_167.png",
+   "ih": "20_167h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 23,
+   "p": 207,
+   "r": "تقليل فتحة الراء والألف وقفاً",
+   "i": "20_36.png",
+   "ih": "20_36h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 24,
+   "p": 207,
+   "r": "تقليل فتحة الغين والألف",
+   "i": "20_37.png",
+   "ih": "20_37h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 26,
+   "p": 207,
+   "r": "فتح الياء",
+   "i": "20_168.png",
+   "ih": "20_168h.png",
+   "sh": {
+    "n": 390,
+    "s1": "فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا",
+    "s2": "سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"
+   }
+  },
+  {
+   "v": 36,
+   "p": 207,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_169.png",
+   "ih": "20_169h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 37,
+   "p": 207,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_40.png",
+   "ih": "20_40h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 38,
+   "p": 207,
+   "r": "تقليل فتحة الحاء والألف",
+   "i": "10_16.png",
+   "ih": "10_16h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 39,
+   "p": 207,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_42.png",
+   "ih": "20_42h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 39,
+   "p": 207,
+   "r": "فتح الياء",
+   "i": "20_43.png",
+   "ih": "20_43h.png",
+   "sh": {
+    "n": 390,
+    "s1": "فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا",
+    "s2": "سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"
+   }
+  },
+  {
+   "v": 40,
+   "p": 208,
+   "r": "تقليل فتحة السين والألف",
+   "i": "17_77.png",
+   "ih": "17_77h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 41,
+   "p": 208,
+   "r": "فتح الياء",
+   "i": "20_45.png",
+   "ih": "20_45h.png",
+   "sh": {
+    "n": 412,
+    "s1": "وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا",
+    "s2": "حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ",
+    "src": "حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 42,
+   "p": 208,
+   "r": "فتح الياء",
+   "i": "20_46.png",
+   "ih": "20_46h.png",
+   "sh": {
+    "n": 412,
+    "s1": "وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا",
+    "s2": "حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ",
+    "src": "حرز الأماني (الشاطبية)، البيت ٤١٢ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 43,
+   "p": 208,
+   "r": "تقليل فتحة الغين والألف",
+   "i": "20_37.png",
+   "ih": "20_37h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 44,
+   "p": 208,
+   "r": "تقليل فتحة الشين والألف",
+   "i": "20_3.png",
+   "ih": "20_3h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 45,
+   "p": 208,
+   "r": "تقليل فتحة الغين والألف",
+   "i": "20_49.png",
+   "ih": "20_49h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 46,
+   "p": 208,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_50.png",
+   "ih": "20_50h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 47,
+   "p": 208,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_51.png",
+   "ih": "20_51h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 47,
+   "p": 208,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_52.png",
+   "ih": "20_52h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 48,
+   "p": 208,
+   "r": "تقليل فتحة اللام والألف",
+   "i": "12_88.png",
+   "ih": "12_88h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 49,
+   "p": 208,
+   "r": "تقليل فتحة السين والألف",
+   "i": "17_77.png",
+   "ih": "17_77h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 50,
+   "p": 208,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_55.png",
+   "ih": "20_55h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 50,
+   "p": 208,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_101.png",
+   "ih": "20_101h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 51,
+   "p": 208,
+   "r": "نقل ثم تقليل فتحة اللام والألف",
+   "i": "20_154.png",
+   "ih": "20_57h.png",
+   "shx": [
+    {
+     "n": 226,
+     "s1": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ",
+     "s2": "صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    },
+    {
+     "n": 315,
+     "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+     "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 315"
+    }
+   ]
+  },
+  {
+   "v": 52,
+   "p": 208,
+   "r": "وقفاً: تقليل فتحة السين والألف",
+   "i": "20_58.png",
+   "ih": "20_58h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 291,
+     "s1": "وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ",
+     "s2": "أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 53,
+   "p": 208,
+   "r": "كسر الميم وفتح الهاء وألف بعدها",
+   "i": "20_59.png",
+   "ih": "20_59h.png",
+   "sh": {
+    "n": 874,
+    "s1": "معَ الزُّخْرُفِ اقْصُرْ بَعْدَ فَتْحٍ وَسَاكِنٍ",
+    "s2": "مِهَاداً ثَوَى واضْمُمْ سِوىً فِي نَدٍ كَلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٨٧٤ — باب فرش طه (مهادا)"
+   }
+  },
+  {
+   "v": 53,
+   "p": 208,
+   "r": "تقليل فتحة التاء والألف",
+   "i": "20_60.png",
+   "ih": "20_60h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 54,
+   "p": 208,
+   "r": "تقليل فتحة الهاء والألف",
+   "i": "20_143.png",
+   "ih": "20_143h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 55,
+   "p": 208,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_170.png",
+   "ih": "20_170h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 56,
+   "p": 208,
+   "r": "تقليل فتحة الباء والألف",
+   "i": "20_63.png",
+   "ih": "20_63h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 57,
+   "p": 209,
+   "r": "تقليل فتحة السين والألف",
+   "i": "17_77.png",
+   "ih": "17_77h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 58,
+   "p": 209,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_65.png",
+   "ih": "20_65h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 58,
+   "p": 209,
+   "r": "كسر السين وتقليل الواو وقفاً",
+   "i": "20_66.png",
+   "ih": "20_66h.png",
+   "sh": {
+    "n": 538,
+    "s1": "وَيَحْسَبُ كَسْرُ السِّينِ مُسْتَقبِلاً سَمَا",
+    "s2": "رِضَاهُ وَلَمْ يَلْزَمْ قِيَاساً مُؤَصَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٥٣٨ — باب فرش الحروف (الحاء والسين)"
+   }
+  },
+  {
+   "v": 59,
+   "p": 209,
+   "r": "تقليل فتحة الحاء والألف وقفاً",
+   "i": "20_67.png",
+   "ih": "20_67h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 60,
+   "p": 209,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_68.png",
+   "ih": "20_68h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 60,
+   "p": 209,
+   "r": "تقليل فتحة التاء والألف",
+   "i": "20_69.png",
+   "ih": "20_69h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 61,
+   "p": 209,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_184.png",
+   "ih": "20_184h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 61,
+   "p": 209,
+   "r": "فتح الياء والحاء",
+   "i": "20_71.png",
+   "ih": "20_71h.png",
+   "sh": {
+    "n": 390,
+    "s1": "فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا",
+    "s2": "سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"
+   }
+  },
+  {
+   "v": 61,
+   "p": 209,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_171.png",
+   "ih": "20_171h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 62,
+   "p": 209,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_73.png",
+   "ih": "20_73h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 63,
+   "p": 209,
+   "r": "تشديد النون مفتوحة",
+   "i": "20_74.png",
+   "ih": "20_74h.png",
+   "sh": {
+    "n": 877,
+    "s1": "وَهذَيْنِ فِي هذَانِ حَجَّ وَثِقْلُهُ",
+    "s2": "دَناَ فَاجْمَعُوا صِلْ وَافْتَحِ الْمِيمَ حُوَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 877 — فرش طه"
+   }
+  },
+  {
+   "v": 63,
+   "p": 209,
+   "r": "تقليل فتحة اللام والألف",
+   "i": "20_75.png",
+   "ih": "20_75h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 64,
+   "p": 209,
+   "r": "إبدال الهمزة ألفاً وصلاً",
+   "i": "20_76.png",
+   "ih": "20_76h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 64,
+   "p": 209,
+   "r": "تقليل فتحة اللام والألف",
+   "i": "20_77.png",
+   "ih": "20_77h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 65,
+   "p": 209,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_17.png",
+   "ih": "20_17h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 65,
+   "p": 209,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_79.png",
+   "ih": "20_79h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 66,
+   "p": 209,
+   "r": "تقليل فتحة العين والألف",
+   "i": "20_25.png",
+   "ih": "20_25h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 67,
+   "p": 209,
+   "r": "تقليل فتحة السين والألف",
+   "i": "10_67.png",
+   "ih": "10_67h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 68,
+   "p": 209,
+   "r": "نقل ثم تقليل فتحة اللام والألف",
+   "i": "16_42.png",
+   "ih": "16_42h.png",
+   "shx": [
+    {
+     "n": 226,
+     "s1": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ",
+     "s2": "صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    },
+    {
+     "n": 315,
+     "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+     "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 315"
+    }
+   ]
+  },
+  {
+   "v": 69,
+   "p": 209,
+   "r": "فتح اللام وتشديد القاف",
+   "i": "20_83.png",
+   "ih": "20_83h.png",
+   "sh": {
+    "n": 878,
+    "s1": "وَقُلْ سَاحِرٍ سِحْرٍ شَفَا وَتَلَقَّفُ ارْ",
+    "s2": "فَعِ الْجَزْمَ مَعْ أُنْثى يُخَيَّلُ مُقْبِلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٨٧٨ — باب فرش طه (تلقّف)"
+   }
+  },
+  {
+   "v": 69,
+   "p": 210,
+   "r": "تقليل فتحة التاء والألف",
+   "i": "20_84.png",
+   "ih": "20_84h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 70,
+   "p": 210,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_85.png",
+   "ih": "20_85h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 71,
+   "p": 210,
+   "r": "بدل ثم همزة استفهام وهمزة مسهلة ثم ألف",
+   "i": "20_86.png",
+   "ih": "20_86h.png",
+   "sh": {
+    "n": 189,
+    "s1": "وَطه وفِي الأَعْرَافِ وَالشُّعَرَا بِهَا",
+    "s2": "ءَآمَنْتُمُ لِلكُلِّ ثَالِثًا ابْدِلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 189 — باب الهمزتين من كلمة"
+   }
+  },
+  {
+   "v": 71,
+   "p": 210,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_87.png",
+   "ih": "20_87h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 72,
+   "p": 210,
+   "r": "إبدال الهمزة واواً وترقيق الراء",
+   "i": "20_88.png",
+   "ih": "20_88h.png",
+   "shx": [
+    {
+     "n": 214,
+     "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+     "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 214"
+    },
+    {
+     "n": 343,
+     "s1": "وَرَقَّقَ وَرْشٌ كُلَّ رَاءٍ وَقَبْلَهَا",
+     "s2": "مُسَكَّنَةً يَاءٌ أَوِ الْكَسْرُ مُوصَلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 343 — باب ترقيق الراء"
+    }
+   ],
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد (الوافي ص ٧٩)"
+   }
+  },
+  {
+   "v": 72,
+   "p": 210,
+   "r": "تقليل فتحة الياء والألف",
+   "i": "20_89.png",
+   "ih": "20_89h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 73,
+   "p": 210,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_90.png",
+   "ih": "20_90h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 73,
+   "p": 210,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_91.png",
+   "ih": "20_142h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 74,
+   "p": 210,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_172.png",
+   "ih": "20_172h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 74,
+   "p": 210,
+   "r": "تقليل فتحة الياء والألف",
+   "i": "19_4.png",
+   "ih": "19_4h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 75,
+   "p": 210,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_94.png",
+   "ih": "20_94h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 75,
+   "p": 210,
+   "r": "إبدال الهمزة واواً",
+   "i": "20_95.png",
+   "ih": "20_95h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 75,
+   "p": 210,
+   "r": "تقليل فتحة اللام والألف",
+   "i": "20_96.png",
+   "ih": "20_96h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 76,
+   "p": 210,
+   "r": "تقليل فتحة الكاف والألف",
+   "i": "20_97.png",
+   "ih": "20_97h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 77,
+   "p": 210,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_185.png",
+   "ih": "20_185h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 77,
+   "p": 210,
+   "r": "كسر النون وهمزة وصل بدل القطع ويبتدئ بها بالكسر",
+   "i": "20_99.png",
+   "ih": "20_99h.png",
+   "sh": {
+    "n": 765,
+    "s1": "وَفَاسْرِ أَنِ اسْرِ الْوَصْلُ أَصْلٌ دَناَ وَهَا",
+    "s2": "هُنَا حَقٌّ إِلاَّ امْرَاتَكَ ارْفَعْ وَأَبْدِلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٧٦٥ — كما في نور النافع ص٣٩٠"
+   }
+  },
+  {
+   "v": 77,
+   "p": 210,
+   "r": "تقليل فتحة الشين والألف",
+   "i": "20_100.png",
+   "ih": "20_100h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 79,
+   "p": 210,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_101.png",
+   "ih": "20_101h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 80,
+   "p": 210,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_173.png",
+   "ih": "20_173h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 81,
+   "p": 210,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_103.png",
+   "ih": "20_103h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 82,
+   "p": 211,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_104.png",
+   "ih": "20_104h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 83,
+   "p": 211,
+   "r": "تقليل فتحة السين والألف",
+   "i": "17_77.png",
+   "ih": "17_77h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 84,
+   "p": 211,
+   "r": "تقليل فتحة الضاد والألف",
+   "i": "20_106.png",
+   "ih": "20_106h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 86,
+   "p": 211,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_186.png",
+   "ih": "20_186h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 86,
+   "p": 211,
+   "r": "وجهان: تغليظ اللام وترقيقها",
+   "i": "20_108.png",
+   "ih": "20_108.png",
+   "sh": {
+    "n": 359,
+    "s1": "وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ",
+    "s2": "أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"
+   }
+  },
+  {
+   "v": 87,
+   "p": 211,
+   "r": "وقفاً وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_109.png",
+   "ih": "20_109h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 88,
+   "p": 211,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_174.png",
+   "ih": "20_174h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 91,
+   "p": 211,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_175.png",
+   "ih": "20_175h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 93,
+   "p": 211,
+   "r": "بالياء وصلاً مع المد",
+   "i": "20_112.png",
+   "ih": "20_112h.png",
+   "shx": [
+    {
+     "n": 425,
+     "s1": "سَماَ وَدُعَاءِيْ فِي جَنَا حُلْوِ هَدْيِهِ",
+     "s2": "وَفي اتَّبِعُونِيْ أَهْدِكُمْ حَقُّهُ بَلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 425"
+    },
+    {
+     "n": 168,
+     "s1": "إِذَا أَلِفٌ أَوْ يَاؤُهَا بَعْدَ كَسْرَةٍ",
+     "s2": "أَوِ الْوَاوُ عَنْ ضَمٍّ لَقِي الْهَمْزَ طُوِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 168"
+    }
+   ]
+  },
+  {
+   "v": 94,
+   "p": 211,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_113.png",
+   "ih": "20_113h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 94,
+   "p": 211,
+   "r": "فتح الياء",
+   "i": "20_114.png",
+   "ih": "20_114h.png",
+   "sh": {
+    "n": 390,
+    "s1": "فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا",
+    "s2": "سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٠ — باب مذاهبهم في ياءات الإضافة"
+   }
+  },
+  {
+   "v": 99,
+   "p": 211,
+   "r": "وجهان: تفخيم الراء أو ترقيقها",
+   "i": "20_176.png",
+   "ih": "20_176.png",
+   "sh": {
+    "n": 346,
+    "s1": "وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ",
+    "s2": "لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"
+   }
+  },
+  {
+   "v": 100,
+   "p": 211,
+   "r": "وجهان: تفخيم الراء أو ترقيقها",
+   "i": "20_116.png",
+   "ih": "20_116.png",
+   "sh": {
+    "n": 346,
+    "s1": "وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ",
+    "s2": "لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"
+   }
+  },
+  {
+   "v": 107,
+   "p": 211,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_117.png",
+   "ih": "20_117h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 112,
+   "p": 211,
+   "r": "إبدال الهمزة واواً",
+   "i": "20_177.png",
+   "ih": "20_177h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 113,
+   "p": 211,
+   "r": "وجهان: تفخيم الراء أو ترقيقها",
+   "i": "20_178.png",
+   "ih": "20_178.png",
+   "sh": {
+    "n": 346,
+    "s1": "وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ",
+    "s2": "لَدى جِلَّةِ الأَصْحَابِ أَعْمَرُ أَرْحُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٤٦ — باب الراءات"
+   }
+  },
+  {
+   "v": 114,
+   "p": 211,
+   "r": "وقفاً وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_120.png",
+   "ih": "20_120h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 114,
+   "p": 211,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_121.png",
+   "ih": "20_121h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 116,
+   "p": 211,
+   "r": "تقليل فتحة الباء والألف",
+   "i": "20_122.png",
+   "ih": "20_122h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 117,
+   "p": 211,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_123.png",
+   "ih": "20_123h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 118,
+   "p": 212,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "20_124.png",
+   "ih": "20_124h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 119,
+   "p": 212,
+   "r": "كسر الهمزة",
+   "i": "20_125.png",
+   "ih": "20_125h.png",
+   "sh": {
+    "n": 884,
+    "s1": "وَبِالْقَصْرِ لِلْمَكِّيِّ وَاجْزِمْ فَلاَ يَخَفْ",
+    "s2": "وَأَنَّكَ لاَ فِي كَسْرِهِ صَفْوَةُ الْعُلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٨٨٤ — باب فرش حروف سورة طه"
+   }
+  },
+  {
+   "v": 119,
+   "p": 212,
+   "r": "تقليل فتحة الحاء والألف",
+   "i": "20_126.png",
+   "ih": "20_126h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 120,
+   "p": 212,
+   "r": "تقليل فتحة اللام والألف",
+   "i": "20_127.png",
+   "ih": "20_127h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 121,
+   "p": 212,
+   "r": "قصر أو توسط اللين ثم بدل",
+   "i": "20_128.png",
+   "ih": "20_128.png",
+   "sh": {
+    "n": 179,
+    "s1": "وَإِنْ تَسْكُنِ الْيَا بَيْنَ فَتْحٍ وَهَمْزَةٍ",
+    "s2": "بِكِلْمَةٍ أَوْ وَاوٌ فَوَجْهَانِ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 179 — باب المد والقصر"
+   }
+  },
+  {
+   "v": 121,
+   "p": 212,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_129.png",
+   "ih": "20_129h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 121,
+   "p": 212,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_130.png",
+   "ih": "20_130h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 122,
+   "p": 212,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_131.png",
+   "ih": "20_131h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 122,
+   "p": 212,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_132.png",
+   "ih": "20_132h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 123,
+   "p": 212,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_133.png",
+   "ih": "20_133h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 123,
+   "p": 212,
+   "r": "وقفاً: التقليل",
+   "i": "20_187.png",
+   "ih": "20_187h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 291,
+     "s1": "وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ",
+     "s2": "أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 123,
+   "p": 212,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "20_135.png",
+   "ih": "20_135h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 123,
+   "p": 212,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_136.png",
+   "ih": "20_136h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 124,
+   "p": 212,
+   "r": "تقليل فتحة الميم والألف",
+   "i": "17_52.png",
+   "ih": "17_52h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 125,
+   "p": 212,
+   "r": "فتح الياء",
+   "i": "20_138.png",
+   "ih": "20_138h.png",
+   "sh": {
+    "n": 397,
+    "s1": "وَيَحْزُنُنِيْ حِرْمِيُّهُمْ تَعِدَانِنِي",
+    "s2": "حَشَرْتَنِيَ أَعْمى تَأْمُرُونِيَ وَصَّلاَ",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٩٧ — باب ياءات الإضافة",
+    "note": "الشاهد المسمّى للكلمة في باب ياءات الإضافة."
+   }
+  },
+  {
+   "v": 125,
+   "p": 212,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "17_52.png",
+   "ih": "17_52h.png",
+   "sh": {
+    "n": 315,
+    "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+    "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+    "src": "باب الفتح والإمالة — رأس آية من السور الإحدى عشرة (الوافي ص١٢٢، بيت ٣١٥؛ السور سمّاها بيت ٣٠٧)"
+   }
+  },
+  {
+   "v": 126,
+   "p": 212,
+   "r": "تقليل فتحة السين والألف",
+   "i": "20_140.png",
+   "ih": "20_140h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 127,
+   "p": 212,
+   "r": "إبدال الهمزة واواً",
+   "i": "20_141.png",
+   "ih": "20_141h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 127,
+   "p": 212,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_179.png",
+   "ih": "20_179h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 128,
+   "p": 212,
+   "r": "تقليل فتحة الهاء والألف",
+   "i": "20_143.png",
+   "ih": "20_143h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 129,
+   "p": 213,
+   "r": "تقليل فتحة الميم والألف وقفاً",
+   "i": "20_180.png",
+   "ih": "20_180h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 130,
+   "p": 213,
+   "r": "تقليل فتحة الهاء والألف",
+   "i": "20_145.png",
+   "ih": "10_47h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 130,
+   "p": 213,
+   "r": "تقليل فتحة الضاد والألف",
+   "i": "20_146.png",
+   "ih": "20_146h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 131,
+   "p": 213,
+   "r": "تقليل",
+   "i": "20_181.png",
+   "ih": "20_181h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "shx": [
+    {
+     "n": 291,
+     "s1": "وَحَمْزَةُ مِنْهُمْ وَالْكِسَائِيُّ بَعْدَهُ",
+     "s2": "أَمَالَا ذَوَاتِ الْيَاءِ حَيْثُ تَأَصَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٩١ — نور النافع ص٧٢، شاهد «الكلمات التي يصح فيها التقليل لورش» في ذوات الياء"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 131,
+   "p": 213,
+   "r": "تقليل فتحة القاف والألف",
+   "i": "20_148.png",
+   "ih": "20_148h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 132,
+   "p": 213,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_149.png",
+   "ih": "20_149h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 132,
+   "p": 213,
+   "r": "تغليظ اللام",
+   "i": "20_182.png",
+   "ih": "20_182.png",
+   "sh": {
+    "n": 359,
+    "s1": "وَغَلَّظَ وَرْشٌ فَتْحَ لاَمٍ لِصَادِهاَ",
+    "s2": "أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٥٩ — باب اللامات"
+   }
+  },
+  {
+   "v": 132,
+   "p": 213,
+   "r": "تقليل فتحة الواو والألف",
+   "i": "20_151.png",
+   "ih": "20_151h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 133,
+   "p": 213,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_152.png",
+   "ih": "20_152h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 133,
+   "p": 213,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "20_153.png",
+   "ih": "20_153h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمز المفرد"
+   }
+  },
+  {
+   "v": 133,
+   "p": 213,
+   "r": "نقل وبدل ثم تقليل فتحة اللام والألف",
+   "i": "20_183.png",
+   "ih": "20_183h.png",
+   "shx": [
+    {
+     "n": 226,
+     "s1": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ",
+     "s2": "صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 226 — باب نقل حركة الهمز"
+    },
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    },
+    {
+     "n": 315,
+     "s1": "وَلكِنْ رُءُوسُ الآيِ قَدْ قَلَّ فَتْحُهَا",
+     "s2": "لَهُ غَيْرَ مَاهَا فِيهِ فَاحْضُرْ مُكَمَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 315"
+    }
+   ]
+  },
+  {
+   "v": 134,
+   "p": 213,
+   "r": "تقليل فتحة الزاي والألف",
+   "i": "20_155.png",
+   "ih": "20_155h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  },
+  {
+   "v": 135,
+   "p": 213,
+   "r": "تقليل فتحة الدال والألف",
+   "i": "20_104.png",
+   "ih": "20_104h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+    }
+   ]
+  }
+ ]
+}
