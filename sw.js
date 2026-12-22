@@ -1,4 +1,4 @@
-const BUILD = '699';
+const BUILD = '700';
 const VERSION = 'warsh-tahrirat-v700';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
