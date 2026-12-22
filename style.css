@@ -2405,3 +2405,9 @@ body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset
 .wr-shahid2-sum { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; row-gap: 0; }
 .wr-shahid2-sum .wr-shahid-tag { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wr-shahid2-sum .wr-cue { flex: 0 0 auto; white-space: nowrap; margin: 0; }
+/* الشرح جوه «الشاهد الثاني» ياخد عرض الكارت كامل (الحاوية grid بعمودين) */
+details.wr-shahid2 > .wr-shinl, .wr-shahid2 .wr-shinl { grid-column: 1 / -1; width: 100%; min-width: 0; box-sizing: border-box; }
+.wr-shahid2 .wr-shbtns { grid-column: 1 / -1; width: 100%; box-sizing: border-box; }
+/* «الشاهد الثاني» كان grid بعمودين فكان الشرح بيتحشر في عمود؛ نخليه block عادي */
+details.wr-shahid2, details.wr-shahid2[open] { display: block; }
+details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-sizing: border-box; }
