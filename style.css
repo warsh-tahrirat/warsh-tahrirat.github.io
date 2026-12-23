@@ -2483,3 +2483,66 @@ details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-
   border:1px solid #b9d8cb;border-radius:999px;padding:4px 10px;cursor:pointer;margin-inline-start:auto;margin-inline-end:6px;white-space:nowrap}
 .wr-appbar .wr-toggle-shahid:active{background:#dcefe6}
 .wr-frow-tools{display:none}
+
+/* كارت الفرش على الموبايل: أربع كروت في الشاشة — بس حجم الكلمة وارتفاع الكارت (طلب يوسف ٢٣/١٢) */
+@media (max-width: 480px) {
+  .wr-frow { padding: 6px 8px 5px; border-radius: 10px; }
+  .wr-frow-top { font-size: 10px; margin: 0; }
+  .wr-frow-duo { gap: 5px; margin: 2px 0 2px; }
+  .wr-frow-duo figure { min-height: 60px; padding: 2px 3px; border-radius: 7px; }
+  .wr-frow-duo figcaption { font-size: 9px; margin-bottom: 1px; font-weight: 600; }
+  .wr-frow-duo img, .wr-frow-solo img, .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall {
+    height: 46px; max-height: 46px; min-height: 0; width: auto; max-width: 100%; object-fit: contain;
+  }
+  .wr-rule-badge-wrap { margin: 3px 0 1px; padding: 0 2px; }
+  .wr-rule-badge { font-size: 11px; line-height: 1.4; padding: 1px 8px; }
+  .wr-frow-dets { gap: 4px; margin-top: 1px; }
+  .wr-frow-dets > details > summary { font-size: 10.5px; }
+  .wr-frow-shahid { padding: 3px 5px; margin: 0 0 2px; }
+  .wr-frow .wr-action { font-size: 10.5px; }
+}
+
+/* ضبط نهائي لحجم الكلمة وارتفاع الكارت على الموبايل (آخر القواعد = الأعلى أولوية) */
+@media (max-width: 480px) {
+  .wr-frow img, .wr-frow-duo img, .wr-frow-solo img { height: 46px !important; max-height: 46px !important; min-height: 0 !important; width: auto !important; }
+  .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 54px !important; max-height: 54px !important; }
+  .wr-frow { padding: 5px 8px 4px !important; }
+  .wr-frow-top { font-size: 9.5px !important; line-height: 1.2 !important; margin: 0 !important; }
+  .wr-frow-duo { margin: 1px 0 1px !important; }
+  .wr-frow-duo figure { padding: 1px 3px !important; min-height: 0 !important; }
+  .wr-frow-duo figcaption { font-size: 8.5px !important; margin: 0 0 1px !important; line-height: 1.1 !important; }
+  .wr-rule-badge-wrap { margin: 2px 0 0 !important; padding: 0 2px !important; }
+  .wr-rule-badge { font-size: 10.5px !important; line-height: 1.3 !important; padding: 0 7px !important; }
+  .wr-frow-dets { margin-top: 0 !important; gap: 2px !important; }
+  .wr-frow-dets > details.wr-fdet > summary { font-size: 10px !important; line-height: 1.15 !important; padding: 0 !important; min-height: 0 !important; }
+  .wr-frow-dets > .wr-frow-shahid { padding: 1px 4px !important; margin: 0 !important; }
+  .wr-frow .wr-action { font-size: 10px !important; }
+}
+
+/* خمس كروت في شاشة الموبايل (٣٩٠×٨٤٤) — ضغط إطار الكارت فقط، والكلمة ٤٦px زي ما هي */
+@media (max-width: 480px) {
+  .wr-frow { padding: 3px 7px 3px !important; }
+  .wr-frow-top { font-size: 9px !important; line-height: 1.1 !important; }
+  .wr-frow-duo { margin: 0 !important; }
+  .wr-frow-duo figure { padding: 0 3px !important; }
+  .wr-frow-duo figcaption { font-size: 8px !important; margin: 0 !important; line-height: 1.05 !important; }
+  .wr-rule-badge-wrap { margin: 1px 0 0 !important; }
+  .wr-rule-badge { font-size: 10px !important; line-height: 1.25 !important; padding: 0 6px !important; }
+  .wr-frow-dets { margin: 0 !important; gap: 0 !important; }
+  .wr-frow-dets > .wr-frow-shahid { min-height: 0 !important; padding: 0 2px !important; border-radius: 6px !important; }
+  .wr-frow-shahid .wr-shahid-tag { font-size: 9px !important; padding: 0 4px !important; line-height: 1.15 !important; }
+  .wr-frow-shahid .wr-babsh-sum, .wr-frow-shahid summary { font-size: 9px !important; line-height: 1.1 !important; padding: 0 !important; }
+  .wr-frow-dets > details > summary { font-size: 9px !important; line-height: 1.1 !important; }
+}
+
+/* حجم الكلمة على الموبايل: ٤٢px (والتشكيل الكثيف ٥٠px) — أصغر درجة لسه واضحة على الشاشة */
+@media (max-width: 480px) {
+  .wr-frow img, .wr-frow-duo img, .wr-frow-solo img { height: 42px !important; max-height: 42px !important; min-height: 0 !important; width: auto !important; }
+  .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 50px !important; max-height: 50px !important; }
+}
+
+/* حجم الكلمة على الموبايل: ٣٦px (والتشكيل الكثيف ٤٤px) — اختيار يوسف للمقارنة */
+@media (max-width: 480px) {
+  .wr-frow img, .wr-frow-duo img, .wr-frow-solo img { height: 36px !important; max-height: 36px !important; min-height: 0 !important; width: auto !important; }
+  .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 44px !important; max-height: 44px !important; }
+}
