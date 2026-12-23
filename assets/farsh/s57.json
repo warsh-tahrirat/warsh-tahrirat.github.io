@@ -1,1 +1,512 @@
-{"im":{"57_3.png":"data:image/webp;base64,UklGRtQCAABXRUJQVlA4IMgCAAAwEACdASo2ABkAPm0qkkWkIqGZ+Z1UQAbEtIAJ6k+Rfif1snlL2RyZ/3T8qvyA1CP9P/J/8o85E+U/4r8pfICjpOMGji883/C8pvzZ/zPcE/kP9O/1XXD/bP2PP12BgHIuZyiRd6eFKgL7WeVz1a6netlv8xHEWX0qX8EdHWmmSAFUSyTBImP9BAAA/vyZt81Q1OhYC82++S4DExU+rQF7IsZZhhugSmZh0rgPv2M+AvhusRZQz+LxVISPcyGSXxZp5ajN/uCBE1/OwjWhApbxYNpK3VL2wUyd6XnaF//tshokEdgeey/z9u3/QT86reMc+lQPyQqr/1U6lfe/otNQ2QGmNS/4X0y5nF2kc+EZ8VaHjIweR81uEbpOlI8X+vsDi5Z3CWRZIt/6CTfmM3dxvQUp4trsdY8Yz42nbtvs6iHyTqfy4GWdNE5jIsK/F5r25o9IrdXtj+RFDHNXzRpktJgrdo/+juvV/yTP0feb//NnkGI//mFATi4Zc+P/6Tgxb9wXhLzZ0+82RnYj4iGQgY5R435o8H2Ci951wd9Bv/eOPa18RnIobowGD1+Nj3wI49io32ugWeDGHuSL/3e9x+jNoSWRHPENkPxMjxltUTmXbFlivSuoOTP5/a/a+NbcQCuZqtC6/vICn+Z9iLIJQJTryRWZLlinqJkwRKtRJLgBewHmtcMglSSoHx7/2kF8WPpIWP/fDP1kZZXaLevf5xFyTC+NvwiBZL7vD4jownv+6VX6pgZlc6nnX/NHBSJgI2UQEwEIiqyVkUfVCYNJLu5g0FfeYyVCuhl/OHv7LClUZjh0ypEAH21Xgb2XY9POpv+u3NsCKsvhD9DndAjW1mIpcvCRPr2csaZKDB/Mt+jipOzRwfsQF/VF1RwSdOwSh+bVGt7fMfce+hzY5EW+SSkGZumBuWHH0l+77tIBMPI1hGyjQAAA","57_3h.png":"data:image/webp;base64,UklGRswCAABXRUJQVlA4IMACAACwDwCdASozABgAPm0wk0ckIqGhJA2wgA2JaQATmDoh/RfsdkuXpH5S6KH+vfkBlkfyf+7cYH0Y8x7To/7X0gv8z7ZvZf8u/733Av5H/WP9R61Xq8/bH2GDBTB9pXfGRnEwJZvKcVFuBkGaX4igShP/QwzqvFM0WA/boiDabrD9pfXE8f1KAAD+/dO1/z5xAH+mw4nhd05ABt7xsi3Y+cU9tuqDtMcIqzD7+Y0rRfDaHgg9vdsZ7CW5QAOjuXz8DT/1rjpcixz2ex+deFLhGivQHE8VZ//5gig03UhwDqSXwHtEdpZhjMIvSgAb5fvGAs8vHkf//btaE/MnN30Yv73XrpeqsfiRuXGn8qy6JVpiBeFXNis2qhIBgQj0//mIB06/bEZLW8raS2cFuWEZMdjVdj8HOm0/R6uiudPv+GpBGyksVnLI3//Lq8YZoaGY8yagB3WqGoNFdVoBSTqd8VfSc7LfkoE/vf0RgIkNE0HslY3aL8TVVB8s4nzJczvI7G/vxqrb5W+IpyMetg6tYDsBmVScp4VPNEVKFPsdTKb0zYdfg1y1/QCK9r+aRobN5/iRvIJLvOt5JuBCRJDBv/0d41Xr3YbuzUSk/I/6xwj2Z4QHaXst/8R9y/DyJwGDRlsNm8XvuRWOD0xpj0vfacQ59+OVQuSd8xBPrYTlKwjPzhB9TcVW5YmbeCT/+NPGIOsAelhXoYRWnDv3VEi7Iq3jn1i2iAM8lWSwv9BQQ5XZ7tkXdqLtEoBmBZ+qOdQvCHBax/SuBiU158sUXjg2eSH9C3glot9MDij6GSJEvB6bXV+6uzMVmfS8BwFUn9Ky/5UuMy8RaTA17o9yyLheI8TncWFSjE8CWP//XvWFBaQjTcn/Kv+fZjWyDEIJleoHPv5voHQmAKvO+8pCVvL1h7KH3hIfxzx6DFmQSIVGEAAAAA==","57_4.png":"data:image/webp;base64,UklGRh4DAABXRUJQVlA4IBIDAACwEACdASo7ABsAPm0ojkWkIiEZ/M1UQAbEtIAJ7X+k/iJ0KXsZnEfq/9a/IzRYf3T8gPyqzlz4v/kNIn/y/5Qa+r/a/cB8IGcr8l/u3/T/s/wB/yL+mf6nr9eiT+xDUgbwEg8O9d/hCwy/1WBeFoH+hn9owCztStSwm7AmS2zlX0Okl6MXqNbdW+p7fZIAAP7xpsn+3i57m/Gw+AMzxn0YY7vBrtP/iJnm40pZnnLkmt0kAlepD862qmlKyv5mcHaqYfRcP9E+n6OPUmdSYv9pbrzIRJYnMW8WAdUBd4V5e3DnZycexwK7UkCv+5QbI+FjXlTsTjNsvTrSMCOmytHxfm38uB/+oeSvybcooAgNFr3qVQYl8jPaZCZ+ZvnulqA/6Y+Gf2brU7r6GL/fF6z0jDgTV9HyM6pEnevCbZy5fAqVjy2Uylecepcf+IRV3MjlTYB6BEyx+RcdtB5iooDCfWAhQr3o8C16Y9Kuj5pr4eYl5mNKm8B9yZKTMwnGI/3aRksB8Bszjj2JGNz6AEH83f6T6+Vww+U8oiuE1Q7rffXEHFZe4CmYhwH/5wkjMD52LEt8FsmT8CnZD4yt/ILxoAiTPEN7JCYJSPDUei0U9DsX6S/EWu1NNaW/91mXLbRJhLQD7457ck8uzoVJjxjLpxKY3Q9adrq6uWJ/s36NRtM1TZInzr+V75a9dCoupMw/U9BOt2b3jHdLEoTliwAJI5QsUh9TvH7n69fC2D+NMhIKtUkQ7m/mq5JYMxE8tjdd5YXiyULDDeKhdgm+qtuY4OjX/HLtVdw2wNbp6ZvyZ/F17tX41mjQAzy6DQBJkKCYKsKNKh8RZUUtD/am1OD1rpFHOt/0oF05dHaXfQkwa6IBAp7HH4cLzf3FuBU/zaN+YYJXqCkaf29MXshxMz2qXufU7iF4DP0nW5rFzxiEMz4O9XCdqB3NgF+CrPTGwkqjupL6QES9c1pg6EMFeJUtRDvo1VyHJa1E+DHdwL3SXwHvL8zvcBmvHV0xF1MYGL8aEpYA02Be4uKcoW/mgYoAAAA=","57_4h.png":"data:image/webp;base64,UklGRgYDAABXRUJQVlA4IPoCAACwEgCdASo2ABkAPm00lEikIqGhJAkggA2JaQAT218r/FXq5vC3tD6OP6rqtHuf5MflHqEP6d+UGWm/Jv77/M/2e8s7+M/GbmNv7vxyXc3qQ/3f/jellnU+Zf9v7hX8t/nv+n/OL+8+Af0M/1gRqxs2G8pZJ+kngWg6WSPsIIZxz6Pf5jMA6+nMtK95/msgq23imsQ8szzIWDPNQ82AAAD+SyhWp/LbZM+nuMYmziB+nPw0w/0Au+HYbqEfufxfdyBCkZ0hhAZMBjYtYdA2C7B0lPvBLGufQ1Xm1CVUE9+xxMmO6zHvj3Wrs9R/hgd69VQizB97JGrPQv/iVPinyoa93S1jDe9+5/UAsR89g5KzxN/OEX0n+5dSM4VRSo/w6y5/3XAqY6zpxMCtliCnyzmwMUjHfxrdf6hcbk1oIMxi2YGRG2/dpZb/PzQyVUNsrY5Y1dDmscr7vVhcycBj0O7gGersB8nTPYu7EhETrt+5sarBd5it7DVzfD4vrNT83KjYmH0SVab2iYnCkv2vhe5Dvzsy1qoTb8iycr5LXLc/V/5EHlTBdHVwdVuvHT/0eoXHIP0fu/3UAVGQPpHRdF3VNV/f9XYxw/+FsIAUkBc/LNvg4DIATbUV9bE7VMa61NcWmJwnVdJ1vaAxf9T701Yu7i9ZHAYSFxipvjB9NiWgm4Cy5kH/6k9xTyXfkq+jGtMmbYt85ybKT5XOYJ7M/1oq/wHBQpoWoyt1HKDX6SSIDy45pgvujMZG7TB3cz6PrYFMgF9Mc//SBDjACgYOAiDta/lNCaUfdEa1ZZhWwXGYDNp1TokBgwD3eDHS8rsZtHn7G0JPzeR7fgXIHlCQZ8YP8yyqUt99TKouh1tuNEf/sTLV/Mf6QtZT9lzgGCJ/5ncBsVR0qqVw2J/8yqp6DnJY16QTurPEB2+b9BeZhN/Q84bHvqyuk8jxYl4nV8MO+n2hW0d9r40ekFsqJ9840cl9cevEsyikRHPBZJDMp6XUHP/8+UonLswMAAA=","57_15.png":"data:image/webp;base64,UklGRqQCAABXRUJQVlA4IJgCAABQEACdASo0ABsAPm0yk0ekIyGhKBgMAIANiWkAE5w/B3oOvYfbVe4N+L+WbUG/3r8hvyZzgL5H/ttI4/x3GDTHP7p59H+H5IPyT++/9/3Af4z/Tv9d+bv998AH7K+yMah08v746rgANrvtJ4zWilFVktcrXUgrc37X7Ro2FSphwSA0fdG/v21xohsAAP7/EyBqKs4RniPfrvxdSWv5WbJR9QHVd3v60+mev0oxk82D2mwsp9U0pX2gl+qXwkYlvJW9j3v5mNqmiKf9ub5GvyumOBkgQbZGnL0NBeibfFguhX/U1kUPLglL/sx0daEtJbsSURwPfH+tSz+Ih9h1DXRcLvX5UpUxPW2zNH9NN7yW+y/+yddDj+0+2iD0O58xA8okYacZeYaSsdOTg1MTJ2KsWdy551SpkwCu9Y+iB/O8VP+qAfI5BAkbhC2dqevBrvEs6FkgpEmpyX4tU3Dk8UUedLsVrKI3tw5IFRybeDppyv9LP49Nyou144gZMsiihPhedXwbEb+sD1pDgVqQVsrYHxm6DOIG2CH7osEfvgvHVnC960wna7kWJ/7UJ6NRC+XrEPcQ94DUxcel+Cynxa0wjiimotZMA18Cb4eklS0Jhpyd1tK3UBgqy2XDkI28Sk8TgUC0OMfo/drRyHNwL/F4bS/WHzhjKwIo7PDn0k+RY/xmPJczEmte18h/lP//ewWBxt6PXOs0Rubn558CghSvyj6BDjmiW0ua3xF5T3v7tbm/88R54H3eJ+88lKKxP6QJvw1YjkSKIiUA5Gvdsb7+fr256EB1vFfESsdr46gvIb7cXN6VjI1xbATn+x0hKpE4s19vTgGyneE3i89SlA0XezZQnpNZzpotfO+DRf2Bi1dlN7WAAAAA","57_15h.png":"data:image/webp;base64,UklGRoYCAABXRUJQVlA4IHoCAABwDwCdASowACEAPm0wlEgkIqIhJzgJIIANiWkAE5m5XM9x/Afk5oh/77+POWTfNv893GfFF8cXMP/qH/G9IL/F8mX5H/gP+T7g38i/pn+h6/HoV/ruoVh7vg27K8OV01Nu26GK0rdZHDf1ViDIY910zyeVPaA/+E6IZYzgWa+XHj39ugAA/v9PjxxIoQ/wPY8DSnnQtkP9v+R1b/gbtrMp/zX39rzTVwpZN7OghmGJ6XNnxt9LlL47qJtgsBB//7vLz7v5LA/wvV1SDkEy+DTov3+SfQqzNPrh5V6/9O2VCqJ9vTn7nWvOTkZiOo8qn71PeW0OY4wdSBrS0XjB28ZWIxP/gC3Ez3/VMh5YSNc7/DS/TLG/X/qTDJyY91mpc62vB5kZl7m+lyf+GvV35NcBeYHsw8Io4N9NGtEl+HB7PCjFcbC7VqudQ2PHo9sT8ETyy8PoJx0GoZKGH0MV9osv0R8vQL5pdvi//+vhItcrHSKUDdF30R5Rlni8CUlKJ/ummsa8YLrtAy+R3/LkwxOv+xQ++Wj7Tv4K6M1oMr2fktUZJrrW22GrSv9Ix/r1oXPyT6WSbWxAmk/gSyverSJQOutbDAPe59i7DUPXf99NXjl7jFdx6z/KXHQNZSeo3JqSaMVqIsgCSTj5WqziljXloKRlqPe+K2+L5KjYpEzkUXuDwuMKqrU/lQZ1xTSfp4lvD5LPKZ/IOlHny+nSez10h992b31lUvAN/Pwi7/RKTLAW5vJrIV2LodrIpgkb4qabxLct3fyPEA6/tH2CXw2sGED8V3iGL+Xlquvi9gRWdqo3Fj/knugDJZ24TgCg/wGoV+jgbZOAAAAA","57_16.png":"data:image/webp;base64,UklGRr4CAABXRUJQVlA4ILICAACQEACdASoyACEAPmkskEWkIqGYDAdUQAaEtIAJ7L+gdCD4B9jMmf9d/JvP1Y6v/Ad6z+gcZfxA0bHncfOnm1+hf+v/b/gI/lH9P/2XrAevf9u/ZA/XIO0nxgXPV5p810Wl9e2qUIqDQfIOxf3JdiAhyE9rzR78tpYBjDCjUtr9kfgBaHtOvH2yCZef44AA/v5gxrBC/SZX+TTOEMYYh7J/uvqdsx+vZfc2b3RTetGBHsWMTuvrtIL4edLGYcdLu+VFShtaclajeHy4Dorb2J8Lrn8Q1jKAk0n0z66NCb9Po3ex3xava8iulIKKHfPopyyXppl9uA1n/EZr/UhnHHMPbqTYxaNMa844zYue7zYmkCUVf1io4ZBPf5w2JsP4336xkKgPN9QQcJ0yziwaePNZXZTzsoh0f3ipxzK+67yJpmwsePoO6Kf6k8kKFvw6Eju2rbV/9nZ5Rtv5JSXa7OHH40VhgQokgT7q5sq6YczlqvpdhmUYsf6rwbFiHtZ/R60ZPo2CbtgWihCcWH6ps4JJEobUbNtU1sZ0s7lqvmHqgocUa2WP/V8LbV4VWU1i6T9Y9Y3oPcaC+a35acL7Q5hHsUwVMJ/9J+Cs5Kk0ccor0+bAk8jR2PGiMOOR/ovB/k2/D2XM4uPDI2SrY1voWYZ7rsXis/89+6z7UtyYkny/R4obdTF3gGXlT5F8bj+qPkmOs0OP/4cvyd/6QwI7oO1SlJ1lGT+9S1O0jB7e22r/tkQY4iqDKB/2Bl4Lt22jx+gtZ0+k6qT9/iGZzGPzy+8NX2fpoJfWhM6Td6/Js0J1fAyxf6gPSTGoqSDf2//Mvv9kTXm4jKpYUGjOLzUgBvdammt1Vf/KYENcXqStcXmB5lC3GqaN8kSPVOAYFKuEXEdHxGTQF8PA2b+dCO0IMgiAAAA=","57_16h.png":"data:image/webp;base64,UklGRvYCAABXRUJQVlA4IOoCAADwEACdASoyACMAPm0uk0akIqGhLVZqSIANiWkAE5m6Nvzz7OZQv7B+UnmZ+AO07/aclZ+Y/6/jA7aLjBozvPi/w/J3+V/5b2CP5N/Sv97+bfeR9Gz9oyNSDeU02w7NBNHBYO8hqvGERdZ/L4oN5wYzzNH31VnFhHkYXOndgIrBx1OQHz4t73xgLx+0qHT9WgAA/v6rq4Bf1wzSDkJ5MpFTLVVbz+/sz8jbjQYb23oJcGkV8Xay7D95sXj1d7tBU5GtGv4qZSnEdnrhNCAbRYh48J7T57dXc1yIuzMV9nU5XwCD/GRI0ISgE1gj8tu//A5CkXaf796hdHsf9UlgsV9XLT4xKtF1wN9n5XYHLOqSYW6pueuivcX/XPuX0WcJ37aZ71/ejQlbIIA2H5w3T+eQ/jqf/6ykxW8q/q54amdon0h52b7A6QK3EosNncjPttNFPnZlIMdlyZO/PiV8QVykD+lUASt64CZQ1xoSPPMpVlMyrM4pvjPXHp1FpHLdb4mT88k8vsXHEWyQaRf5FVkWNTeq/Zw6CXHcHxyxah1Rd9EpJt610BWVx4iEdORxdzOJHutvi4Meco9WjlElY8wunqF7fVrnXn9OMai5dUvg0/PPJovk+gLjr0LG/E4gVGZqf4HL8/lXtcJ5miBF0ZxPMcj/8ga+45L7/+pX99bPkXOEyYHiP0eKLwvvgd+I7+If9vNnShsdJuYVtyhFMbEuVSVmKt4t/+XAHu4yVR3CREte8jbBllhhQj0fPwg1gxFE+TTqHObvpD7gDOi9eA0OoIzk8IeaLuqWo1cAxEBkMH7BHmPzMh1xVN0rT67mVHToDWI7/JXp3asBTNTvLr3pITEDDCV8cfMZeqJpFrV4YCq5EZGn5vgtPryDBFrDD81+/hWxRJ5/vm4z/5G6wLvDeoMz0pSi/yvPYahptchpapr6N+3mc8Rf+qeP4Ruc+Z/EnnsWNAfn6t15ArkYctiI95H93UUnQAAAAA==","39_18.png":"data:image/webp;base64,UklGRiQCAABXRUJQVlA4IBgCAADwDQCdASolAB4APm0ukUYkIqGhKqwAgA2JaQATy58z/FXng/XPJvfNvx59QP6r+FfAV/oeSX/PP8p+UdU9/2HpEf53lK/G/7Z/w/cG/UP/X/md3VfRPEYVrhaYTBse03LPYXtkT8v3SOBcdy/QICEy0duCK9NIuUAA/vQJGj39/2QdPMsklg+sdtVvGZTRwbYKcr6GrC2LbURguouXlk/paC2h8beS/haXGt7+hoMdSaEWbXiX+r+yf/8TC5qccegzua5aH5jv8mHKeKAdGASgYQ+CrTmUjS21IAHLObaw65d/xMCwbkwEYsYGIp8zav1YnmySvjQw1UY4tWB03HaG6AgSBfhfv054tXAi93Rp++tmB0123tv8gK5w9KPcv8dvn9CWSXtr0lPqmvtQ4H2ZUI2FVwL1ib/9hzM+Mn877kYVHaePFil1Mz4OjlNYzibNInuB//jqkdIJb2y4nW0B1M11a4d1V/hWWpIUJYTAsAaE6/dwHuCcA/sXQr9AdedXz8QzZ5sYHANMN/BaxDX/7MAI2ewADbX8s++sc2MYjfXsbfvvvuARE2fn5NhnNTZoCtweLsSL1Ek8icrHkBtaxdVHKrzaRc1YWdZQWr1iCA32EOFCfG/LdNVx5uAI/l3ea/fu2lhDF17c40zp7LLD40lnj3mkVfNdEO0dEAcjf//HY9vnLcwS254658sd6Bg6qBp4L+wAAA==","39_18h.png":"data:image/webp;base64,UklGRkYCAABXRUJQVlA4IDoCAAAwDgCdASolABsAPm0skkWkIqGYDVVUQAbEtIAJ41+J/h31bHbb2RycL2H8jvS/+5bc7XQd6f+y/lL/RtYL/xesMf2/zgv8LyZfO//M9wX+R/0T/JfmpxlH66B/gPsOUzZiqjhtyOiJwYHZUrvR0tbNDxiaXpt6wX2hAAD++P5Rs/P4xR68NcokfbeT+oIzhm+rWxWH/7xIdrlihlfh2WDmEy3oYFam4WvX5d5+/4sm4zqFcUXT/+9LuZ8in14+bzUXDLbNkQiqWl1oii9y9NreXEm1n7nNNXqg6d88oXq2bAqurwDA2OsX6YoR42if7buTTmMTAT6h/4CrQgGaOhEz1heVfnb3dlmibPKxEt1gCmXCE7ZvGNqMRTl5fvqgUxRAfLN/8P5x1pIRvzORISezTqiR01nG/87Fi5x0QWYnEGs38CDE/DP/bbPc0fn/V/Vaeu//fGMaZzgPKMtTr+Kt3iAEf+D1XzmCyR6dx266l78DyH9uNke8GheQGoH/CfsNk3VIE2/9JcK10X+Zp0mDEvJc3XYwEKFlISt3538M0X/QhWP+yOHB/rOE5i9u4LQRptXthHB/8gnLawEC48uxy/gNzN+y39kdHnP8czwuC0oQP9n/KNX//xDkH85zS4U2jH2pv/f29xCva3ZVUwgXE3sGLxK7SGP5Utfh6rb08JEGiW+NpaRmXdQGVBF8vHXEOoCW6osR6i8w0dXSLFgMaXxFUKs2f9QgdtKyKG//3DPr4WQ3Px40AAA="},"rows":[{"v":4,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"10_3.png","ih":"10_3h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"اسْتَوَى"},{"v":6,"p":305,"r":"تقليل فتحة الهاء والألف","i":"10_47.png","ih":"11_111h.png","sh":{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"},"w":"النَّهَارِ","shx":[{"n":321,"s1":"وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ","s2":"بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ","src":"حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"},{"n":324,"s1":"بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا","s2":"وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"}]},{"v":8,"p":305,"r":"إبدال الهمزة واواً","i":"57_p305_03.png","ih":"57_p305_03h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"},"_fix":" | صورة ناقصة اتعملت من المطبوع ص305 band 3"},{"v":8,"p":305,"r":"إبدال الهمزة واواً","i":"57_p305_04.png","ih":"57_p305_04h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"},"_fix":" | صورة ناقصة اتعملت من المطبوع ص305 band 4"},{"v":8,"p":305,"r":"إبدال الهمزة واواً","i":"10_92.png","ih":"11_78h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":10,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"57_6.png","ih":"16_48h.png","sh":{"n":316,"s1":"وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا","s2":"تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"},"w":"الْحُسْنَى"},{"v":11,"p":305,"r":"رفع الفاء","i":"57_7.png","ih":"57_7h.png","sh":{"n":516,"s1":"يُضَاعِفَهُ ارْفَعْ فِي الْحَدِيدِ وَهَهُنَا","s2":"سَماَ شُكْرُهُ وَالْعَيْنُ في الْكُلِّ ثُقِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٥١٦"}},{"v":12,"p":305,"r":"وقفاً تقليل فتحة الراء والألف","i":"39_43.png","ih":"39_43h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"تَرَى"},{"v":12,"p":305,"r":"إبدال الهمزة واواً","i":"10_92.png","ih":"10_78h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":12,"p":305,"r":"إبدال الهمزة واواً","i":"33_120.png","ih":"33_120h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":12,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"57_33.png","ih":"57_33h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"يَسْعَى"},{"v":12,"p":305,"r":"تقليل فتحة الراء والألف","i":"57_12.png","ih":"57_12h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"بُشْرَاكُمُ"},{"v":14,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"13_37.png","ih":"2_152h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"بَلَى"},{"v":14,"p":305,"r":"وجهان ١. إبدال الهمزة الثانية ألفاً مشبعة ٢. تسهيل الهمزة الثانية","i":"11_130.png","ih":"57_14h.png","shx":[{"n":206,"s1":"وَالاُخْرَى كَمَدٍّ عِنْدَ وَرْشٍ وَقُنْبُلٍ","s2":"وَقَدْ قِيلَ مَحْضُ المَدِّ عَنْهَا تَبَدَّلَا","src":"حرز الأماني (الشاطبية)، البيت 206"},{"n":183,"s1":"وَتَسْهِيلُ أُخْرَى هَمْزَتَيْنِ بِكِلْمةٍ","s2":"سَمَا وَبِذَاتِ الْفتْحِ خُلْفٌ لِتَجْمُلَا","src":"حرز الأماني (الشاطبية)، البيت 183"}]},{"v":15,"p":305,"r":"إبدال الهمزة واواً","i":"57_p305_15.png","ih":"57_p305_15h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"},"_fix":" | صورة ناقصة اتعملت من المطبوع ص305 band 15"},{"v":15,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"57_p305_16.png","ih":"57_p305_16h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"مَأْوَاكُمُ","_fix":" | صورة ناقصة اتعملت من المطبوع ص305 band 16"},{"v":15,"p":305,"r":"وجهان: ١. الفتح ٢. التقليل","i":"57_17.png","ih":"57_17h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"مَوْلَاكُمْ"},{"v":15,"p":306,"r":"إبدال الهمزة ياءً","i":"11_95.png","ih":"11_95h.png","shx":[{"n":221,"s1":"وَبَارِئِكُمُ بِالْهَمْزِ حَالَ سُكُونِهِ","s2":"وَقَالَ ابْنَ غَلْبُونٍ بِيَاءٍ تَبَدَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٢١ — باب الهمز المفرد"},{"n":222,"s1":"وَوَالاَهُ في بِئْرٍ وَفي بِئْسَ وَرْشُهُمْ","s2":"وَفي الذِّئْبِ وَرْشٌ وَالْكِسَائِي فَأَبْدَلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٢٢ — باب الهمز المفرد"}]},{"v":16,"p":306,"r":"إبدال الهمزة ألفاً","i":"57_19.png","ih":"57_19h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":16,"p":306,"r":"وجهان: تغليظ اللام وترقيقها","i":"57_20.png","ih":"57_20.png","sh":{"n":361,"s1":"وَفي طَالَ خُلْفٌ مَعْ فِصَالاً وَعِنْدَماَ","s2":"يُسَكَّنُ وَقْفاً وَالمُفَخَّمُ فُضِّلَا","src":"حرز الأماني (الشاطبية)، البيت 361"}},{"v":20,"p":306,"r":"وجهان: ١. الفتح ٢. التقليل (الموضعين)","i":"10_62.png","ih":"10_7h.png","sh":{"n":316,"s1":"وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا","s2":"تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"},"w":"الدُّنْيَا"},{"v":20,"p":306,"r":"تقليل فتحة الراء والألف","i":"39_18.png","ih":"39_18h.png","sh":{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"},"w":"فَتَرَاهُ"},{"v":21,"p":306,"r":"إبدال الهمزة واواً","i":"57_23.png","ih":"57_23h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":23,"p":306,"r":"إبدال الهمزة ألفاً","i":"57_24.png","ih":"57_24h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":23,"p":306,"r":"بدل ثم وجهان: ١. الفتح ٢. التقليل","i":"57_25.png","ih":"57_25h.png","w":"آتَاكُمْ","shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"}]},{"v":24,"p":306,"r":"إبدال الهمزة ألفاً","i":"4_46.png","ih":"4_46h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":24,"p":306,"r":"بدون (هُوَ)","i":"57_27.png","ih":"57_27h.png","sh":{"n":1064,"s1":"وَآتَاكُمُ فَاقْصُرْ حَفِيظاً وَقُلْ هُوَ الْ","s2":"غَنِيُّ هُوَ احْذِفْ عَمَّ وَصْلاً مُوَصَّلَا","src":"حرز الأماني (الشاطبية)، البيت ١٠٦٤"}},{"v":26,"p":306,"r":"أسكن الواو وزاد همزة بعدها مع المد","i":"29_11.png","ih":"29_11h.png","shx":[{"n":458,"s1":"وَجَمْعاً وَفَرْداً فِي النَّبِيءِ وَفي النُّبُو","s2":"ءَةِ الْهَمْزَ كُلٌّ غَيْرَ نَافِعٍ ابْدَلاَ","src":"حرز الأماني (الشاطبية)، البيت 458"},{"n":168,"s1":"إِذَا أَلِفٌ أَوْ يَاؤُهَا بَعْدَ كَسْرَةٍ","s2":"أَوِ الْوَاوُ عَنْ ضَمٍّ لَقِي الْهَمْزَ طُوِّلَا","src":"حرز الأماني (الشاطبية)، البيت 168"}]},{"v":27,"p":306,"r":"بدل ثم تقليل فتحة الثاء والألف","i":"57_29.png","ih":"57_29h.png","shx":[{"n":314,"s1":"وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا","s2":"كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا","src":"حرز الأماني (الشاطبية)، البيت 314"}]},{"v":27,"p":306,"r":"وقفاً وجهان: ١. الفتح ٢. التقليل","i":"57_30.png","ih":"57_30h.png","sh":{"n":316,"s1":"وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا","s2":"تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا","src":"حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"},"w":"بِعِيسَى"},{"v":28,"p":306,"r":"إبدال الهمزة واواً","i":"57_31.png","ih":"57_31h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}},{"v":29,"p":306,"r":"إبدال الهمزة ياءً","i":"57_32.png","ih":"57_32h.png","shx":[{"n":221,"s1":"وَبَارِئِكُمُ بِالْهَمْزِ حَالَ سُكُونِهِ","s2":"وَقَالَ ابْنَ غَلْبُونٍ بِيَاءٍ تَبَدَّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٢١ — باب الهمز المفرد"},{"n":222,"s1":"وَوَالاَهُ في بِئْرٍ وَفي بِئْسَ وَرْشُهُمْ","s2":"وَفي الذِّئْبِ وَرْشٌ وَالْكِسَائِي فَأَبْدَلَا","src":"حرز الأماني (الشاطبية)، البيت ٢٢٢ — باب الهمز المفرد"}]},{"v":29,"p":306,"r":"إبدال الهمزة واواً","i":"57_23.png","ih":"57_23h.png","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت 214"}}]}
+{
+ "im": {
+  "57_3.png": "data:image/webp;base64,UklGRtQCAABXRUJQVlA4IMgCAAAwEACdASo2ABkAPm0qkkWkIqGZ+Z1UQAbEtIAJ6k+Rfif1snlL2RyZ/3T8qvyA1CP9P/J/8o85E+U/4r8pfICjpOMGji883/C8pvzZ/zPcE/kP9O/1XXD/bP2PP12BgHIuZyiRd6eFKgL7WeVz1a6netlv8xHEWX0qX8EdHWmmSAFUSyTBImP9BAAA/vyZt81Q1OhYC82++S4DExU+rQF7IsZZhhugSmZh0rgPv2M+AvhusRZQz+LxVISPcyGSXxZp5ajN/uCBE1/OwjWhApbxYNpK3VL2wUyd6XnaF//tshokEdgeey/z9u3/QT86reMc+lQPyQqr/1U6lfe/otNQ2QGmNS/4X0y5nF2kc+EZ8VaHjIweR81uEbpOlI8X+vsDi5Z3CWRZIt/6CTfmM3dxvQUp4trsdY8Yz42nbtvs6iHyTqfy4GWdNE5jIsK/F5r25o9IrdXtj+RFDHNXzRpktJgrdo/+juvV/yTP0feb//NnkGI//mFATi4Zc+P/6Tgxb9wXhLzZ0+82RnYj4iGQgY5R435o8H2Ci951wd9Bv/eOPa18RnIobowGD1+Nj3wI49io32ugWeDGHuSL/3e9x+jNoSWRHPENkPxMjxltUTmXbFlivSuoOTP5/a/a+NbcQCuZqtC6/vICn+Z9iLIJQJTryRWZLlinqJkwRKtRJLgBewHmtcMglSSoHx7/2kF8WPpIWP/fDP1kZZXaLevf5xFyTC+NvwiBZL7vD4jownv+6VX6pgZlc6nnX/NHBSJgI2UQEwEIiqyVkUfVCYNJLu5g0FfeYyVCuhl/OHv7LClUZjh0ypEAH21Xgb2XY9POpv+u3NsCKsvhD9DndAjW1mIpcvCRPr2csaZKDB/Mt+jipOzRwfsQF/VF1RwSdOwSh+bVGt7fMfce+hzY5EW+SSkGZumBuWHH0l+77tIBMPI1hGyjQAAA",
+  "57_3h.png": "data:image/webp;base64,UklGRswCAABXRUJQVlA4IMACAACwDwCdASozABgAPm0wk0ckIqGhJA2wgA2JaQATmDoh/RfsdkuXpH5S6KH+vfkBlkfyf+7cYH0Y8x7To/7X0gv8z7ZvZf8u/733Av5H/WP9R61Xq8/bH2GDBTB9pXfGRnEwJZvKcVFuBkGaX4igShP/QwzqvFM0WA/boiDabrD9pfXE8f1KAAD+/dO1/z5xAH+mw4nhd05ABt7xsi3Y+cU9tuqDtMcIqzD7+Y0rRfDaHgg9vdsZ7CW5QAOjuXz8DT/1rjpcixz2ex+deFLhGivQHE8VZ//5gig03UhwDqSXwHtEdpZhjMIvSgAb5fvGAs8vHkf//btaE/MnN30Yv73XrpeqsfiRuXGn8qy6JVpiBeFXNis2qhIBgQj0//mIB06/bEZLW8raS2cFuWEZMdjVdj8HOm0/R6uiudPv+GpBGyksVnLI3//Lq8YZoaGY8yagB3WqGoNFdVoBSTqd8VfSc7LfkoE/vf0RgIkNE0HslY3aL8TVVB8s4nzJczvI7G/vxqrb5W+IpyMetg6tYDsBmVScp4VPNEVKFPsdTKb0zYdfg1y1/QCK9r+aRobN5/iRvIJLvOt5JuBCRJDBv/0d41Xr3YbuzUSk/I/6xwj2Z4QHaXst/8R9y/DyJwGDRlsNm8XvuRWOD0xpj0vfacQ59+OVQuSd8xBPrYTlKwjPzhB9TcVW5YmbeCT/+NPGIOsAelhXoYRWnDv3VEi7Iq3jn1i2iAM8lWSwv9BQQ5XZ7tkXdqLtEoBmBZ+qOdQvCHBax/SuBiU158sUXjg2eSH9C3glot9MDij6GSJEvB6bXV+6uzMVmfS8BwFUn9Ky/5UuMy8RaTA17o9yyLheI8TncWFSjE8CWP//XvWFBaQjTcn/Kv+fZjWyDEIJleoHPv5voHQmAKvO+8pCVvL1h7KH3hIfxzx6DFmQSIVGEAAAAA==",
+  "57_4.png": "data:image/webp;base64,UklGRh4DAABXRUJQVlA4IBIDAACwEACdASo7ABsAPm0ojkWkIiEZ/M1UQAbEtIAJ7X+k/iJ0KXsZnEfq/9a/IzRYf3T8gPyqzlz4v/kNIn/y/5Qa+r/a/cB8IGcr8l/u3/T/s/wB/yL+mf6nr9eiT+xDUgbwEg8O9d/hCwy/1WBeFoH+hn9owCztStSwm7AmS2zlX0Okl6MXqNbdW+p7fZIAAP7xpsn+3i57m/Gw+AMzxn0YY7vBrtP/iJnm40pZnnLkmt0kAlepD862qmlKyv5mcHaqYfRcP9E+n6OPUmdSYv9pbrzIRJYnMW8WAdUBd4V5e3DnZycexwK7UkCv+5QbI+FjXlTsTjNsvTrSMCOmytHxfm38uB/+oeSvybcooAgNFr3qVQYl8jPaZCZ+ZvnulqA/6Y+Gf2brU7r6GL/fF6z0jDgTV9HyM6pEnevCbZy5fAqVjy2Uylecepcf+IRV3MjlTYB6BEyx+RcdtB5iooDCfWAhQr3o8C16Y9Kuj5pr4eYl5mNKm8B9yZKTMwnGI/3aRksB8Bszjj2JGNz6AEH83f6T6+Vww+U8oiuE1Q7rffXEHFZe4CmYhwH/5wkjMD52LEt8FsmT8CnZD4yt/ILxoAiTPEN7JCYJSPDUei0U9DsX6S/EWu1NNaW/91mXLbRJhLQD7457ck8uzoVJjxjLpxKY3Q9adrq6uWJ/s36NRtM1TZInzr+V75a9dCoupMw/U9BOt2b3jHdLEoTliwAJI5QsUh9TvH7n69fC2D+NMhIKtUkQ7m/mq5JYMxE8tjdd5YXiyULDDeKhdgm+qtuY4OjX/HLtVdw2wNbp6ZvyZ/F17tX41mjQAzy6DQBJkKCYKsKNKh8RZUUtD/am1OD1rpFHOt/0oF05dHaXfQkwa6IBAp7HH4cLzf3FuBU/zaN+YYJXqCkaf29MXshxMz2qXufU7iF4DP0nW5rFzxiEMz4O9XCdqB3NgF+CrPTGwkqjupL6QES9c1pg6EMFeJUtRDvo1VyHJa1E+DHdwL3SXwHvL8zvcBmvHV0xF1MYGL8aEpYA02Be4uKcoW/mgYoAAAA=",
+  "57_4h.png": "data:image/webp;base64,UklGRgYDAABXRUJQVlA4IPoCAACwEgCdASo2ABkAPm00lEikIqGhJAkggA2JaQAT218r/FXq5vC3tD6OP6rqtHuf5MflHqEP6d+UGWm/Jv77/M/2e8s7+M/GbmNv7vxyXc3qQ/3f/jellnU+Zf9v7hX8t/nv+n/OL+8+Af0M/1gRqxs2G8pZJ+kngWg6WSPsIIZxz6Pf5jMA6+nMtK95/msgq23imsQ8szzIWDPNQ82AAAD+SyhWp/LbZM+nuMYmziB+nPw0w/0Au+HYbqEfufxfdyBCkZ0hhAZMBjYtYdA2C7B0lPvBLGufQ1Xm1CVUE9+xxMmO6zHvj3Wrs9R/hgd69VQizB97JGrPQv/iVPinyoa93S1jDe9+5/UAsR89g5KzxN/OEX0n+5dSM4VRSo/w6y5/3XAqY6zpxMCtliCnyzmwMUjHfxrdf6hcbk1oIMxi2YGRG2/dpZb/PzQyVUNsrY5Y1dDmscr7vVhcycBj0O7gGersB8nTPYu7EhETrt+5sarBd5it7DVzfD4vrNT83KjYmH0SVab2iYnCkv2vhe5Dvzsy1qoTb8iycr5LXLc/V/5EHlTBdHVwdVuvHT/0eoXHIP0fu/3UAVGQPpHRdF3VNV/f9XYxw/+FsIAUkBc/LNvg4DIATbUV9bE7VMa61NcWmJwnVdJ1vaAxf9T701Yu7i9ZHAYSFxipvjB9NiWgm4Cy5kH/6k9xTyXfkq+jGtMmbYt85ybKT5XOYJ7M/1oq/wHBQpoWoyt1HKDX6SSIDy45pgvujMZG7TB3cz6PrYFMgF9Mc//SBDjACgYOAiDta/lNCaUfdEa1ZZhWwXGYDNp1TokBgwD3eDHS8rsZtHn7G0JPzeR7fgXIHlCQZ8YP8yyqUt99TKouh1tuNEf/sTLV/Mf6QtZT9lzgGCJ/5ncBsVR0qqVw2J/8yqp6DnJY16QTurPEB2+b9BeZhN/Q84bHvqyuk8jxYl4nV8MO+n2hW0d9r40ekFsqJ9840cl9cevEsyikRHPBZJDMp6XUHP/8+UonLswMAAA=",
+  "57_15.png": "data:image/webp;base64,UklGRqQCAABXRUJQVlA4IJgCAABQEACdASo0ABsAPm0yk0ekIyGhKBgMAIANiWkAE5w/B3oOvYfbVe4N+L+WbUG/3r8hvyZzgL5H/ttI4/x3GDTHP7p59H+H5IPyT++/9/3Af4z/Tv9d+bv998AH7K+yMah08v746rgANrvtJ4zWilFVktcrXUgrc37X7Ro2FSphwSA0fdG/v21xohsAAP7/EyBqKs4RniPfrvxdSWv5WbJR9QHVd3v60+mev0oxk82D2mwsp9U0pX2gl+qXwkYlvJW9j3v5mNqmiKf9ub5GvyumOBkgQbZGnL0NBeibfFguhX/U1kUPLglL/sx0daEtJbsSURwPfH+tSz+Ih9h1DXRcLvX5UpUxPW2zNH9NN7yW+y/+yddDj+0+2iD0O58xA8okYacZeYaSsdOTg1MTJ2KsWdy551SpkwCu9Y+iB/O8VP+qAfI5BAkbhC2dqevBrvEs6FkgpEmpyX4tU3Dk8UUedLsVrKI3tw5IFRybeDppyv9LP49Nyou144gZMsiihPhedXwbEb+sD1pDgVqQVsrYHxm6DOIG2CH7osEfvgvHVnC960wna7kWJ/7UJ6NRC+XrEPcQ94DUxcel+Cynxa0wjiimotZMA18Cb4eklS0Jhpyd1tK3UBgqy2XDkI28Sk8TgUC0OMfo/drRyHNwL/F4bS/WHzhjKwIo7PDn0k+RY/xmPJczEmte18h/lP//ewWBxt6PXOs0Rubn558CghSvyj6BDjmiW0ua3xF5T3v7tbm/88R54H3eJ+88lKKxP6QJvw1YjkSKIiUA5Gvdsb7+fr256EB1vFfESsdr46gvIb7cXN6VjI1xbATn+x0hKpE4s19vTgGyneE3i89SlA0XezZQnpNZzpotfO+DRf2Bi1dlN7WAAAAA",
+  "57_15h.png": "data:image/webp;base64,UklGRoYCAABXRUJQVlA4IHoCAABwDwCdASowACEAPm0wlEgkIqIhJzgJIIANiWkAE5m5XM9x/Afk5oh/77+POWTfNv893GfFF8cXMP/qH/G9IL/F8mX5H/gP+T7g38i/pn+h6/HoV/ruoVh7vg27K8OV01Nu26GK0rdZHDf1ViDIY910zyeVPaA/+E6IZYzgWa+XHj39ugAA/v9PjxxIoQ/wPY8DSnnQtkP9v+R1b/gbtrMp/zX39rzTVwpZN7OghmGJ6XNnxt9LlL47qJtgsBB//7vLz7v5LA/wvV1SDkEy+DTov3+SfQqzNPrh5V6/9O2VCqJ9vTn7nWvOTkZiOo8qn71PeW0OY4wdSBrS0XjB28ZWIxP/gC3Ez3/VMh5YSNc7/DS/TLG/X/qTDJyY91mpc62vB5kZl7m+lyf+GvV35NcBeYHsw8Io4N9NGtEl+HB7PCjFcbC7VqudQ2PHo9sT8ETyy8PoJx0GoZKGH0MV9osv0R8vQL5pdvi//+vhItcrHSKUDdF30R5Rlni8CUlKJ/ummsa8YLrtAy+R3/LkwxOv+xQ++Wj7Tv4K6M1oMr2fktUZJrrW22GrSv9Ix/r1oXPyT6WSbWxAmk/gSyverSJQOutbDAPe59i7DUPXf99NXjl7jFdx6z/KXHQNZSeo3JqSaMVqIsgCSTj5WqziljXloKRlqPe+K2+L5KjYpEzkUXuDwuMKqrU/lQZ1xTSfp4lvD5LPKZ/IOlHny+nSez10h992b31lUvAN/Pwi7/RKTLAW5vJrIV2LodrIpgkb4qabxLct3fyPEA6/tH2CXw2sGED8V3iGL+Xlquvi9gRWdqo3Fj/knugDJZ24TgCg/wGoV+jgbZOAAAAA",
+  "57_16.png": "data:image/webp;base64,UklGRr4CAABXRUJQVlA4ILICAACQEACdASoyACEAPmkskEWkIqGYDAdUQAaEtIAJ7L+gdCD4B9jMmf9d/JvP1Y6v/Ad6z+gcZfxA0bHncfOnm1+hf+v/b/gI/lH9P/2XrAevf9u/ZA/XIO0nxgXPV5p810Wl9e2qUIqDQfIOxf3JdiAhyE9rzR78tpYBjDCjUtr9kfgBaHtOvH2yCZef44AA/v5gxrBC/SZX+TTOEMYYh7J/uvqdsx+vZfc2b3RTetGBHsWMTuvrtIL4edLGYcdLu+VFShtaclajeHy4Dorb2J8Lrn8Q1jKAk0n0z66NCb9Po3ex3xava8iulIKKHfPopyyXppl9uA1n/EZr/UhnHHMPbqTYxaNMa844zYue7zYmkCUVf1io4ZBPf5w2JsP4336xkKgPN9QQcJ0yziwaePNZXZTzsoh0f3ipxzK+67yJpmwsePoO6Kf6k8kKFvw6Eju2rbV/9nZ5Rtv5JSXa7OHH40VhgQokgT7q5sq6YczlqvpdhmUYsf6rwbFiHtZ/R60ZPo2CbtgWihCcWH6ps4JJEobUbNtU1sZ0s7lqvmHqgocUa2WP/V8LbV4VWU1i6T9Y9Y3oPcaC+a35acL7Q5hHsUwVMJ/9J+Cs5Kk0ccor0+bAk8jR2PGiMOOR/ovB/k2/D2XM4uPDI2SrY1voWYZ7rsXis/89+6z7UtyYkny/R4obdTF3gGXlT5F8bj+qPkmOs0OP/4cvyd/6QwI7oO1SlJ1lGT+9S1O0jB7e22r/tkQY4iqDKB/2Bl4Lt22jx+gtZ0+k6qT9/iGZzGPzy+8NX2fpoJfWhM6Td6/Js0J1fAyxf6gPSTGoqSDf2//Mvv9kTXm4jKpYUGjOLzUgBvdammt1Vf/KYENcXqStcXmB5lC3GqaN8kSPVOAYFKuEXEdHxGTQF8PA2b+dCO0IMgiAAAA=",
+  "57_16h.png": "data:image/webp;base64,UklGRvYCAABXRUJQVlA4IOoCAADwEACdASoyACMAPm0uk0akIqGhLVZqSIANiWkAE5m6Nvzz7OZQv7B+UnmZ+AO07/aclZ+Y/6/jA7aLjBozvPi/w/J3+V/5b2CP5N/Sv97+bfeR9Gz9oyNSDeU02w7NBNHBYO8hqvGERdZ/L4oN5wYzzNH31VnFhHkYXOndgIrBx1OQHz4t73xgLx+0qHT9WgAA/v6rq4Bf1wzSDkJ5MpFTLVVbz+/sz8jbjQYb23oJcGkV8Xay7D95sXj1d7tBU5GtGv4qZSnEdnrhNCAbRYh48J7T57dXc1yIuzMV9nU5XwCD/GRI0ISgE1gj8tu//A5CkXaf796hdHsf9UlgsV9XLT4xKtF1wN9n5XYHLOqSYW6pueuivcX/XPuX0WcJ37aZ71/ejQlbIIA2H5w3T+eQ/jqf/6ykxW8q/q54amdon0h52b7A6QK3EosNncjPttNFPnZlIMdlyZO/PiV8QVykD+lUASt64CZQ1xoSPPMpVlMyrM4pvjPXHp1FpHLdb4mT88k8vsXHEWyQaRf5FVkWNTeq/Zw6CXHcHxyxah1Rd9EpJt610BWVx4iEdORxdzOJHutvi4Meco9WjlElY8wunqF7fVrnXn9OMai5dUvg0/PPJovk+gLjr0LG/E4gVGZqf4HL8/lXtcJ5miBF0ZxPMcj/8ga+45L7/+pX99bPkXOEyYHiP0eKLwvvgd+I7+If9vNnShsdJuYVtyhFMbEuVSVmKt4t/+XAHu4yVR3CREte8jbBllhhQj0fPwg1gxFE+TTqHObvpD7gDOi9eA0OoIzk8IeaLuqWo1cAxEBkMH7BHmPzMh1xVN0rT67mVHToDWI7/JXp3asBTNTvLr3pITEDDCV8cfMZeqJpFrV4YCq5EZGn5vgtPryDBFrDD81+/hWxRJ5/vm4z/5G6wLvDeoMz0pSi/yvPYahptchpapr6N+3mc8Rf+qeP4Ruc+Z/EnnsWNAfn6t15ArkYctiI95H93UUnQAAAAA==",
+  "39_18.png": "data:image/webp;base64,UklGRiQCAABXRUJQVlA4IBgCAADwDQCdASolAB4APm0ukUYkIqGhKqwAgA2JaQATy58z/FXng/XPJvfNvx59QP6r+FfAV/oeSX/PP8p+UdU9/2HpEf53lK/G/7Z/w/cG/UP/X/md3VfRPEYVrhaYTBse03LPYXtkT8v3SOBcdy/QICEy0duCK9NIuUAA/vQJGj39/2QdPMsklg+sdtVvGZTRwbYKcr6GrC2LbURguouXlk/paC2h8beS/haXGt7+hoMdSaEWbXiX+r+yf/8TC5qccegzua5aH5jv8mHKeKAdGASgYQ+CrTmUjS21IAHLObaw65d/xMCwbkwEYsYGIp8zav1YnmySvjQw1UY4tWB03HaG6AgSBfhfv054tXAi93Rp++tmB0123tv8gK5w9KPcv8dvn9CWSXtr0lPqmvtQ4H2ZUI2FVwL1ib/9hzM+Mn877kYVHaePFil1Mz4OjlNYzibNInuB//jqkdIJb2y4nW0B1M11a4d1V/hWWpIUJYTAsAaE6/dwHuCcA/sXQr9AdedXz8QzZ5sYHANMN/BaxDX/7MAI2ewADbX8s++sc2MYjfXsbfvvvuARE2fn5NhnNTZoCtweLsSL1Ek8icrHkBtaxdVHKrzaRc1YWdZQWr1iCA32EOFCfG/LdNVx5uAI/l3ea/fu2lhDF17c40zp7LLD40lnj3mkVfNdEO0dEAcjf//HY9vnLcwS254658sd6Bg6qBp4L+wAAA==",
+  "39_18h.png": "data:image/webp;base64,UklGRkYCAABXRUJQVlA4IDoCAAAwDgCdASolABsAPm0skkWkIqGYDVVUQAbEtIAJ41+J/h31bHbb2RycL2H8jvS/+5bc7XQd6f+y/lL/RtYL/xesMf2/zgv8LyZfO//M9wX+R/0T/JfmpxlH66B/gPsOUzZiqjhtyOiJwYHZUrvR0tbNDxiaXpt6wX2hAAD++P5Rs/P4xR68NcokfbeT+oIzhm+rWxWH/7xIdrlihlfh2WDmEy3oYFam4WvX5d5+/4sm4zqFcUXT/+9LuZ8in14+bzUXDLbNkQiqWl1oii9y9NreXEm1n7nNNXqg6d88oXq2bAqurwDA2OsX6YoR42if7buTTmMTAT6h/4CrQgGaOhEz1heVfnb3dlmibPKxEt1gCmXCE7ZvGNqMRTl5fvqgUxRAfLN/8P5x1pIRvzORISezTqiR01nG/87Fi5x0QWYnEGs38CDE/DP/bbPc0fn/V/Vaeu//fGMaZzgPKMtTr+Kt3iAEf+D1XzmCyR6dx266l78DyH9uNke8GheQGoH/CfsNk3VIE2/9JcK10X+Zp0mDEvJc3XYwEKFlISt3538M0X/QhWP+yOHB/rOE5i9u4LQRptXthHB/8gnLawEC48uxy/gNzN+y39kdHnP8czwuC0oQP9n/KNX//xDkH85zS4U2jH2pv/f29xCva3ZVUwgXE3sGLxK7SGP5Utfh6rb08JEGiW+NpaRmXdQGVBF8vHXEOoCW6osR6i8w0dXSLFgMaXxFUKs2f9QgdtKyKG//3DPr4WQ3Px40AAA="
+ },
+ "rows": [
+  {
+   "v": 4,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "10_3.png",
+   "ih": "10_3h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "اسْتَوَى"
+  },
+  {
+   "v": 6,
+   "p": 305,
+   "r": "تقليل فتحة الهاء والألف",
+   "i": "10_47.png",
+   "ih": "11_111h.png",
+   "sh": {
+    "n": 324,
+    "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+    "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+   },
+   "w": "النَّهَارِ",
+   "shx": [
+    {
+     "n": 321,
+     "s1": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ",
+     "s2": "بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢١ — باب الفتح والإمالة. نور النافع ص٧٦ يذكره شاهدًا للباب: «وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ✽ بِكَسْرٍ أَمِلْ»"
+    },
+    {
+     "n": 324,
+     "s1": "بَدَارِ وَجَبَّارِينَ وَالْجَارِ تَمَّمُوا",
+     "s2": "وَوَرْشٌ جَمِيعَ الْبَابِ كَانَ مُقَلِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٣٢٤ — من «الكلمات التي يصح فيها تقليل ورش والأوجه الجائزة والمستثنيات»: الألف قبل راء متطرفة مكسورة (نور النافع ص٧٦)"
+    }
+   ]
+  },
+  {
+   "v": 8,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_p305_03.png",
+   "ih": "57_p305_03h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   },
+   "_fix": " | صورة ناقصة اتعملت من المطبوع ص305 band 3"
+  },
+  {
+   "v": 8,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_p305_04.png",
+   "ih": "57_p305_04h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   },
+   "_fix": " | صورة ناقصة اتعملت من المطبوع ص305 band 4"
+  },
+  {
+   "v": 8,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "10_92.png",
+   "ih": "11_78h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 10,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_6.png",
+   "ih": "16_48h.png",
+   "sh": {
+    "n": 316,
+    "s1": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا",
+    "s2": "تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"
+   },
+   "w": "الْحُسْنَى"
+  },
+  {
+   "v": 11,
+   "p": 305,
+   "r": "رفع الفاء",
+   "i": "57_7.png",
+   "ih": "57_7h.png",
+   "sh": {
+    "n": 516,
+    "s1": "يُضَاعِفَهُ ارْفَعْ فِي الْحَدِيدِ وَهَهُنَا",
+    "s2": "سَماَ شُكْرُهُ وَالْعَيْنُ في الْكُلِّ ثُقِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٥١٦"
+   }
+  },
+  {
+   "v": 12,
+   "p": 305,
+   "r": "وقفاً تقليل فتحة الراء والألف",
+   "i": "39_43.png",
+   "ih": "39_43h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "تَرَى"
+  },
+  {
+   "v": 12,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "10_92.png",
+   "ih": "10_78h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 12,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "33_120.png",
+   "ih": "33_120h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 12,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_33.png",
+   "ih": "57_33h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "يَسْعَى"
+  },
+  {
+   "v": 12,
+   "p": 305,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "57_12.png",
+   "ih": "57_12h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "بُشْرَاكُمُ"
+  },
+  {
+   "v": 14,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_p305b13.png",
+   "ih": "57_p305b13h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "بَلَى"
+  },
+  {
+   "v": 14,
+   "p": 305,
+   "r": "وجهان ١. إبدال الهمزة الثانية ألفاً مشبعة ٢. تسهيل الهمزة الثانية",
+   "i": "11_130.png",
+   "ih": "57_14h.png",
+   "shx": [
+    {
+     "n": 206,
+     "s1": "وَالاُخْرَى كَمَدٍّ عِنْدَ وَرْشٍ وَقُنْبُلٍ",
+     "s2": "وَقَدْ قِيلَ مَحْضُ المَدِّ عَنْهَا تَبَدَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 206"
+    },
+    {
+     "n": 183,
+     "s1": "وَتَسْهِيلُ أُخْرَى هَمْزَتَيْنِ بِكِلْمةٍ",
+     "s2": "سَمَا وَبِذَاتِ الْفتْحِ خُلْفٌ لِتَجْمُلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 183"
+    }
+   ]
+  },
+  {
+   "v": 15,
+   "p": 305,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_p305_15.png",
+   "ih": "57_p305_15h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   },
+   "_fix": " | صورة ناقصة اتعملت من المطبوع ص305 band 15"
+  },
+  {
+   "v": 15,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_p305_16.png",
+   "ih": "57_p305_16h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "مَأْوَاكُمُ",
+   "_fix": " | صورة ناقصة اتعملت من المطبوع ص305 band 16"
+  },
+  {
+   "v": 15,
+   "p": 305,
+   "r": "وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_17.png",
+   "ih": "57_17h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "مَوْلَاكُمْ"
+  },
+  {
+   "v": 15,
+   "p": 306,
+   "r": "إبدال الهمزة ياءً",
+   "i": "11_95.png",
+   "ih": "11_95h.png",
+   "shx": [
+    {
+     "n": 221,
+     "s1": "وَبَارِئِكُمُ بِالْهَمْزِ حَالَ سُكُونِهِ",
+     "s2": "وَقَالَ ابْنَ غَلْبُونٍ بِيَاءٍ تَبَدَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٢١ — باب الهمز المفرد"
+    },
+    {
+     "n": 222,
+     "s1": "وَوَالاَهُ في بِئْرٍ وَفي بِئْسَ وَرْشُهُمْ",
+     "s2": "وَفي الذِّئْبِ وَرْشٌ وَالْكِسَائِي فَأَبْدَلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٢٢ — باب الهمز المفرد"
+    }
+   ]
+  },
+  {
+   "v": 16,
+   "p": 306,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "57_19.png",
+   "ih": "57_19h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 16,
+   "p": 306,
+   "r": "وجهان: تغليظ اللام وترقيقها",
+   "i": "57_20.png",
+   "ih": "57_20.png",
+   "sh": {
+    "n": 361,
+    "s1": "وَفي طَالَ خُلْفٌ مَعْ فِصَالاً وَعِنْدَماَ",
+    "s2": "يُسَكَّنُ وَقْفاً وَالمُفَخَّمُ فُضِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 361"
+   }
+  },
+  {
+   "v": 20,
+   "p": 306,
+   "r": "وجهان: ١. الفتح ٢. التقليل (الموضعين)",
+   "i": "10_62.png",
+   "ih": "10_7h.png",
+   "sh": {
+    "n": 316,
+    "s1": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا",
+    "s2": "تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"
+   },
+   "w": "الدُّنْيَا"
+  },
+  {
+   "v": 20,
+   "p": 306,
+   "r": "تقليل فتحة الراء والألف",
+   "i": "39_18.png",
+   "ih": "39_18h.png",
+   "sh": {
+    "n": 314,
+    "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+    "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٤ — باب الفتح والإمالة (ذوات الياء وأرا)"
+   },
+   "w": "فَتَرَاهُ"
+  },
+  {
+   "v": 21,
+   "p": 306,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_23.png",
+   "ih": "57_23h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 23,
+   "p": 306,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "57_24.png",
+   "ih": "57_24h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 23,
+   "p": 306,
+   "r": "بدل ثم وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_25.png",
+   "ih": "57_25h.png",
+   "w": "آتَاكُمْ",
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    }
+   ]
+  },
+  {
+   "v": 24,
+   "p": 306,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "4_46.png",
+   "ih": "4_46h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 24,
+   "p": 306,
+   "r": "بدون (هُوَ)",
+   "i": "57_27.png",
+   "ih": "57_27h.png",
+   "sh": {
+    "n": 1064,
+    "s1": "وَآتَاكُمُ فَاقْصُرْ حَفِيظاً وَقُلْ هُوَ الْ",
+    "s2": "غَنِيُّ هُوَ احْذِفْ عَمَّ وَصْلاً مُوَصَّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ١٠٦٤"
+   }
+  },
+  {
+   "v": 26,
+   "p": 306,
+   "r": "أسكن الواو وزاد همزة بعدها مع المد",
+   "i": "29_11.png",
+   "ih": "29_11h.png",
+   "shx": [
+    {
+     "n": 458,
+     "s1": "وَجَمْعاً وَفَرْداً فِي النَّبِيءِ وَفي النُّبُو",
+     "s2": "ءَةِ الْهَمْزَ كُلٌّ غَيْرَ نَافِعٍ ابْدَلاَ",
+     "src": "حرز الأماني (الشاطبية)، البيت 458"
+    },
+    {
+     "n": 168,
+     "s1": "إِذَا أَلِفٌ أَوْ يَاؤُهَا بَعْدَ كَسْرَةٍ",
+     "s2": "أَوِ الْوَاوُ عَنْ ضَمٍّ لَقِي الْهَمْزَ طُوِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 168"
+    }
+   ]
+  },
+  {
+   "v": 27,
+   "p": 306,
+   "r": "بدل ثم تقليل فتحة الثاء والألف",
+   "i": "57_29.png",
+   "ih": "57_29h.png",
+   "shx": [
+    {
+     "n": 314,
+     "s1": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا",
+     "s2": "كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت 314"
+    }
+   ]
+  },
+  {
+   "v": 27,
+   "p": 306,
+   "r": "وقفاً وجهان: ١. الفتح ٢. التقليل",
+   "i": "57_30.png",
+   "ih": "57_30h.png",
+   "sh": {
+    "n": 316,
+    "s1": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا",
+    "s2": "تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٣١٦ — باب الفتح والإمالة — مسمّاة في بيت ٣١٦ (فعلى) — الوافي ص١٤٩"
+   },
+   "w": "بِعِيسَى"
+  },
+  {
+   "v": 28,
+   "p": 306,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_31.png",
+   "ih": "57_31h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  },
+  {
+   "v": 29,
+   "p": 306,
+   "r": "إبدال الهمزة ياءً",
+   "i": "57_32.png",
+   "ih": "57_32h.png",
+   "shx": [
+    {
+     "n": 221,
+     "s1": "وَبَارِئِكُمُ بِالْهَمْزِ حَالَ سُكُونِهِ",
+     "s2": "وَقَالَ ابْنَ غَلْبُونٍ بِيَاءٍ تَبَدَّلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٢١ — باب الهمز المفرد"
+    },
+    {
+     "n": 222,
+     "s1": "وَوَالاَهُ في بِئْرٍ وَفي بِئْسَ وَرْشُهُمْ",
+     "s2": "وَفي الذِّئْبِ وَرْشٌ وَالْكِسَائِي فَأَبْدَلَا",
+     "src": "حرز الأماني (الشاطبية)، البيت ٢٢٢ — باب الهمز المفرد"
+    }
+   ]
+  },
+  {
+   "v": 29,
+   "p": 306,
+   "r": "إبدال الهمزة واواً",
+   "i": "57_23.png",
+   "ih": "57_23h.png",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت 214"
+   }
+  }
+ ]
+}
