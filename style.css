@@ -2640,3 +2640,14 @@ html[data-theme='dark'] .wr-frow img, html[data-theme='darkwarm'] .wr-frow img, 
 .wr-theme-sw { position: relative; width: 18px; height: 18px; border-radius: 6px; border: 1px solid; display: inline-block; flex: 0 0 auto; }
 .wr-theme-sw i { position: absolute; inset: 4px; border-radius: 3px; border: 1px solid; display: block; }
 .wr-theme-chip.is-on { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal-soft); font-weight: 800; }
+
+/* فراغ بين عناصر الكارت (طلب يوسف ٢٣/١٢): الشعار والكلمة وسطر الشاهد والبيان ما يبقوش كتلة واحدة */
+@media (max-width: 480px) {
+  .wr-frow { padding: 6px 8px 6px !important; }
+  .wr-frow-top { margin-bottom: 2px !important; }
+  .wr-frow-duo { margin: 1px 0 2px !important; }
+  .wr-rule-badge-wrap { margin: 3px 0 1px !important; padding: 0 2px !important; }
+  .wr-frow-dets { gap: 3px !important; margin-top: 2px !important; }
+  .wr-frow-dets > .wr-frow-shahid { padding: 2px 4px !important; }
+  .wr-frow-dets > details.wr-fdet > summary { padding: 1px 0 !important; }
+}
