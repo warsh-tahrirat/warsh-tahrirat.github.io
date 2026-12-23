@@ -2574,3 +2574,69 @@ details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-
 
 /* الكارت اللي البحث وقف عنده برقم الآية */
 .wr-frow-hit { outline: 2px solid var(--teal); outline-offset: 1px; }
+
+/* ===== ثيمات جاهزة إضافية (طلب يوسف ٢٣/١٢): أخضر هادئ، كحلي ليلي، تباين عالي ===== */
+html[data-theme='green'] {
+    --page: #eff5ee; --ink: #14211a; --ink-2: #536455; --hairline: #d9e5d8;
+    --raised: #e6efe5; --card: #ffffff; --teal: #2f6b4f; --teal-soft: rgba(47, 107, 79, 0.10);
+    --gold: #7a5a1e; --gold-soft: rgba(122, 90, 30, 0.10); --mark: rgba(47, 107, 79, 0.14);
+    --amber: #8a5a15; --amber-soft: rgba(138, 90, 21, 0.12);
+    --accent-deep: color-mix(in srgb, var(--teal) 60%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 8%, var(--card));
+    --sk-bg: #eff5ee; --sk-surface: #ffffff; --sk-surface-2: #ffffff; --sk-card: #ffffff;
+    --sk-line: rgba(20, 33, 26, 0.10); --sk-ink: #14211a; --sk-ink-2: #536455;
+    --sk-gold: #2f6b4f; --sk-gold-2: #245540; --sk-gold-ink: #ffffff;
+    --sk-hero: linear-gradient(155deg, #2f6b4f 0%, #245540 62%, #1c4433 100%); --sk-hero-ink: #ffffff;
+    --sk-chip: rgba(47, 107, 79, 0.07); --sk-input: #e9f0e8; --sk-nav: rgba(255, 255, 255, 0.98);
+    --sk-chip2: #dde9dc; --sk-chip2-ink: #1d3126; --sk-chip2-line: #cbdbca;
+    --sk-soft-gold: rgba(47, 107, 79, 0.12);
+    --sk-sec: #245540;
+    color-scheme: light;
+}
+html[data-theme='navy'] {
+    --page: #0c1526; --ink: #e7edf8; --ink-2: #9fb0c9; --hairline: #23324b;
+    --raised: #16233a; --card: #131d31; --teal: #6ea8fe; --teal-soft: rgba(110, 168, 254, 0.14);
+    --gold: #e3b768; --gold-soft: rgba(227, 183, 104, 0.14); --mark: rgba(110, 168, 254, 0.22);
+    --amber: #efb47a; --amber-soft: rgba(239, 180, 122, 0.16);
+    --accent-deep: color-mix(in srgb, var(--teal) 55%, #000);
+    --accent-wash: color-mix(in srgb, var(--teal) 12%, var(--card));
+    --sk-bg: #0c1526; --sk-surface: #131d31; --sk-surface-2: #16233a; --sk-card: #131d31;
+    --sk-line: rgba(231, 237, 248, 0.12); --sk-ink: #e7edf8; --sk-ink-2: #9fb0c9;
+    --sk-gold: #6ea8fe; --sk-gold-2: #4d8ce0; --sk-gold-ink: #071120;
+    --sk-hero: linear-gradient(155deg, #2b4a7a 0%, #1d3457 62%, #14243c 100%); --sk-hero-ink: #f2f7ff;
+    --sk-chip: rgba(110, 168, 254, 0.10); --sk-input: #101a2c; --sk-nav: rgba(15, 24, 40, 0.98);
+    --sk-chip2: #1c2b45; --sk-chip2-ink: #dce7f8; --sk-chip2-line: #27395a;
+    --sk-soft-gold: rgba(227, 183, 104, 0.16);
+    --sk-sec: #6ea8fe;
+    color-scheme: dark;
+}
+html[data-theme='contrast'] {
+    --page: #ffffff; --ink: #000000; --ink-2: #2b2b2b; --hairline: #9a9a9a;
+    --raised: #f2f2f2; --card: #ffffff; --teal: #0a3d62; --teal-soft: rgba(10, 61, 98, 0.08);
+    --gold: #6b3f00; --gold-soft: rgba(107, 63, 0, 0.10); --mark: #ffe680;
+    --amber: #7a2f00; --amber-soft: rgba(122, 47, 0, 0.10);
+    --accent-deep: #06263d;
+    --accent-wash: #eef4f9;
+    --sk-bg: #ffffff; --sk-surface: #ffffff; --sk-surface-2: #f7f7f7; --sk-card: #ffffff;
+    --sk-line: #4a4a4a; --sk-ink: #000000; --sk-ink-2: #2b2b2b;
+    --sk-gold: #0a3d62; --sk-gold-2: #06263d; --sk-gold-ink: #ffffff;
+    --sk-hero: linear-gradient(155deg, #0a3d62 0%, #06263d 100%); --sk-hero-ink: #ffffff;
+    --sk-chip: #eef2f6; --sk-input: #ffffff; --sk-nav: #ffffff;
+    --sk-chip2: #e8e8e8; --sk-chip2-ink: #000000; --sk-chip2-line: #6b6b6b;
+    --sk-soft-gold: #e8eef4;
+    --sk-sec: #06263d;
+    color-scheme: light;
+}
+html[data-theme='contrast'] .wr-frow { border-width: 2px; border-color: #4a4a4a; }
+html[data-theme='contrast'] .wr-rule-badge { border-width: 2px; }
+
+/* صور الكلمات: حبر غامق على ورق فاتح — على الثيمات الغامقة بنحط لوحة بيضا ورا الكلمة */
+html[data-theme='dark'] .wr-frow img, html[data-theme='darkwarm'] .wr-frow img, html[data-theme='navy'] .wr-frow img {
+    background: #fff; border-radius: 6px; box-shadow: 0 0 0 3px #fff, 0 0 0 4px rgba(255, 255, 255, 0.18);
+}
+
+/* شكل زرار الثيم في الإعدادات: نقطة لون بتوري الثيم قبل ما تدوس */
+.wr-theme-chip { display: inline-flex; align-items: center; gap: 6px; }
+.wr-theme-sw { position: relative; width: 18px; height: 18px; border-radius: 6px; border: 1px solid; display: inline-block; flex: 0 0 auto; }
+.wr-theme-sw i { position: absolute; inset: 4px; border-radius: 3px; border: 1px solid; display: block; }
+.wr-theme-chip.is-on { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal-soft); font-weight: 800; }
