@@ -1,5 +1,5 @@
-const BUILD = "835";
-const VERSION = 'warsh-tahrirat-v835';
+const BUILD = "836";
+const VERSION = 'warsh-tahrirat-v836';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -26,13 +26,27 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-    event.waitUntil(
-        caches.keys()
-            .then((keys) => Promise.all(
-                keys.filter((key) => key.indexOf('warsh-shell-') === 0 && key !== SHELL_CACHE).map((key) => caches.delete(key))
-            ))
-            .then(() => self.clients.claim())
-    );
+    event.waitUntil((async () => {
+        const keys = await caches.keys();
+        await Promise.all(
+            keys.filter((key) => key.indexOf('warsh-shell-') === 0 && key !== SHELL_CACHE).map((key) => caches.delete(key))
+        );
+        // الملفات اللي اتغيّرت في البيلد ده بتتشال من الكاش، عشان الصور والأحكام المعدّلة توصل للمستخدم القديم
+        try {
+            const res = await fetch('assets/imgchanged.json', { cache: 'no-store' });
+            if (res.ok) {
+                const list = await res.json();
+                const cache = await caches.open(DATA_CACHE);
+                let n = 0;
+                for (const rel of list) {
+                    const url = new URL(rel, self.location.origin).href;
+                    if (await cache.delete(url)) n += 1;
+                }
+                if (n) console.log(`pruned ${n} changed assets`);
+            }
+        } catch (e) { /* offline: next activate */ }
+        await self.clients.claim();
+    })());
 });
 
 // الصفحة تطلب تفعيل النسخة الجديدة فورًا
