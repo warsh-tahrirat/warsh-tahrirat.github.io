@@ -1,5 +1,5 @@
-const BUILD = "817";
-const VERSION = 'warsh-tahrirat-v817';
+const BUILD = "821";
+const VERSION = 'warsh-tahrirat-v821';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -159,12 +159,15 @@ async function precacheAll() {
     const cache = await caches.open(DATA_CACHE);
     const total = files.length;
     let done = 0;
+    let stored = 0;
     post({ type: 'precache-start', done: 0, total });
     for (const url of files) {
-        await fetchOne(cache, url);
+        const result = await fetchOne(cache, url);
         done += 1;
-        if (done % 3 === 0 || done === total) post({ type: 'precache-progress', done, total });
-        await sleep(900);
+        if (result === 'hit') stored += 1;
+        if (done % 3 === 0 || done === total) post({ type: 'precache-progress', done, total, stored });
+        // الملف الموجود في الكاش ما بيستناش: التحميل بيكمّل من اللي اتخزن قبل كده
+        if (result !== 'hit') await sleep(900);
     }
     post({ type: 'precache-done', done, total });
 }
@@ -187,11 +190,17 @@ async function precacheFull() {
     }
     const cache = await caches.open(DATA_CACHE);
     const total = files.length;
-    let done = 0;
+    // نعرف الأول إيه اللي اتخزن فعلًا، عشان العدد يبدأ من الحقيقي مش من الصفر
+    let stored = 0;
+    for (const url of files) {
+        if (await cache.match(new URL(url, self.location.origin).href)) stored += 1;
+    }
+    let done = stored;
     let failed = 0;
-    post({ type: 'full-start', done: 0, total });
+    post({ type: 'full-start', done, stored, total });
     for (const url of files) {
         const result = await fetchOne(cache, url);
+        if (result === 'hit') continue;
         done += 1;
         if (result === 'fail') failed += 1;
         if (done % 10 === 0 || done === total) post({ type: 'full-progress', done, total, failed });

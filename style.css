@@ -2546,3 +2546,31 @@ details.wr-shahid2 > .wr-shinl { display: block; width: 100%; min-width: 0; box-
   .wr-frow img, .wr-frow-duo img, .wr-frow-solo img { height: 36px !important; max-height: 36px !important; min-height: 0 !important; width: auto !important; }
   .wr-frow-duo img.wr-img-tall, .wr-frow-solo img.wr-img-tall { height: 44px !important; max-height: 44px !important; }
 }
+
+/* طلب يوسف ٢٣/١٢: سطر «الشاهد — اضغط للعرض» وشعار الحكم أكبر شوية على الموبايل،
+   والمساحة متاخدة من حشو الشعار مش من ارتفاع الكارت */
+@media (max-width: 480px) {
+  .wr-frow-shahid .wr-shahid-tag { font-size: 10.5px !important; padding: 0 4px !important; line-height: 1.1 !important; }
+  .wr-shahid2-sum .wr-cue { font-size: 12px !important; line-height: 1.1 !important; }
+  .wr-frow .wr-rule-badge { font-size: 11.5px !important; line-height: 1.15 !important; padding: 0 3px !important; }
+  .wr-frow .wr-rule-badge-wrap { margin: 0 !important; padding: 0 2px !important; }
+}
+
+/* بحث جوّه السورة (طلب يوسف ٢٣/١٢): في شريط العنوان جنب «فتح الشواهد»، من غير ما يزوّد ارتفاع */
+.wr-surasearch {
+  flex: 0 1 190px; min-width: 90px; height: 26px; font-size: 12px; font-family: inherit;
+  padding: 0 9px; border-radius: 8px; border: 1px solid var(--hairline);
+  background: var(--card); color: var(--ink); margin: 0 6px;
+}
+.wr-surasearch::placeholder { color: var(--ink-2); font-size: 11.5px; }
+.wr-surasearch:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+.wr-sura-none { margin: 2px 8px 6px; font-size: 12px; }
+@media (max-width: 480px) {
+  .wr-page .wr-appbar .wr-appbar-title { display: none; }
+  .wr-surasearch { flex: 1 1 auto; min-width: 0; height: 24px; font-size: 11.5px; padding: 0 7px; margin: 0 5px; }
+  .wr-surasearch::placeholder { font-size: 11px; }
+  .wr-sura-none { margin: 0 6px 4px; font-size: 11px; }
+}
+
+/* الكارت اللي البحث وقف عنده برقم الآية */
+.wr-frow-hit { outline: 2px solid var(--teal); outline-offset: 1px; }
