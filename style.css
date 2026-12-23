@@ -2654,13 +2654,13 @@ html[data-theme='dark'] .wr-frow img, html[data-theme='darkwarm'] .wr-frow img, 
 
 /* خلية فيها أكتر من شكل للكلمة (أوجه): كل شكل لوحده موسوم */
 .wr-frow-vi { margin: 1px 0 2px; }
-.wr-vi-list { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px; justify-content: center; }
+.wr-vi-list { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px; justify-content: center; }
 .wr-vi-item { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
 .wr-vi-item img { height: 30px; width: auto; max-width: 100%; }
 .wr-vi-item em { font-style: normal; font-size: 9px; color: var(--ink-2); }
-.wr-vi-hafs { border-inline-start: 1px solid var(--hairline); padding-inline-start: 6px; }
+.wr-vi-hafs { border-inline-end: 1px solid var(--hairline); padding-inline-end: 18px; }
 @media (max-width: 480px) {
-  .wr-vi-list { gap: 4px; }
+  .wr-vi-list { gap: 12px; }
   .wr-vi-item img { height: 26px; }
   .wr-vi-item em { font-size: 8.5px; }
 }
