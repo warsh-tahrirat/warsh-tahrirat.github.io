@@ -2664,3 +2664,55 @@ html[data-theme='dark'] .wr-frow img, html[data-theme='darkwarm'] .wr-frow img, 
   .wr-vi-item img { height: 26px; }
   .wr-vi-item em { font-size: 8.5px; }
 }
+
+/* ===== تباين عالي: مفتاح مستقل يشتغل فوق أي ثيم من غير ما يغيّر هويته (طلب يوسف ٢٤/١٢) ===== */
+html[data-contrast='high'] { --ct-paper: #faf7f2; --ct-card: #ffffff; }
+html[data-contrast='high'][data-dark='1'] { --ct-paper: #14171a; --ct-card: #1a1e22; }
+html[data-contrast='high'][data-theme='sepia'] { --ct-paper: #f4e8d5; --ct-card: #fcf4e6; }
+html[data-contrast='high'][data-theme='darkwarm'] { --ct-paper: #191411; --ct-card: #1e1813; }
+html[data-contrast='high'][data-theme='bright'] { --ct-paper: #f7f8fb; --ct-card: #ffffff; }
+html[data-contrast='high'][data-theme='cool'] { --ct-paper: #f6f9fb; --ct-card: #ffffff; }
+html[data-contrast='high'][data-theme='coral'] { --ct-paper: #fdf8f7; --ct-card: #ffffff; }
+html[data-contrast='high'][data-theme='green'] { --ct-paper: #eff5ee; --ct-card: #ffffff; }
+html[data-contrast='high'][data-theme='navy'] { --ct-paper: #0c1526; --ct-card: #131d31; }
+html[data-contrast='high']:not([data-dark='1']) {
+    --ink: #000000; --ink-2: #1d1d1d; --hairline: #6b6b6b;
+    --page: color-mix(in srgb, var(--ct-paper) 72%, #ffffff);
+    --card: color-mix(in srgb, var(--ct-card) 88%, #ffffff);
+    --sk-ink: #000000; --sk-ink-2: #1d1d1d; --sk-line: #6b6b6b;
+    --sk-bg: color-mix(in srgb, var(--ct-paper) 72%, #ffffff);
+    --sk-surface: color-mix(in srgb, var(--ct-card) 90%, #ffffff);
+    --sk-surface-2: color-mix(in srgb, var(--ct-card) 90%, #ffffff);
+    --sk-card: color-mix(in srgb, var(--ct-card) 92%, #ffffff);
+}
+html[data-contrast='high'][data-dark='1'] {
+    --ink: #ffffff; --ink-2: #e4e4e4; --hairline: #7d7d7d;
+    --page: color-mix(in srgb, var(--ct-paper) 80%, #000000);
+    --card: color-mix(in srgb, var(--ct-card) 82%, #000000);
+    --sk-ink: #ffffff; --sk-ink-2: #e4e4e4; --sk-line: #7d7d7d;
+    --sk-bg: color-mix(in srgb, var(--ct-paper) 80%, #000000);
+    --sk-surface: color-mix(in srgb, var(--ct-card) 85%, #000000);
+    --sk-surface-2: color-mix(in srgb, var(--ct-card) 85%, #000000);
+    --sk-card: color-mix(in srgb, var(--ct-card) 88%, #000000);
+}
+html[data-contrast='high'] .wr-frow,
+html[data-contrast='high'] .wr-rule-badge,
+html[data-contrast='high'] .wr-tile,
+html[data-contrast='high'] .wr-fp-chip { border-width: 2px; }
+html[data-contrast='high'] :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+html[data-contrast='high'] .wr-frow-rule,
+html[data-contrast='high'] .wr-frow-src,
+html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
+
+/* مفتاح التباين في الإعدادات */
+.wr-contrast-row { align-items: center; margin-top: 8px; }
+.wr-contrast-toggle {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 34px;
+    padding: 0 12px 0 6px; border: 1px solid var(--hairline); border-radius: 999px;
+    background: var(--page); color: var(--ink); font-family: inherit; font-size: 12.5px; cursor: pointer;
+}
+.wr-contrast-knob { position: relative; width: 34px; height: 20px; border-radius: 999px; background: var(--hairline); flex: 0 0 auto; transition: background .18s ease; }
+.wr-contrast-knob::after { content: ''; position: absolute; top: 2px; inset-inline-start: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--card); border: 1px solid var(--hairline); transition: transform .18s ease; }
+.wr-contrast-toggle[aria-checked='true'] { border-color: var(--teal); font-weight: 700; }
+.wr-contrast-toggle[aria-checked='true'] .wr-contrast-knob { background: var(--teal); }
+.wr-contrast-toggle[aria-checked='true'] .wr-contrast-knob::after { transform: translateX(-14px); }
