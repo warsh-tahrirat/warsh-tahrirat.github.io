@@ -1,1 +1,21 @@
-{"im":{"105_2.png":"data:image/webp;base64,UklGRlwCAABXRUJQVlA4IFACAACQDQCdASo3ACMAPm02lkkkIqIhIqi4gA2JaQATlzoAvFfrzk9Xt/5JcgO1T/eMdT/sO4Ax18xvxufS3/U9wb+Tf1P/hHmQKnNPjbmzD39R3uAOD6XnsIKjIzHWaSL6Mn+rvjwrY6zvbV8mQo6Qz9Hw/CwqY3AA/v8SLy/aKUcFmutKCkJg1/MatGlSR6QsmFqieEwv3M+oQm6ccre7nkgqKl1nZvhQ9OQTC7okWlMhhbWDf7xkNfqkwvVCirPRPcRCv2Ap//SE/zlODGjiuxj+E0SH/nWkqXYEAG9q/6iBEhXGeS/xUdK+GBiMZFcc7qT8kPxLYhfPANn4X/zl+G4V2d/4RKnNOgB12795DE0/G6PfU9LV/qd2tfp3wOQpk1/XaQNtQUYdXsKhvd/lOobEQ04H/yK0PL65vikvXvxeB/CXsMKUcHiqhz9JS1DfX3t7l/7urbUUi7wFEokQTfvAJSD4oYGocPhjjGBVCv5FUSI86vsi6tKl0v/Mt+ymXp/gVHnO3jt5G+eA0rPiRYCfqHfYn9dPxitEoJA2wyUZ3ob1z9yFYHnUO24SO+4nIkY/UtK2Q2PeZr3M/tMH3+iMd4vZHNo5Bq7tLVq3suNxtyif0lmfCSZiPW2n8mvimAaB0N5Y+YDeNMrLtF4bFOj89mnXY6B26z33A4MNqhtg5cCRvNI0uMzQeE6vDFPzd4vmQiFdke/njHuQtump2oN1JjyL/5lr/ByTfYUjM4P+mKZScd67004U8yEwhMLvWXwdP8wfKZ8vYXDE9TZF7gAA"},"rows":[{"v":5,"p":338,"r":"إبدال الهمزة ألفاً","i":"105_2.png","ih":"105_2h.png","w":"مَأْكُولٍ","sh":{"n":214,"s1":"إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ","s2":"فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا","src":"حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمزة المفردة"}}]}
+{
+ "im": {
+  "105_2.png": "data:image/webp;base64,UklGRlwCAABXRUJQVlA4IFACAACQDQCdASo3ACMAPm02lkkkIqIhIqi4gA2JaQATlzoAvFfrzk9Xt/5JcgO1T/eMdT/sO4Ax18xvxufS3/U9wb+Tf1P/hHmQKnNPjbmzD39R3uAOD6XnsIKjIzHWaSL6Mn+rvjwrY6zvbV8mQo6Qz9Hw/CwqY3AA/v8SLy/aKUcFmutKCkJg1/MatGlSR6QsmFqieEwv3M+oQm6ccre7nkgqKl1nZvhQ9OQTC7okWlMhhbWDf7xkNfqkwvVCirPRPcRCv2Ap//SE/zlODGjiuxj+E0SH/nWkqXYEAG9q/6iBEhXGeS/xUdK+GBiMZFcc7qT8kPxLYhfPANn4X/zl+G4V2d/4RKnNOgB12795DE0/G6PfU9LV/qd2tfp3wOQpk1/XaQNtQUYdXsKhvd/lOobEQ04H/yK0PL65vikvXvxeB/CXsMKUcHiqhz9JS1DfX3t7l/7urbUUi7wFEokQTfvAJSD4oYGocPhjjGBVCv5FUSI86vsi6tKl0v/Mt+ymXp/gVHnO3jt5G+eA0rPiRYCfqHfYn9dPxitEoJA2wyUZ3ob1z9yFYHnUO24SO+4nIkY/UtK2Q2PeZr3M/tMH3+iMd4vZHNo5Bq7tLVq3suNxtyif0lmfCSZiPW2n8mvimAaB0N5Y+YDeNMrLtF4bFOj89mnXY6B26z33A4MNqhtg5cCRvNI0uMzQeE6vDFPzd4vmQiFdke/njHuQtump2oN1JjyL/5lr/ByTfYUjM4P+mKZScd67004U8yEwhMLvWXwdP8wfKZ8vYXDE9TZF7gAA"
+ },
+ "rows": [
+  {
+   "v": 5,
+   "p": 338,
+   "r": "إبدال الهمزة ألفاً",
+   "i": "105_2.png",
+   "ih": "105_p338b10h.png",
+   "w": "مَأْكُولٍ",
+   "sh": {
+    "n": 214,
+    "s1": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ",
+    "s2": "فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا",
+    "src": "حرز الأماني (الشاطبية)، البيت ٢١٤ — باب الهمزة المفردة"
+   }
+  }
+ ]
+}
