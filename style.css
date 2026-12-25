@@ -521,6 +521,8 @@ body { font-size: calc(15px * var(--fs)); }
 .wr-fp-row { display: flex; flex-wrap: wrap; gap: 6px; }
 .wr-fp-row + .wr-fp-title { margin-top: 12px; }
 .wr-fp-chip {
+    flex: none;
+    white-space: nowrap;
     min-height: 34px;
     padding: 0 12px;
     border: 1px solid var(--hairline);
