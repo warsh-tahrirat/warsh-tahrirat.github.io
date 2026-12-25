@@ -2288,6 +2288,12 @@ html[data-theme="dark"] .wr-nosh-s{color:#b9b9b9}
 /* ===== v601: شريط التحميل مبيغطّيش آخر الصفحة ===== */
 body.sk-offline .wr-page { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
 body.sk-offline .wr-indexbody { padding-bottom: calc(162px + env(safe-area-inset-bottom)) !important; }
+/* شريط حالة التحميل ميركبش على لوحة الإعدادات (bottom sheet) ولا على المحتوى */
+body.sk-offline .wr-fontpanel {
+    max-height: calc(100dvh - 137px - env(safe-area-inset-bottom)) !important;
+    padding-bottom: calc(62px + env(safe-area-inset-bottom)) !important;
+}
+
 .sk-fres { margin: 2px var(--gutter) 12px; }
 .sk-fres:empty { margin: 0; }
 
@@ -2705,10 +2711,13 @@ html[data-contrast='high'] .wr-frow-src,
 html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 
 /* مفتاح التباين في الإعدادات */
-.wr-contrast-row { align-items: center; margin-top: 8px; }
+.wr-contrast-row { align-items: center; margin-top: 8px; gap: 10px 14px; }
+.wr-contrast-row .wr-fp-note { flex: 1 1 100%; margin-top: 4px; line-height: 1.7; }
+.wr-ver-row .wr-fp-note { flex: 1 1 100%; margin: 0; line-height: 1.7; }
+.wr-ver-row { gap: 10px 14px; }
 .wr-contrast-toggle {
-    display: inline-flex; align-items: center; gap: 8px; min-height: 34px;
-    padding: 0 12px 0 6px; border: 1px solid var(--hairline); border-radius: 999px;
+    display: inline-flex; align-items: center; gap: 12px; min-height: 34px;
+    padding: 0 14px 0 8px; border: 1px solid var(--hairline); border-radius: 999px;
     background: var(--page); color: var(--ink); font-family: inherit; font-size: 12.5px; cursor: pointer;
 }
 .wr-contrast-knob { position: relative; width: 34px; height: 20px; border-radius: 999px; background: var(--hairline); flex: 0 0 auto; transition: background .18s ease; }
