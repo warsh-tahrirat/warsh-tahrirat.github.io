@@ -1509,7 +1509,7 @@ body:has(#wr-settingspanel:not([hidden])) .sk-item#sk-settings .sk-chip {
     top: 0;
     z-index: 3;
     margin: -8px -14px 10px;
-    padding: 8px 14px 12px;
+    padding: 10px 14px 20px;
     background: var(--sk-surface);
     border-bottom: 1px solid var(--sk-line);
     box-shadow: 0 10px 14px -12px rgba(0, 0, 0, 0.5);
@@ -1522,7 +1522,7 @@ body:has(#wr-settingspanel:not([hidden])) .sk-item#sk-settings .sk-chip {
     border-radius: 999px;
     background: var(--sk-line);
 }
-.sk-sample-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 9px; }
+.sk-sample-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 15px; }
 .sk-sample-tag {
     font-family: var(--sans);
     font-size: 10.5px;
