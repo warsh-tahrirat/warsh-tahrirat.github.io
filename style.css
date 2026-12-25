@@ -2715,6 +2715,10 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 .wr-contrast-row .wr-fp-note { flex: 1 1 100%; margin-top: 8px; line-height: 1.9; font-size: 15px; max-width: 34ch; -webkit-text-size-adjust: 100%; font-family: var(--sans); }
 .wr-ver-row .wr-fp-note { flex: 1 1 100%; margin: 0 0 6px; line-height: 1.9; font-size: 14px; max-width: 42ch; -webkit-text-size-adjust: 100%; font-family: var(--sans); }
 .wr-ver-row { gap: 10px 14px; }
+/* نصوص اللوحة كلها بخط الواجهة (WarshSans) — خط المصحف بيكسر العربي على أندرويد */
+.wr-fontpanel, .wr-fontpanel button, .wr-fontpanel summary, .wr-fontpanel .wr-fp-note, .wr-fontpanel .wr-fp-title, .wr-fontpanel .sk-sample, .wr-fontpanel .sk-sample-hint, .wr-fontpanel .sk-sample-tag {
+    font-family: var(--sans);
+}
 .wr-contrast-toggle {
     display: inline-flex; align-items: center; gap: 12px; min-height: 34px;
     padding: 0 14px 0 8px; border: 1px solid var(--hairline); border-radius: 999px;
