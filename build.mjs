@@ -40,6 +40,7 @@ execFileSync('npx', ['esbuild', '/downloads/offline/app.ts', '--bundle', '--mini
     walk('assets/sakh');
     // صور الكلمات وصور الأصول بقت جوه ملفات السور وملف usul_images.json،
     // فمش محتاجين نطلبها كملفات لوحدها (ده اللي كان بيضرب حد الطلبات)
+    // صور الكلمات بتيجي عند الطلب وبتتخزن في كاش الـservice worker، فمش لازمة في قايمة التحميل الكامل
     const inlined = (rel) => rel.startsWith('assets/usul/');
     for (let i = list.length - 1; i >= 0; i -= 1) if (inlined(list[i])) list.splice(i, 1);
     // الترتيب مقصود: ملفات السور الأول، بعدها صور الكلمات، بعدها قارئ pdf، بعدها الأصول والشرح
@@ -65,7 +66,14 @@ execFileSync('npx', ['esbuild', '/downloads/offline/app.ts', '--bundle', '--mini
     }
     const version = (hash >>> 0).toString(16);
     // كل الملفات: بيتحمّل بس لما المستخدم يدوس «نزّل كل حاجة للأوفلاين»
-    fs.writeFileSync(`${pwa}/precache_full.json`, JSON.stringify({ v: version, files: list.map((rel) => `./${rel}`) }), 'utf8');
+    const sizes = {};
+    let totalBytes = 0;
+    for (const rel of list) {
+        const sz = fs.statSync(`${pwa}/${rel}`).size;
+        sizes[`./${rel}`] = sz;
+        totalBytes += sz;
+    }
+    fs.writeFileSync(`${pwa}/precache_full.json`, JSON.stringify({ v: version, files: list.map((rel) => `./${rel}`), sizes, total: totalBytes }), 'utf8');
     // الأساس اللي لازم يشتغل من غير نت من أول فتحة: ملفات قليلة عشان ما نضربش rate limit
     const core = [
         'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
@@ -80,7 +88,14 @@ execFileSync('npx', ['esbuild', '/downloads/offline/app.ts', '--bundle', '--mini
     }
     const missingCore = core.filter((rel) => !fs.existsSync(`${pwa}/${rel}`));
     if (missingCore.length) throw new Error('ناقص من الأساس: ' + missingCore.join(', '));
-    fs.writeFileSync(`${pwa}/precache.json`, JSON.stringify({ v: version, files: core.map((rel) => `./${rel}`) }), 'utf8');
+    const coreSizes = {};
+    let coreTotal = 0;
+    for (const rel of core) {
+        const sz = fs.statSync(`${pwa}/${rel}`).size;
+        coreSizes[`./${rel}`] = sz;
+        coreTotal += sz;
+    }
+    fs.writeFileSync(`${pwa}/precache.json`, JSON.stringify({ v: version, files: core.map((rel) => `./${rel}`), sizes: coreSizes, total: coreTotal }), 'utf8');
     console.log(`precache: ${core.length} ملف أساس، و${list.length} ملف في precache_full، نسخة ${version}`);
 }
 
@@ -119,5 +134,62 @@ console.log('total', total, 'bytes');
         if (unknown.length) console.log(`  (${unknown.length} مدخل على صفحات غير مفهرسة: ${unknown.slice(0, 12).join(', ')}${unknown.length > 12 ? '…' : ''})`);
         if (bad.length) process.exit(1);
         console.log('  ✓ فحص صفحات الشروح: كلها مطابقة');
+    }
+}
+
+// ── كشف تغيّر ملفات الأصول: بصمة لكل ملف، واللي بصمته اتغيّرت بينضاف لقايمة assets/imgchanged.json
+// عشان الـservice worker يمسح النسخة القديمة من الكاش لما البيلد الجديد يتفعّل
+{
+    const walk = (dir, out = []) => {
+        for (const entry of fs.readdirSync(`${pwa}/${dir}`, { withFileTypes: true })) {
+            const rel = `${dir}/${entry.name}`;
+            if (entry.isDirectory()) walk(rel, out);
+            else out.push(rel);
+        }
+        return out;
+    };
+    const files = [...walk('assets/farsh'), ...walk('assets/usul'), ...walk('assets/sakh')];
+    const hashOf = (buf) => {
+        let h = 2166136261;
+        for (let i = 0; i < buf.length; i += 1) { h ^= buf[i]; h = Math.imul(h, 16777619) >>> 0; }
+        return h.toString(16);
+    };
+    const verPath = `${pwa}/imgver.json`;
+    const old = fs.existsSync(verPath) ? JSON.parse(fs.readFileSync(verPath, 'utf8')) : {};
+    const ver = {};
+    const changed = [];
+    for (const rel of files) {
+        const h = hashOf(fs.readFileSync(`${pwa}/${rel}`));
+        ver[rel] = h;
+        if (old[rel] && old[rel] !== h) changed.push(rel);
+    }
+    const changedPath = `${pwa}/assets/imgchanged.json`;
+    let list = [];
+    try { list = JSON.parse(fs.readFileSync(changedPath, 'utf8')); } catch (e) { list = []; }
+    const merged = [...new Set([...list, ...changed])].slice(-4000);
+    fs.writeFileSync(changedPath, JSON.stringify(merged));
+    fs.writeFileSync(verPath, JSON.stringify(ver));
+    console.log(`asset hashes: ${files.length}, changed this build: ${changed.length}, prune list: ${merged.length}`);
+}
+
+// ── ROWCHK: فحص صفوف الفرش — صورة بأكتر من كلمة · كلمة بهمزة على كرسي مع حكم إبدال ──
+{
+    for (const s of ['s2', 's3']) {
+        const p = `${pwa}/assets/farsh/${s}.json`;
+        if (!fs.existsSync(p)) continue;
+        let rows = [];
+        try { rows = JSON.parse(fs.readFileSync(p, 'utf8')).rows || []; } catch (e) { console.log(`ROWCHK ${s}: تعذّر قراءة الملف`); continue; }
+        const byImg = new Map();
+        rows.forEach((r) => {
+            const w = r.w || '';
+            if (!w) return;
+            if (!byImg.has(r.i)) byImg.set(r.i, new Set());
+            byImg.get(r.i).add(w);
+        });
+        const shared = [...byImg.entries()].filter(([, set]) => set.size > 1);
+        const hamza = rows.map((r, n) => [n, r]).filter(([, r]) => /[\u0626\u0624]/.test(r.w || '') && /إبدال/.test(r.r || ''));
+        if (shared.length) console.log(`ROWCHK ${s}: ${shared.length} صورة بأكتر من كلمة → ` + shared.map(([i, set]) => `${i}(${[...set].join(' / ')})`).join(' · '));
+        if (hamza.length) console.log(`ROWCHK ${s}: ${hamza.length} كلمة بهمزة على كرسي مع حكم إبدال → ` + hamza.map(([n, r]) => `row${n}:${r.w}`).join(' · '));
+        if (!shared.length && !hamza.length) console.log(`ROWCHK ${s}: نظيف`);
     }
 }
