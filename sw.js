@@ -1,5 +1,5 @@
-const BUILD = "988";
-const VERSION = 'warsh-tahrirat-v988';
+const BUILD = "989";
+const VERSION = 'warsh-tahrirat-v989';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -132,9 +132,12 @@ async function readManifest() {
         const response = await fetch('precache.json', { cache: 'no-store' });
         if (!response.ok) return [];
         const manifest = await response.json();
-        return Array.isArray(manifest.files) ? manifest.files : [];
+        const files = Array.isArray(manifest.files) ? manifest.files : [];
+        const sizes = (manifest.sizes && typeof manifest.sizes === 'object') ? manifest.sizes : {};
+        const total = typeof manifest.total === 'number' ? manifest.total : 0;
+        return { files, sizes, total };
     } catch {
-        return [];
+        return { files: [], sizes: {}, total: 0 };
     }
 }
 
@@ -142,48 +145,69 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function fetchOne(cache, url, retries = 4) {
     const key = new URL(url, self.location.origin).href;
-    if (await cache.match(key)) return 'hit';
+    const cached = await cache.match(key);
+    if (cached) {
+        let n = 0;
+        try {
+            const h = cached.headers.get('content-length');
+            n = h ? Number(h) : (await cached.clone().blob()).size;
+        } catch { n = 0; }
+        return { status: 'hit', bytes: n };
+    }
     for (let attempt = 0; attempt <= retries; attempt += 1) {
         try {
             const response = await fetch(url, { cache: 'reload' });
             if (response && response.status === 200) {
-                await cache.put(key, response);
-                return 'ok';
+                let n = 0;
+                try { const h = response.headers.get('content-length'); n = h ? Number(h) : 0; } catch { n = 0; }
+                if (n > 0) {
+                    await cache.put(key, response);
+                } else {
+                    const copy = response.clone();
+                    await cache.put(key, response);
+                    try { n = (await copy.blob()).size; } catch { n = 0; }
+                }
+                return { status: 'ok', bytes: n };
             }
             if (response && (response.status === 429 || response.status === 403)) {
                 // احترام حد الطلبات: نستنى ونعيد المحاولة
                 await sleep(4000 * (attempt + 1));
                 continue;
             }
-            return 'fail';
+            return { status: 'fail', bytes: 0 };
         } catch {
             await sleep(1500 * (attempt + 1));
         }
     }
-    return 'fail';
+    return { status: 'fail', bytes: 0 };
 }
 
 // الأساس بس: ملفات قليلة، بهدوء، من غير ما نضرب حد الطلبات
 async function precacheAll() {
-    const files = await readManifest();
+    const manifest = await readManifest();
+    const files = manifest.files;
     if (!files.length) {
         post({ type: 'precache-done', done: 0, total: 0 });
         return;
     }
     const cache = await caches.open(DATA_CACHE);
     const total = files.length;
+    const sizes = manifest.sizes || {};
+    const totalBytes = manifest.total || files.reduce((a, u) => a + (Number(sizes[u] || sizes[u.replace(/^\.\//, '')] || 0)), 0);
     let done = 0;
     let stored = 0;
-    post({ type: 'precache-start', done: 0, total });
+    let bytesDone = 0;
+    post({ type: 'precache-start', done: 0, total, bytesDone: 0, bytesTotal: totalBytes });
     for (const url of files) {
         const result = await fetchOne(cache, url);
         done += 1;
-        if (result === 'hit') stored += 1;
-        if (done % 3 === 0 || done === total) post({ type: 'precache-progress', done, total, stored });
+        bytesDone += Number(result.bytes) || 0;
+        if (result.status === 'hit') stored += 1;
+        if (done % 3 === 0 || done === total) post({ type: 'precache-progress', done, total, stored, bytesDone, bytesTotal: totalBytes });
         // الملف الموجود في الكاش ما بيستناش: التحميل بيكمّل من اللي اتخزن قبل كده
-        if (result !== 'hit') await sleep(900);
+        if (result.status !== 'hit') await sleep(900);
     }
-    post({ type: 'precache-done', done, total });
+    post({ type: 'precache-done', done, total, bytesDone, bytesTotal: totalBytes });
 }
 
 // التحميل الكامل: اختياري وبضغط منخفض — ٤ ملفات كل دفعة ووقفة بينهم
