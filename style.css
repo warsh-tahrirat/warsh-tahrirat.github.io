@@ -2735,3 +2735,6 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 .wr-contrast-toggle[aria-checked='true'] { border-color: var(--teal); font-weight: 700; }
 .wr-contrast-toggle[aria-checked='true'] .wr-contrast-knob { background: var(--teal); }
 .wr-contrast-toggle[aria-checked='true'] .wr-contrast-knob::after { transform: translateX(-14px); }
+
+/* نقطة التحميل التدريجي لكروت الفرش */
+.wr-rows-more { height: 1px; width: 100%; }
