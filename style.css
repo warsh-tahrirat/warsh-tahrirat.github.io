@@ -2721,6 +2721,10 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 .wr-fontpanel, .wr-fontpanel button, .wr-fontpanel summary, .wr-fontpanel .wr-fp-note, .wr-fontpanel .wr-fp-title, .wr-fontpanel .sk-sample, .wr-fontpanel .sk-sample-hint, .wr-fontpanel .sk-sample-tag {
     font-family: var(--sans);
 }
+.wr-fullbar { margin: 8px 0 2px; height: 8px; border-radius: 999px; background: var(--hairline); overflow: hidden; }
+.wr-fullbar[hidden] { display: none; }
+.wr-fullbar > i { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--teal); transition: width .3s ease; }
+@media (prefers-reduced-motion: reduce) { .wr-fullbar > i { transition: none; } }
 .wr-contrast-toggle {
     display: inline-flex; align-items: center; gap: 12px; min-height: 34px;
     padding: 0 14px 0 8px; border: 1px solid var(--hairline); border-radius: 999px;

@@ -1,5 +1,5 @@
-const BUILD = "985";
-const VERSION = 'warsh-tahrirat-v985';
+const BUILD = "986";
+const VERSION = 'warsh-tahrirat-v986';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
@@ -189,11 +189,15 @@ async function precacheAll() {
 // التحميل الكامل: اختياري وبضغط منخفض — ٤ ملفات كل دفعة ووقفة بينهم
 async function precacheFull() {
     let files = [];
+    let sizes = {};
+    let totalBytes = 0;
     try {
         const response = await fetch('precache_full.json', { cache: 'no-store' });
         if (response.ok) {
             const manifest = await response.json();
             if (Array.isArray(manifest.files)) files = manifest.files;
+            if (manifest.sizes && typeof manifest.sizes === 'object') sizes = manifest.sizes;
+            if (typeof manifest.total === 'number') totalBytes = manifest.total;
         }
     } catch {
         /* هنبلّغ بالفشل تحت */
@@ -204,26 +208,30 @@ async function precacheFull() {
     }
     const cache = await caches.open(DATA_CACHE);
     const total = files.length;
-    // نعرف الأول إيه اللي اتخزن فعلًا، عشان العدد يبدأ من الحقيقي مش من الصفر
+    if (!totalBytes) totalBytes = files.reduce((sum, url) => sum + (sizes[url] || 0), 0);
+    const sizeOf = (url) => sizes[url] || 0;
+    // نعرف الأول إيه اللي اتخزن فعلًا، عشان العدّاد يبدأ من الحقيقي مش من الصفر
     let stored = 0;
+    let bytesDone = 0;
     for (const url of files) {
-        if (await cache.match(new URL(url, self.location.origin).href)) stored += 1;
+        if (await cache.match(new URL(url, self.location.origin).href)) { stored += 1; bytesDone += sizeOf(url); }
     }
     let done = stored;
     let failed = 0;
-    post({ type: 'full-start', done, stored, total });
+    post({ type: 'full-start', done, stored, total, bytesDone, bytesTotal: totalBytes });
     for (const url of files) {
         const result = await fetchOne(cache, url);
         if (result === 'hit') continue;
         done += 1;
+        bytesDone += sizeOf(url);
         if (result === 'fail') failed += 1;
-        if (done % 10 === 0 || done === total) post({ type: 'full-progress', done, total, failed });
+        if (done % 10 === 0 || done === total) post({ type: 'full-progress', done, total, failed, bytesDone, bytesTotal: totalBytes });
         // صور الكلمات صغيرة وكتير: بنحمّلها على طول من غير وقفة، والوقفة بتفضل لملفات البيانات
         const isImg = /\.png(\?|$)/.test(url);
         if (result !== 'hit' && !isImg) await sleep(900);
         else if (result !== 'hit' && isImg) await sleep(8);
     }
-    post({ type: 'full-done', done, total, failed });
+    post({ type: 'full-done', done, total, failed, bytesDone, bytesTotal: totalBytes });
 }
 
 async function savePartial(key, chunks, size) {
@@ -342,15 +350,23 @@ self.addEventListener('message', (event) => {
             const cache = await caches.open(DATA_CACHE);
             const keys = new Set((await cache.keys()).map((request) => new URL(request.url).pathname));
             let done = 0;
+            let sizes = {};
+            let totalBytes = 0;
+            try {
+                const r = await fetch('precache_full.json', { cache: 'no-store' });
+                if (r.ok) { const m = await r.json(); if (m.sizes) sizes = m.sizes; if (typeof m.total === 'number') totalBytes = m.total; }
+            } catch { /* الحجم مش متاح */ }
+            let bytesDone = 0;
             for (const url of files) {
-                if (keys.has(new URL(url, self.location.origin).pathname)) done += 1;
+                if (keys.has(new URL(url, self.location.origin).pathname)) { done += 1; bytesDone += sizes[url] || 0; }
             }
+            if (!totalBytes) totalBytes = files.reduce((sum, url) => sum + (sizes[url] || 0), 0);
             const bookCache = await caches.open(BOOK_CACHE);
             let booksDone = 0;
             for (const url of BOOKS) {
                 if (await bookCache.match(url)) booksDone += 1;
             }
-            post({ type: 'precache-status', done, total: files.length, booksDone, booksTotal: BOOKS.length });
+            post({ type: 'precache-status', done, total: files.length, booksDone, booksTotal: BOOKS.length, bytesDone, bytesTotal: totalBytes });
         })());
         return;
     }
