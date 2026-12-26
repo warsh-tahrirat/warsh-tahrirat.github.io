@@ -1,5 +1,5 @@
-const BUILD = "1114";
-const VERSION = 'warsh-tahrirat-v1114';
+const BUILD = "1115";
+const VERSION = 'warsh-tahrirat-v1115';
 const SHELL_CACHE = 'warsh-shell-v' + BUILD;
 const DATA_CACHE = 'warsh-data-v1';
 const BOOK_CACHE = 'warsh-books-v1';
