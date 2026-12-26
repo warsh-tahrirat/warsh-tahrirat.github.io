@@ -545,6 +545,7 @@ html[data-color='green'][data-theme='dark'] { --teal: #7cc0ad; }
 @media (prefers-color-scheme: light) { html[data-color='green']:not([data-theme]) { --teal: #4f8b7c; } }
 @media (prefers-color-scheme: dark) { html[data-color='green']:not([data-theme]) { --teal: #7cc0ad; } }
 html[data-color='blue'][data-theme='light'] { --teal: #3f6fa8; }
+
 html[data-color='blue'][data-theme='dark'] { --teal: #78aede; }
 @media (prefers-color-scheme: light) { html[data-color='blue']:not([data-theme]) { --teal: #3f6fa8; } }
 @media (prefers-color-scheme: dark) { html[data-color='blue']:not([data-theme]) { --teal: #78aede; } }
@@ -2744,3 +2745,31 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 
 /* نقطة التحميل التدريجي لكروت الفرش */
 .wr-rows-more { height: 1px; width: 100%; }
+
+
+/* الشريط العايم مش بيظهر في صفحة قارئ الكتاب — التحميل ليه زراره وشريطه جوّه الصفحة */
+body:has(#wr-pdfstage) .wr-offline-bar { display: none !important; }
+
+
+/* ── لون «أزرق»: يشتغل مع كل الثيمات (نفس التخصيص أعلى بدرجة من كتل الثيمات) ── */
+html[data-color='blue'][data-theme] {
+    --teal: #3f6fa8; --teal-soft: rgba(63, 111, 168, 0.10);
+    --gold: #3f6fa8; --gold-soft: rgba(63, 111, 168, 0.10); --mark: rgba(63, 111, 168, 0.14);
+    --amber: #35618f; --amber-soft: rgba(53, 97, 143, 0.12);
+    --sk-gold: #3f6fa8; --sk-gold-2: #335c8f;
+}
+html[data-color='blue'][data-theme='light'],
+html[data-color='blue'][data-theme='bright'],
+html[data-color='blue'][data-theme='cool'],
+html[data-color='blue'][data-theme='coral'],
+html[data-color='blue'][data-theme='green'],
+html[data-color='blue'][data-theme='sepia'] {
+    --page: #e9f1fa; --sk-bg: #e9f1fa; --card: #ffffff; --sk-card: #ffffff;
+    --ink: #10233a; --ink-2: #46586e; --hairline: #cfdded; --raised: #dfeaf6;
+    --sk-ink: #10233a; --sk-ink-2: #46586e; --sk-line: rgba(16, 35, 58, 0.12);
+}
+html[data-color='blue'][data-theme='dark'],
+html[data-color='blue'][data-theme='darkwarm'],
+html[data-color='blue'][data-theme='navy'] {
+    --teal: #78aede; --teal-soft: rgba(120, 174, 222, 0.14);
+}
