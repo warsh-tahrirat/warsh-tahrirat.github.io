@@ -23,7 +23,7 @@ fs.writeFileSync(`${pwa}/style.css`, fontFaces + css, 'utf8');
 }
 
 execFileSync('npx', ['esbuild', '/downloads/offline/app.ts', '--bundle', '--minify', '--charset=utf8',
-    '--format=iife', '--target=es2019', `--outfile=${pwa}/app.js`, '--log-level=warning'], { stdio: 'inherit' });
+    '--format=iife', '--target=es2019', `--outfile=${pwa}/app.js`, '--define:__EYES__=false','--log-level=warning'], { stdio: 'inherit' });
 
 // ── precache.json: قائمة كل بيانات الفرش والأصول للتخزين الكامل من غير نت ──
 {
