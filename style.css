@@ -545,7 +545,6 @@ html[data-color='green'][data-theme='dark'] { --teal: #7cc0ad; }
 @media (prefers-color-scheme: light) { html[data-color='green']:not([data-theme]) { --teal: #4f8b7c; } }
 @media (prefers-color-scheme: dark) { html[data-color='green']:not([data-theme]) { --teal: #7cc0ad; } }
 html[data-color='blue'][data-theme='light'] { --teal: #3f6fa8; }
-
 html[data-color='blue'][data-theme='dark'] { --teal: #78aede; }
 @media (prefers-color-scheme: light) { html[data-color='blue']:not([data-theme]) { --teal: #3f6fa8; } }
 @media (prefers-color-scheme: dark) { html[data-color='blue']:not([data-theme]) { --teal: #78aede; } }
@@ -2746,30 +2745,20 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 /* نقطة التحميل التدريجي لكروت الفرش */
 .wr-rows-more { height: 1px; width: 100%; }
 
-
-/* الشريط العايم مش بيظهر في صفحة قارئ الكتاب — التحميل ليه زراره وشريطه جوّه الصفحة */
-body:has(#wr-pdfstage) .wr-offline-bar { display: none !important; }
-
-
-/* ── لون «أزرق»: يشتغل مع كل الثيمات (نفس التخصيص أعلى بدرجة من كتل الثيمات) ── */
-html[data-color='blue'][data-theme] {
-    --teal: #3f6fa8; --teal-soft: rgba(63, 111, 168, 0.10);
-    --gold: #3f6fa8; --gold-soft: rgba(63, 111, 168, 0.10); --mark: rgba(63, 111, 168, 0.14);
-    --amber: #35618f; --amber-soft: rgba(53, 97, 143, 0.12);
-    --sk-gold: #3f6fa8; --sk-gold-2: #335c8f;
-}
-html[data-color='blue'][data-theme='light'],
-html[data-color='blue'][data-theme='bright'],
-html[data-color='blue'][data-theme='cool'],
-html[data-color='blue'][data-theme='coral'],
-html[data-color='blue'][data-theme='green'],
-html[data-color='blue'][data-theme='sepia'] {
-    --page: #e9f1fa; --sk-bg: #e9f1fa; --card: #ffffff; --sk-card: #ffffff;
-    --ink: #10233a; --ink-2: #46586e; --hairline: #cfdded; --raised: #dfeaf6;
-    --sk-ink: #10233a; --sk-ink-2: #46586e; --sk-line: rgba(16, 35, 58, 0.12);
-}
-html[data-color='blue'][data-theme='dark'],
-html[data-color='blue'][data-theme='darkwarm'],
-html[data-color='blue'][data-theme='navy'] {
-    --teal: #78aede; --teal-soft: rgba(120, 174, 222, 0.14);
-}
+/* ===== التشجير (شجرة الأوجه) — من النسخة المعتمدة صباح ٢٧ ديسمبر، مأخوذة حرفيًا من style_v1275.css ولا تمسّ أي عنصر تاني ===== */
+.wr-grp-title { margin: 0 0 6px; padding: 7px 10px; border-radius: 10px; background: var(--teal); color: var(--page); font-family: var(--sans); font-size: 12.5px; font-weight: 700; text-align: center; }
+.wr-grp-total { margin: 4px 2px 0; font-size: 11.5px; color: var(--ink-2); }
+.wr-chart { position: relative; margin: 0 0 16px; }
+.wr-chart:last-of-type { margin-bottom: 6px; }
+.wr-ch-row { position: relative; display: flex; align-items: stretch; gap: 22px; }
+.wr-ch { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; position: relative; z-index: 1; }
+.wr-ch-name { font-family: var(--sans); font-size: 11px; font-weight: 700; color: var(--teal); text-align: center; padding-bottom: 5px; border-bottom: 1px solid #d7e6e2; margin-bottom: 4px; }
+.wr-ch-body { display: flex; flex-direction: column; flex: 1 1 auto; }
+.wr-c { display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--sans); font-size: 11.5px; line-height: 1.35; color: var(--ink); padding: 2px 1px; }
+.wr-c-n { color: var(--teal); font-weight: 700; font-size: 10.5px; white-space: nowrap; }
+.wr-ch-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.wr-b { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; border: 1px solid #b9d3ce; border-radius: 3px; padding: 2px 4px; box-sizing: border-box; }
+.wr-split .wr-ch-row { gap: 34px; }
+.wr-split .wr-ch-n .wr-c-n { font-size: 9.5px; letter-spacing: 0; }
+.wr-chart .wr-ch-body { display: grid; grid-auto-flow: row; align-content: start; flex: 1 1 auto; }
+.wr-chart .wr-c { display: flex; align-items: center; justify-content: center; min-height: 0; }
