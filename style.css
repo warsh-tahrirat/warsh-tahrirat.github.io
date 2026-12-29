@@ -2762,3 +2762,5 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 .wr-split .wr-ch-n .wr-c-n { font-size: 9.5px; letter-spacing: 0; }
 .wr-chart .wr-ch-body { display: grid; grid-auto-flow: row; align-content: start; flex: 1 1 auto; }
 .wr-chart .wr-c { display: flex; align-items: center; justify-content: center; min-height: 0; }
+
+.wr-sh-a-off { color: #8a8f98; border-bottom: 0 !important; text-decoration: none !important; cursor: default; }
