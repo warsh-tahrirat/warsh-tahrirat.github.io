@@ -2764,3 +2764,20 @@ html[data-contrast='high'] .wr-frow-top { font-weight: 600; }
 .wr-chart .wr-c { display: flex; align-items: center; justify-content: center; min-height: 0; }
 
 .wr-sh-a-off { color: #8a8f98; border-bottom: 0 !important; text-decoration: none !important; cursor: default; }
+
+/* ===== فكّ ضغط «شجرة الأوجه» على الموبايل (شكل بس — مفيش أي تغيير في المحتوى أو الترتيب) ===== */
+@media (max-width: 640px) {
+    .wr-chart { margin: 0 0 22px; }
+    .wr-chart:last-of-type { margin-bottom: 30px; }
+    .wr-grp-title { padding: 10px 12px; font-size: 13px; line-height: 1.5; margin-bottom: 12px; }
+    .wr-ch-row { gap: 12px; }
+    .wr-split .wr-ch-row { gap: 16px; }
+    .wr-ch-n { flex: 0 0 24px; }
+    .wr-split .wr-ch-n { flex: 0 0 20px; }
+    .wr-ch-name { font-size: 10.5px; padding-bottom: 7px; margin-bottom: 8px; }
+    .wr-chart .wr-c { padding: 5px 2px; }
+    .wr-c { font-size: 11.5px; line-height: 1.5; }
+    .wr-b { padding: 4px 7px; border-radius: 5px; }
+    .wr-c-n { font-size: 10px; }
+    .wr-grp-total { margin-top: 8px; }
+}
